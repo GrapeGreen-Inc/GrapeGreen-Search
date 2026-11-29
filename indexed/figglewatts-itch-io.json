@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Figglewatts - itch.io",
+    "url": "https://figglewatts.itch.io/",
+    "description": "making weird worlds for you to explore",
+    "keywords": [
+      "figglewatts",
+      "figglewatts-itch-io",
+      "figglewatts.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 81,
+    "launguage": "en",
+    "image": "https://figglewatts.itch.io/favicon.ico"
+  }
+]

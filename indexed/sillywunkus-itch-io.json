@@ -1,0 +1,26 @@
+[
+  {
+    "title": "sillyWunkus - itch.io",
+    "url": "https://sillywunkus.itch.io/",
+    "description": "Explore sillyWunkus - itch.io on sillywunkus.itch.io.",
+    "keywords": [
+      "sillywunkus",
+      "sillywunkus-itch-io",
+      "sillywunkus.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 67,
+    "launguage": "en",
+    "image": "https://sillywunkus.itch.io/favicon.ico"
+  }
+]

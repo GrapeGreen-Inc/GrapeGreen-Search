@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Franuka - itch.io",
+    "url": "https://franuka.itch.io/",
+    "description": "✨ Games made using Fantasy RPG asset packs",
+    "keywords": [
+      "franuka",
+      "franuka-itch-io",
+      "franuka.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 46,
+    "launguage": "en",
+    "image": "https://franuka.itch.io/favicon.ico"
+  }
+]

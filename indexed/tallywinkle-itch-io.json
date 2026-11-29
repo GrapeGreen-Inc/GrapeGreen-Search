@@ -1,0 +1,26 @@
+[
+  {
+    "title": "tallywinkle - itch.io",
+    "url": "https://tallywinkle.itch.io/",
+    "description": "hi, i'm tally! ✨ i love making games that tell stories. most of my games are solo TTRPGs, micro games, and interactive fiction. thanks for stopping by!",
+    "keywords": [
+      "tallywinkle",
+      "tallywinkle-itch-io",
+      "tallywinkle.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 52,
+    "launguage": "en",
+    "image": "https://tallywinkle.itch.io/favicon.ico"
+  }
+]

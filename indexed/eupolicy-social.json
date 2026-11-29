@@ -1,0 +1,27 @@
+[
+  {
+    "title": "About - EUpolicy.social - A Mastodon server for the EU bubble",
+    "url": "https://eupolicy.social/",
+    "description": "This Mastodon server is a friendly and respectful discussion space for people working in areas related to EU policy. When you request to create an account, please tell us something about you.",
+    "keywords": [
+      "eupolicy",
+      "eupolicy-social",
+      "eupolicy.social"
+    ],
+    "meta tags": [
+      "theme-color",
+      "mobile-web-app-capable",
+      "style-nonce",
+      "description",
+      "og:site_name",
+      "og:url",
+      "og:type",
+      "og:title",
+      "og:description",
+      "og:image"
+    ],
+    "popular": 43,
+    "launguage": "en",
+    "image": "https://eupolicy.social/system/site_uploads/files/000/000/002/@1x/2905129f2c3ad22f.png"
+  }
+]

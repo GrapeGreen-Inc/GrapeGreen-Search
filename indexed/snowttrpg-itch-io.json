@@ -1,0 +1,27 @@
+[
+  {
+    "title": "snow - itch.io",
+    "url": "https://snowttrpg.itch.io/",
+    "description": "I'm an endangered artist. Purchases support me and my cat <3 His name is \"Handsome.\"",
+    "keywords": [
+      "snowttrpg",
+      "snowttrpg-itch-io",
+      "snowttrpg.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 44,
+    "launguage": "en",
+    "image": "https://snowttrpg.itch.io/favicon.ico"
+  }
+]

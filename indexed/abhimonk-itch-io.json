@@ -1,0 +1,26 @@
+[
+  {
+    "title": "abhimonk - itch.io",
+    "url": "https://abhimonk.itch.io/",
+    "description": "Thanks for checking out my page. I'm a solo dev who's been making games as a hobby since 2016. My favorite games to make are 2d combat-focused action games, usually sidescrollers with pixel art. I also like strategy and rhythm games.",
+    "keywords": [
+      "abhimonk",
+      "abhimonk-itch-io",
+      "abhimonk.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 77,
+    "launguage": "en",
+    "image": "https://abhimonk.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Long Games - itch.io",
+    "url": "https://longgames.itch.io/",
+    "description": "Long Games specialises in story-driven tabletop games that you can print and play at home.",
+    "keywords": [
+      "longgames",
+      "longgames-itch-io",
+      "longgames.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 71,
+    "launguage": "en",
+    "image": "https://longgames.itch.io/favicon.ico"
+  }
+]

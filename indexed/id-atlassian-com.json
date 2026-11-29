@@ -14,7 +14,7 @@
       "{{#ios_app_id}}apple-itunes-app{{/ios_app_id}}",
       "{{#slack_app_id}}slack-app-id{{/slack_app_id}}"
     ],
-    "popular": 39,
+    "popular": 81,
     "launguage": "en",
     "image": "https://id-frontend.prod-east.frontend.public.atl-paas.net/assets/favicon.9500e2a9.ico"
   }

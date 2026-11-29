@@ -1,0 +1,27 @@
+[
+  {
+    "title": "louidev - itch.io",
+    "url": "https://louidev.itch.io/",
+    "description": "Follow me on steam: https://store.steampowered.com/curator/45865954/",
+    "keywords": [
+      "louidev",
+      "louidev-itch-io",
+      "louidev.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 33,
+    "launguage": "en",
+    "image": "https://louidev.itch.io/favicon.ico"
+  }
+]

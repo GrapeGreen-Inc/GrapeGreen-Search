@@ -1,0 +1,26 @@
+[
+  {
+    "title": "TheAndelope - itch.io",
+    "url": "https://theandelope.itch.io/",
+    "description": "Explore TheAndelope - itch.io on theandelope.itch.io.",
+    "keywords": [
+      "theandelope",
+      "theandelope-itch-io",
+      "theandelope.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 78,
+    "launguage": "en",
+    "image": "https://theandelope.itch.io/favicon.ico"
+  }
+]

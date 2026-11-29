@@ -1,0 +1,27 @@
+[
+  {
+    "title": "halting problem",
+    "url": "https://www.bassi.io/",
+    "description": "halting problem :: Exit Music for a Film",
+    "keywords": [
+      "bassi",
+      "bassi-io",
+      "bassi.io"
+    ],
+    "meta tags": [
+      "og:site_name",
+      "og:title",
+      "og:url",
+      "og:type",
+      "og:image:width",
+      "og:image:height",
+      "og:image:secure_url",
+      "og:image:alt",
+      "twitter:title",
+      "twitter:url"
+    ],
+    "popular": 67,
+    "launguage": "en",
+    "image": "https://www.bassi.io/favicon.ico"
+  }
+]

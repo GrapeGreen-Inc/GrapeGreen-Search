@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Gila RPGs - itch.io",
+    "url": "https://gilarpgs.itch.io/",
+    "description": "Independent tabletop RPG designer based out of Chicago.",
+    "keywords": [
+      "gilarpgs",
+      "gilarpgs-itch-io",
+      "gilarpgs.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 57,
+    "launguage": "en",
+    "image": "https://gilarpgs.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Netherzapdos - itch.io",
+    "url": "https://netherzapdos.itch.io/",
+    "description": "Heyo! My name is Netherzapdos and I'm a pixel artist and an asset pack creator. I dive into game development sometimes as a hobby too!",
+    "keywords": [
+      "netherzapdos",
+      "netherzapdos-itch-io",
+      "netherzapdos.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 67,
+    "launguage": "en",
+    "image": "https://netherzapdos.itch.io/favicon.ico"
+  }
+]
