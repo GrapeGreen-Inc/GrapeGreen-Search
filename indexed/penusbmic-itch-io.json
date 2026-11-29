@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Penusbmic - itch.io",
+    "url": "https://penusbmic.itch.io/",
+    "description": "Use Code PENUSBMIC to get 30% off Pixquare (IOS)",
+    "keywords": [
+      "penusbmic",
+      "penusbmic-itch-io",
+      "penusbmic.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 43,
+    "launguage": "en",
+    "image": "https://penusbmic.itch.io/favicon.ico"
+  }
+]

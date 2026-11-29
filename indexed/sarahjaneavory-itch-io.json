@@ -1,0 +1,26 @@
+[
+  {
+    "title": "SarahJaneAvory - itch.io",
+    "url": "https://sarahjaneavory.itch.io/",
+    "description": "Hi! I'm Sarah Jane Avory, a full-time computer games programmer. I just love to code things! I started way back in the 80s after buying a VIC-20, progressing onto the C64, then the Amiga.",
+    "keywords": [
+      "sarahjaneavory",
+      "sarahjaneavory-itch-io",
+      "sarahjaneavory.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 51,
+    "launguage": "en",
+    "image": "https://sarahjaneavory.itch.io/favicon.ico"
+  }
+]

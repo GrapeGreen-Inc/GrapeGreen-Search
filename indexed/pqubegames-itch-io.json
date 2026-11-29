@@ -1,0 +1,27 @@
+[
+  {
+    "title": "PQube - itch.io",
+    "url": "https://pqubegames.itch.io/",
+    "description": "Global games publisher of Potion Permit, Aggelos, White Day: A Labyrinth Named School, Kitaria Fables, Tormented Souls, Muddledash, and more!",
+    "keywords": [
+      "pqubegames",
+      "pqubegames-itch-io",
+      "pqubegames.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 79,
+    "launguage": "en",
+    "image": "https://pqubegames.itch.io/favicon.ico"
+  }
+]

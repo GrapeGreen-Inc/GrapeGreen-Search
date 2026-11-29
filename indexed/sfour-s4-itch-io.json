@@ -1,0 +1,27 @@
+[
+  {
+    "title": "SFour - itch.io",
+    "url": "https://sfour-s4.itch.io/",
+    "description": "Hi everyone! I have nothing much to say so thx for playing my game! (or at least view this profile page)",
+    "keywords": [
+      "sfour-s4",
+      "sfour-s4-itch-io",
+      "sfour-s4.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 80,
+    "launguage": "en",
+    "image": "https://sfour-s4.itch.io/favicon.ico"
+  }
+]

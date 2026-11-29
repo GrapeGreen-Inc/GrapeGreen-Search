@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Double Fine Productions - itch.io",
+    "url": "https://doublefine.itch.io/",
+    "description": "Double Fine Productions is an award-winning game development studio founded by game industry veteran Tim Schafer.",
+    "keywords": [
+      "doublefine",
+      "doublefine-itch-io",
+      "doublefine.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 49,
+    "launguage": "en",
+    "image": "https://doublefine.itch.io/favicon.ico"
+  }
+]

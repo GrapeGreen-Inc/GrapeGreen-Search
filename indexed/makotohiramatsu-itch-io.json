@@ -1,0 +1,26 @@
+[
+  {
+    "title": "MakotoHiramatsu - itch.io",
+    "url": "https://makotohiramatsu.itch.io/",
+    "description": "Explore MakotoHiramatsu - itch.io on makotohiramatsu.itch.io.",
+    "keywords": [
+      "makotohiramatsu",
+      "makotohiramatsu-itch-io",
+      "makotohiramatsu.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 66,
+    "launguage": "en",
+    "image": "https://makotohiramatsu.itch.io/favicon.ico"
+  }
+]

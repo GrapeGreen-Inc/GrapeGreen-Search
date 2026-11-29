@@ -1,0 +1,26 @@
+[
+  {
+    "title": "NotWriting - itch.io",
+    "url": "https://notwriting.itch.io/",
+    "description": "Hi! I'm December. I'm a trans queer writer and game designer, focusing on unique storytelling games, single-player TTRPG's, and anti-capitalist stories.",
+    "keywords": [
+      "notwriting",
+      "notwriting-itch-io",
+      "notwriting.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card"
+    ],
+    "popular": 60,
+    "launguage": "en",
+    "image": "https://notwriting.itch.io/favicon.ico"
+  }
+]

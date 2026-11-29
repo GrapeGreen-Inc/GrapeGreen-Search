@@ -1,0 +1,27 @@
+[
+  {
+    "title": "log64 - itch.io",
+    "url": "https://log64.itch.io/",
+    "description": "indie games dev + 3d animator + xiaolongbao connoisseur",
+    "keywords": [
+      "log64",
+      "log64-itch-io",
+      "log64.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 38,
+    "launguage": "en",
+    "image": "https://log64.itch.io/favicon.ico"
+  }
+]

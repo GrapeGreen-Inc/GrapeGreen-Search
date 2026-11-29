@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Gemini Notebook | AI Research Tool & Thinking Partner",
+    "url": "https://notebook.google/",
+    "description": "Meet Gemini Notebook, the AI research tool and thinking partner that can analyze your sources, turn complexity into clarity and transform your content.",
+    "keywords": [
+      "notebook",
+      "notebook-google",
+      "notebook.google"
+    ],
+    "meta tags": [
+      "referrer",
+      "theme-color",
+      "description",
+      "og:title",
+      "og:description",
+      "og:image",
+      "og:url",
+      "og:image:width",
+      "og:image:height",
+      "og:image:alt"
+    ],
+    "popular": 63,
+    "launguage": "en",
+    "image": "https://notebook.google/_/static/branding/v6/og/notebook_lm_share.png"
+  }
+]
