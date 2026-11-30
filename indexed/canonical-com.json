@@ -1,8 +1,8 @@
 [
   {
-    "title": "Juju | Canonical",
+    "title": "Trusted open source for enterprises | Canonical",
     "url": "https://canonical.com/",
-    "description": "Juju: Canonical's open source orchestration engine for deploying and managing applications on any infrastructure.",
+    "description": "Drive innovation with trusted enterprise open source from Canonical — simple, cost-effective, and supported.",
     "keywords": [
       "canonical",
       "canonical-com",
@@ -20,7 +20,7 @@
       "og:url",
       "og:site_name"
     ],
-    "popular": 61,
+    "popular": 32,
     "launguage": "en",
     "image": "https://assets.ubuntu.com/v1/c797f1d7-og_%20canonical.png"
   }

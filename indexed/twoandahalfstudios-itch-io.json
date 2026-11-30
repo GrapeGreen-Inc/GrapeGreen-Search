@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Two and a Half Studios - itch.io",
+    "url": "https://twoandahalfstudios.itch.io/",
+    "description": "Two and a Half Studios is a small indie development studio based out of Australia with a love for immersive and story-rich visual novels.",
+    "keywords": [
+      "twoandahalfstudios",
+      "twoandahalfstudios-itch-io",
+      "twoandahalfstudios.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 62,
+    "launguage": "en",
+    "image": "https://twoandahalfstudios.itch.io/favicon.ico"
+  }
+]

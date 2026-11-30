@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Edward La Barbera - itch.io",
+    "url": "https://edward-la-barbera.itch.io/",
+    "description": "Hi I'm Edward! I created Frasier Fantasy and Laszlovania!",
+    "keywords": [
+      "edward-la-barbera",
+      "edward-la-barbera-itch-io",
+      "edward-la-barbera.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 55,
+    "launguage": "en",
+    "image": "https://edward-la-barbera.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "ENKIDA: Interactive Visual/Audio - itch.io",
+    "url": "https://enkida-iva.itch.io/",
+    "description": "ENKIDA IVA: A multimedia entertainment firm, founded by Phoebe Crowley and Amon26 Currently titles in-development: Phobolis",
+    "keywords": [
+      "enkida-iva",
+      "enkida-iva-itch-io",
+      "enkida-iva.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 36,
+    "launguage": "en",
+    "image": "https://enkida-iva.itch.io/favicon.ico"
+  }
+]

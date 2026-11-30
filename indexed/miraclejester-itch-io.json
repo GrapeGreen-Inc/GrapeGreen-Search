@@ -1,0 +1,26 @@
+[
+  {
+    "title": "miracleJester - itch.io",
+    "url": "https://miraclejester.itch.io/",
+    "description": "Explore miracleJester - itch.io on miraclejester.itch.io.",
+    "keywords": [
+      "miraclejester",
+      "miraclejester-itch-io",
+      "miraclejester.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 37,
+    "launguage": "en",
+    "image": "https://miraclejester.itch.io/favicon.ico"
+  }
+]

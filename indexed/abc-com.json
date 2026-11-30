@@ -1,0 +1,31 @@
+[
+  {
+    "title": "ABC Network - ABC.com",
+    "url": "https://abc.com/",
+    "description": "Watch the ABC Shows online at abc.com. Get exclusive videos and free episodes.",
+    "keywords": [
+      "abc",
+      "abc-com",
+      "abc.com",
+      "abc tv",
+      "abc tv shows",
+      "abc tv movies",
+      "abc specials"
+    ],
+    "meta tags": [
+      "msapplication-tileimage",
+      "keywords",
+      "og:url",
+      "twitter:site",
+      "google-site-verification",
+      "og:type",
+      "msapplication-id",
+      "og:site_name",
+      "twitter:image",
+      "google-play-app"
+    ],
+    "popular": 55,
+    "launguage": "en",
+    "image": "https://cdn1.edgedatg.com/tml/assets/content/abc/abc-icon-2021.png"
+  }
+]

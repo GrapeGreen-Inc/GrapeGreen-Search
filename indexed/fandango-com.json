@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Movie Tickets & Movie Times | Fandango",
+    "url": "https://www.fandango.com/",
+    "description": "Buy movie tickets in advance, find movie times, watch trailers, read movie reviews, and more at Fandango.",
+    "keywords": [
+      "fandango",
+      "fandango-com",
+      "fandango.com"
+    ],
+    "meta tags": [
+      "description",
+      "robots",
+      "fb:app_id",
+      "og:site_name",
+      "og:title",
+      "og:description",
+      "og:url",
+      "og:image",
+      "og:type",
+      "twitter:card"
+    ],
+    "popular": 64,
+    "launguage": "en",
+    "image": "https://images.fandango.com/mobile/web/img/assets/logo-fandango.svg"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Breaking Weather News | FOX Weather Home of America's Weather Team",
+    "url": "https://www.foxweather.com/",
+    "description": "Discover FOX Weather & download the FOX Weather app that brings you national & local weather forecasts & radar, news & advisories. Start streaming national weather news today.",
+    "keywords": [
+      "foxweather",
+      "foxweather-com",
+      "foxweather.com"
+    ],
+    "meta tags": [
+      "description",
+      "msapplication-square70x70logo",
+      "msapplication-square150x150logo",
+      "msapplication-square310x310logo",
+      "msapplication-wide310x150logo",
+      "msapplication-tilecolor",
+      "theme-color",
+      "prism.channel",
+      "prism.section",
+      "prism.subsection1"
+    ],
+    "popular": 29,
+    "launguage": "en",
+    "image": "https://static.foxnews.com/static/orion/styles/img/fox-weather/og/og-fox-weather.png"
+  }
+]

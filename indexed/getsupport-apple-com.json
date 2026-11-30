@@ -12,15 +12,15 @@
       "referrer",
       "apple-itunes-app",
       "robots",
-      "description",
       "globalnav-store-key",
       "globalnav-search-field[name]",
       "globalnav-search-field[action]",
       "globalnav-search-field[src]",
       "globalnav-search-field[type]",
-      "globalnav-search-field[page]"
+      "globalnav-search-field[page]",
+      "globalnav-search-field[locale]"
     ],
-    "popular": 54,
+    "popular": 28,
     "launguage": "en",
     "image": "https://getsupport.apple.com/static/favicon.ico"
   }

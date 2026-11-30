@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Volcano Bytes - itch.io",
+    "url": "https://volcanobytes.itch.io/",
+    "description": "Volcano Bytes's Collection",
+    "keywords": [
+      "volcanobytes",
+      "volcanobytes-itch-io",
+      "volcanobytes.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 26,
+    "launguage": "en",
+    "image": "https://volcanobytes.itch.io/favicon.ico"
+  }
+]

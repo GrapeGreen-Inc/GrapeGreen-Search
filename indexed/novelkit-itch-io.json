@@ -1,0 +1,26 @@
+[
+  {
+    "title": "NovelKit - itch.io",
+    "url": "https://novelkit.itch.io/",
+    "description": "Hi! We're NovelKit, and we make resources for Visual Novel creators.",
+    "keywords": [
+      "novelkit",
+      "novelkit-itch-io",
+      "novelkit.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 41,
+    "launguage": "en",
+    "image": "https://novelkit.itch.io/favicon.ico"
+  }
+]

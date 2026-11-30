@@ -1,0 +1,27 @@
+[
+  {
+    "title": "boghog - itch.io",
+    "url": "https://boghog.itch.io/",
+    "description": "Explore boghog - itch.io on boghog.itch.io.",
+    "keywords": [
+      "boghog",
+      "boghog-itch-io",
+      "boghog.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 25,
+    "launguage": "en",
+    "image": "https://boghog.itch.io/favicon.ico"
+  }
+]
