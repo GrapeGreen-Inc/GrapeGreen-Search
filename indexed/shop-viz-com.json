@@ -6,7 +6,10 @@
     "keywords": [
       "shop",
       "shop-viz-com",
-      "shop.viz.com"
+      "shop.viz.com",
+      "pixels",
+      "manager",
+      "sandbox"
     ],
     "meta tags": [
       "theme-color",
@@ -20,7 +23,7 @@
       "og:image:secure_url",
       "twitter:site"
     ],
-    "popular": 56,
+    "popular": 79,
     "launguage": "en",
     "image": "http://shop.viz.com/cdn/shop/files/Social_Sharing_Image_viz.jpg?v=1725898448"
   }

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Paper Dice Games - itch.io",
+    "url": "https://paperdicegames.itch.io/",
+    "description": "Thanks for checking out my page! My name is James, and I am a solo designer who likes to make innovative games that you can play with just pencil and paper.",
+    "keywords": [
+      "paperdicegames",
+      "paperdicegames-itch-io",
+      "paperdicegames.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 52,
+    "launguage": "en",
+    "image": "https://paperdicegames.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "DeepDiveGameStudio - itch.io",
+    "url": "https://deepdivegamestudio.itch.io/",
+    "description": "Hello, and welcome to my itch.io page! I am here to share my handmade pixel art game assets with you all for your game creation purposes!",
+    "keywords": [
+      "deepdivegamestudio",
+      "deepdivegamestudio-itch-io",
+      "deepdivegamestudio.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 55,
+    "launguage": "en",
+    "image": "https://deepdivegamestudio.itch.io/favicon.ico"
+  }
+]

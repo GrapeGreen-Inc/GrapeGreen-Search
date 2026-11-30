@@ -1,0 +1,26 @@
+[
+  {
+    "title": "SeenThai - itch.io",
+    "url": "https://seenthai.itch.io/",
+    "description": "Hey there! I'm Seen! 👻🎮",
+    "keywords": [
+      "seenthai",
+      "seenthai-itch-io",
+      "seenthai.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 26,
+    "launguage": "en",
+    "image": "https://seenthai.itch.io/favicon.ico"
+  }
+]

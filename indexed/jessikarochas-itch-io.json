@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The Solo RPG Player (Jess) - itch.io",
+    "url": "https://jessikarochas.itch.io/",
+    "description": "Welcome to Solo RPG Player's Realm on itch.io!",
+    "keywords": [
+      "jessikarochas",
+      "jessikarochas-itch-io",
+      "jessikarochas.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 75,
+    "launguage": "en",
+    "image": "https://jessikarochas.itch.io/favicon.ico"
+  }
+]

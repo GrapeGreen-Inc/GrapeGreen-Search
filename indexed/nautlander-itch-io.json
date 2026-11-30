@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Nautlander - itch.io",
+    "url": "https://nautlander.itch.io/",
+    "description": "We are a small development studio producing games since 2019, with a questionable preference for the multiplayer playground.",
+    "keywords": [
+      "nautlander",
+      "nautlander-itch-io",
+      "nautlander.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 21,
+    "launguage": "en",
+    "image": "https://nautlander.itch.io/favicon.ico"
+  }
+]

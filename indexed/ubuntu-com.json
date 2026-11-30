@@ -1,27 +1,27 @@
 [
   {
-    "title": "Ubuntu hardware",
+    "title": "The enterprise Linux for open source innovation | Ubuntu",
     "url": "https://ubuntu.com/",
-    "description": "Ubuntu hardware support documentation covers installing Ubuntu on non-PC hardware — including Raspberry Pi and RISC-V single-board computers — and building custom Ubuntu-based images for hardware n...",
+    "description": "Ubuntu is the modern, enterprise Linux operating system for servers, desktop, cloud, and IoT. Supported for up to 15 years",
     "keywords": [
       "ubuntu",
       "ubuntu-com",
       "ubuntu.com"
     ],
     "meta tags": [
-      "color-scheme",
-      "og:title",
+      "description",
+      "facebook-domain-verification",
+      "twitter:account_id",
+      "twitter:site",
       "og:type",
       "og:url",
       "og:site_name",
-      "og:description",
-      "og:image",
-      "og:image:alt",
-      "description",
-      "article:modified_time"
+      "copydoc",
+      "google-site-verification",
+      "twitter:title"
     ],
     "popular": 47,
     "launguage": "en",
-    "image": "https://assets.ubuntu.com/v1/cc828679-docs_illustration.svg"
+    "image": "https://assets.ubuntu.com/v1/47f12466-og_%20ubuntu.png"
   }
 ]

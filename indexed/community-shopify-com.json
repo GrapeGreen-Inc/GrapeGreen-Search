@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Shopify Community",
+    "url": "https://community.shopify.com/",
+    "description": "Powered by Discourse, best viewed with JavaScript enabled",
+    "keywords": [
+      "community",
+      "community-shopify-com",
+      "community.shopify.com"
+    ],
+    "meta tags": [
+      "description",
+      "generator",
+      "theme-color",
+      "color-scheme",
+      "discourse-track-view-session-id",
+      "og:site_name",
+      "og:type",
+      "twitter:card",
+      "twitter:image",
+      "og:image"
+    ],
+    "popular": 35,
+    "launguage": "en",
+    "image": "https://canada1.discourse-cdn.com/shopifyforum/original/4X/7/b/b/7bbfe07c91e3f502d9c876612b0b445245662ef9.png"
+  }
+]

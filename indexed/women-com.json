@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Women | News, Celebrity, Lifestyle, and Expert Opinions",
+    "url": "https://www.women.com/",
+    "description": "The ultimate destination for Women. Covering news, celebrity, fashion, beauty, wellness, and expert exclusives - since 1995.",
+    "keywords": [
+      "women",
+      "women-com",
+      "women.com"
+    ],
+    "meta tags": [
+      "description",
+      "og:site_name",
+      "og:title",
+      "og:image",
+      "og:description",
+      "og:type",
+      "og:url",
+      "twitter:title",
+      "twitter:description",
+      "twitter:card"
+    ],
+    "popular": 75,
+    "launguage": "en",
+    "image": "https://www.women.com/img/Women-com-share-image-1280x720.jpg"
+  }
+]

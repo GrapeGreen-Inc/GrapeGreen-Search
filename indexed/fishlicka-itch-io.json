@@ -1,0 +1,26 @@
+[
+  {
+    "title": "fishlicka - itch.io",
+    "url": "https://fishlicka.itch.io/",
+    "description": "I've been learning some new languages and networking stuff. In the future, I want to experiment with genres like idle, city building, and MMO games. Doing lots of small projects in the meantime.",
+    "keywords": [
+      "fishlicka",
+      "fishlicka-itch-io",
+      "fishlicka.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 59,
+    "launguage": "en",
+    "image": "https://fishlicka.itch.io/favicon.ico"
+  }
+]

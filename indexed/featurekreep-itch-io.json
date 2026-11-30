@@ -1,0 +1,27 @@
+[
+  {
+    "title": "FeatureKreep - itch.io",
+    "url": "https://featurekreep.itch.io/",
+    "description": "Hi, I'm FeatureKreep!",
+    "keywords": [
+      "featurekreep",
+      "featurekreep-itch-io",
+      "featurekreep.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 40,
+    "launguage": "en",
+    "image": "https://featurekreep.itch.io/favicon.ico"
+  }
+]

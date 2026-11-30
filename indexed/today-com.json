@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Latest News, Videos & Guest Interviews from the Today Show on NBC | TODAY",
+    "url": "https://www.today.com/",
+    "description": "Find the latest tips, advice, news stories and videos from the TODAY Show on NBC.",
+    "keywords": [
+      "today",
+      "today-com",
+      "today.com"
+    ],
+    "meta tags": [
+      "msapplication-config",
+      "robots",
+      "fb:app_id",
+      "fb:admins",
+      "fb:pages",
+      "og:site_name",
+      "og:locale",
+      "twitter:creator",
+      "description",
+      "thumbnail"
+    ],
+    "popular": 44,
+    "launguage": "en",
+    "image": "https://media3.s-nbcnews.com/j/newscms/2018_21/2442286/today-og-image_c986de7e1bb6ad2281723b692aa61990.social_share_1200x630_center.png"
+  }
+]

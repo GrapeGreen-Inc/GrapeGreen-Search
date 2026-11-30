@@ -1,0 +1,26 @@
+[
+  {
+    "title": "ToffeeCraft - itch.io",
+    "url": "https://toffeecraft.itch.io/",
+    "description": "For commercial inquiries, please feel free to reach out at hande.kaya2397@gmail.com",
+    "keywords": [
+      "toffeecraft",
+      "toffeecraft-itch-io",
+      "toffeecraft.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 72,
+    "launguage": "en",
+    "image": "https://toffeecraft.itch.io/favicon.ico"
+  }
+]

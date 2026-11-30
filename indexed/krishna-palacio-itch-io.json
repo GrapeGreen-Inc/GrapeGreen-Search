@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Krishna Palacio - itch.io",
+    "url": "https://krishna-palacio.itch.io/",
+    "description": "Hi! My name is Krishna. I am the creator of Minifantasy, a charming super low-res asset collection. Despite its low resolution, Minifantasy tilesets, characters and animations are both unexpectedly detailed and surprisingly charismatic.",
+    "keywords": [
+      "krishna-palacio",
+      "krishna-palacio-itch-io",
+      "krishna-palacio.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 62,
+    "launguage": "en",
+    "image": "https://krishna-palacio.itch.io/favicon.ico"
+  }
+]
