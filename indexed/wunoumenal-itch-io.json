@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Wunoumenal - itch.io",
+    "url": "https://wunoumenal.itch.io/",
+    "description": "Explore Wunoumenal - itch.io on wunoumenal.itch.io.",
+    "keywords": [
+      "wunoumenal",
+      "wunoumenal-itch-io",
+      "wunoumenal.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 83,
+    "launguage": "en",
+    "image": "https://wunoumenal.itch.io/favicon.ico"
+  }
+]

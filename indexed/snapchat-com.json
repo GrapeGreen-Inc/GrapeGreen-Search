@@ -1,27 +1,27 @@
 [
   {
-    "title": "Snapchat for Web.",
+    "title": "Top Stories on Snapchat",
     "url": "https://www.snapchat.com/",
-    "description": "Try the new Snapchat for Web on your computer to chat, call friends, use Lenses, and more",
+    "description": "Explore popular Snapchat Stories to see what's trending, discover top creators, and connect with new friends.",
     "keywords": [
       "snapchat",
       "snapchat-com",
       "snapchat.com"
     ],
     "meta tags": [
-      "color-scheme",
-      "google-site-verification",
-      "description",
-      "og:site_name",
+      "next-head-count",
       "og:title",
-      "og:description",
       "og:type",
       "og:url",
       "og:image",
-      "twitter:card"
+      "og:image:width",
+      "og:image:height",
+      "og:site_name",
+      "og:description",
+      "fb:app_id"
     ],
-    "popular": 48,
+    "popular": 55,
     "launguage": "en",
-    "image": "https://cf-st.sc-cdn.net/dw/og-image-2022-09-26.png"
+    "image": "https://www.snapchat.com/images/default-preview/facebook.png"
   }
 ]

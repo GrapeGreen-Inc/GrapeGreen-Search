@@ -11,16 +11,16 @@
     "meta tags": [
       "tn:mfe-remote",
       "description",
+      "og:type",
       "og:title",
       "og:description",
       "og:image",
       "og:image:secure_url",
       "og:url",
       "twitter:title",
-      "twitter:description",
-      "twitter:card"
+      "twitter:description"
     ],
-    "popular": 62,
+    "popular": 20,
     "launguage": "en",
     "image": "https://wwwimage-us.pplusstatic.com/thumbnails/photos/w1280-q80/seo/paramount-plus.png?format=webp"
   }

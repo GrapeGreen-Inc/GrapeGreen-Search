@@ -1,6 +1,6 @@
 [
   {
-    "title": "Trending - social.lfx.dev",
+    "title": "Explore - social.lfx.dev",
     "url": "https://social.lfx.dev/",
     "description": "The Linux Foundation is the world’s leading home for collaboration on open source software, hardware, standards, and data.",
     "keywords": [
@@ -20,7 +20,7 @@
       "og:description",
       "og:image"
     ],
-    "popular": 56,
+    "popular": 61,
     "launguage": "en",
     "image": "https://cdn.masto.host/sociallfxdev/site_uploads/files/000/000/001/@1x/6e3a166ad103eae6.png"
   }

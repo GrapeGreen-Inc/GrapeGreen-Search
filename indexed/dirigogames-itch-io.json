@@ -1,0 +1,27 @@
+[
+  {
+    "title": "DirigoGames - itch.io",
+    "url": "https://dirigogames.itch.io/",
+    "description": "Creator of SYSCRUSHER, DEPTHS of FEAR, STOWAWAY, and KINGDOM of the DEAD",
+    "keywords": [
+      "dirigogames",
+      "dirigogames-itch-io",
+      "dirigogames.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 35,
+    "launguage": "en",
+    "image": "https://dirigogames.itch.io/favicon.ico"
+  }
+]

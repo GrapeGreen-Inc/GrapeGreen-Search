@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Funday Games - itch.io",
+    "url": "https://funday-games.itch.io/",
+    "description": "- a small Danish game studio from Aarhus.",
+    "keywords": [
+      "funday-games",
+      "funday-games-itch-io",
+      "funday-games.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 79,
+    "launguage": "en",
+    "image": "https://funday-games.itch.io/favicon.ico"
+  }
+]

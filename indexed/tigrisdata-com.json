@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Tigris - Storage for Any Cloud",
+    "url": "https://www.tigrisdata.com/",
+    "description": "Tigris is S3-compatible object storage for any cloud. Put your data in one place, run your compute anywhere, and pay nothing to move it out.",
+    "keywords": [
+      "tigrisdata",
+      "tigrisdata-com",
+      "tigrisdata.com"
+    ],
+    "meta tags": [
+      "next-size-adjust",
+      "description",
+      "og:title",
+      "og:description",
+      "og:url",
+      "og:site_name",
+      "og:type",
+      "twitter:card",
+      "twitter:title",
+      "twitter:description"
+    ],
+    "popular": 49,
+    "launguage": "en",
+    "image": "https://www.tigrisdata.com/favicon.jpg"
+  }
+]

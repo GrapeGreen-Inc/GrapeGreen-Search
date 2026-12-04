@@ -2,7 +2,7 @@
   {
     "title": "Apple Podcasts - Web Player",
     "url": "https://podcasts.apple.com/",
-    "description": "A feast of true crime tales from the pages of food history.",
+    "description": "Look back at the podcasts that defined your year.",
     "keywords": [
       "podcasts",
       "podcasts-apple-com",
@@ -13,7 +13,7 @@
       "referrer",
       "version"
     ],
-    "popular": 26,
+    "popular": 34,
     "launguage": "en",
     "image": "https://podcasts.apple.com/assets/favicon/favicon-180.png"
   }

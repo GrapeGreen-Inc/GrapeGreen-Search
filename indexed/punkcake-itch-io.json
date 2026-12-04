@@ -1,0 +1,26 @@
+[
+  {
+    "title": "PUNKCAKE Délicieux 🥞 - itch.io",
+    "url": "https://punkcake.itch.io/",
+    "description": "PUNKCAKE Délicieux is made up of gamedevs Benjamin Soulé, Lorraine Devaux, and Eris Desquilbet, and chiptune extraordinaire Pentadrangle.",
+    "keywords": [
+      "punkcake",
+      "punkcake-itch-io",
+      "punkcake.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 85,
+    "launguage": "en",
+    "image": "https://punkcake.itch.io/favicon.ico"
+  }
+]

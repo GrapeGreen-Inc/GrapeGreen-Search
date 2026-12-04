@@ -1,0 +1,27 @@
+[
+  {
+    "title": "The GitHub Podcast",
+    "url": "https://the-github-podcast.simplecast.com/",
+    "description": "This is the GitHub podcast, a show dedicated to the topics, trends, stories and culture in and around the developer community on GitHub.",
+    "keywords": [
+      "the-github-podcast",
+      "the-github-podcast-simplecast-com",
+      "the-github-podcast.simplecast.com"
+    ],
+    "meta tags": [
+      "robots",
+      "fb:app_id",
+      "description",
+      "og:url",
+      "og:title",
+      "og:description",
+      "og:site_name",
+      "og:type",
+      "og:image",
+      "og:image:width"
+    ],
+    "popular": 77,
+    "launguage": "en",
+    "image": "https://image.simplecastcdn.com/images/d38b6b45-ced0-4ed9-8491-31313fdb73fb/e3e19342-3b76-497d-8974-7b17cd4e277e/coverart043000x3000.jpg"
+  }
+]

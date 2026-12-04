@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Strimp's Kitchen - itch.io",
+    "url": "https://strimps-kitchen.itch.io/",
+    "description": "Explore Strimp's Kitchen - itch.io on strimps-kitchen.itch.io.",
+    "keywords": [
+      "strimps-kitchen",
+      "strimps-kitchen-itch-io",
+      "strimps-kitchen.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 71,
+    "launguage": "en",
+    "image": "https://strimps-kitchen.itch.io/favicon.ico"
+  }
+]

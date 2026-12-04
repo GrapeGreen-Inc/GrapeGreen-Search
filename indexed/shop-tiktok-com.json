@@ -1,16 +1,30 @@
 [
   {
-    "title": "Security Check",
+    "title": "TikTok Shop: Free Shipping on Clothing, Beauty & More",
     "url": "https://shop.tiktok.com/",
-    "description": "Explore Security Check on shop.tiktok.com.",
+    "description": "Discover deals on clothing, beauty, electronics & more on TikTok Shop. Get free shipping on eligible items. Shop now to unlock exclusive offers!",
     "keywords": [
       "shop",
       "shop-tiktok-com",
-      "shop.tiktok.com"
+      "shop.tiktok.com",
+      "discover deals on clothing",
+      "beauty",
+      "electronics & more on tiktok shop. get free shipping on eligible items. shop now to unlock exclusive offers!"
     ],
-    "meta tags": [],
-    "popular": 73,
+    "meta tags": [
+      "renderer",
+      "layoutmode",
+      "imagemode",
+      "wap-font-scale",
+      "format-detection",
+      "keywords",
+      "description",
+      "google-site-verification",
+      "robots",
+      "applicable-device"
+    ],
+    "popular": 85,
     "launguage": "en",
-    "image": "https://shop.tiktok.com/favicon.ico"
+    "image": "https://lf16-tiktok-common.tiktokcdn-us.com/obj/tiktok-web-common-tx/i18n_ecom_fe/tiktok_shop_web_mono/apps/homepage_desktop/static/image/tts-logo-light.28ce4ad8.png"
   }
 ]

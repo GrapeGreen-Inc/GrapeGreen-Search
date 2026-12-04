@@ -9,6 +9,7 @@
       "blog.google"
     ],
     "meta tags": [
+      "color-scheme",
       "optimize_experiments",
       "description",
       "og:type",
@@ -17,10 +18,9 @@
       "og:image",
       "og:site_name",
       "og:url",
-      "twitter:card",
-      "twitter:url"
+      "twitter:card"
     ],
-    "popular": 25,
+    "popular": 44,
     "launguage": "en",
     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SocialShare_gradient.max-1440x810.jpg"
   }

@@ -1,27 +1,26 @@
 [
   {
-    "title": "Tom Clancy's The Division 2 - Xbox One, PS4 and PC | Ubisoft (US)",
+    "title": "Ubisoft | Welcome to the official Ubisoft website",
     "url": "https://www.ubisoft.com/",
-    "description": "Official Website. The Division 2 is a true RPG that offers more variety in missions and challenges, a new end-game, and fresh innovations to engage players for years to come. The Division 2 available now on PS4, Xbox One and PC.",
+    "description": "Welcome to the official website for Ubisoft, creator of Assassin's Creed, Just Dance, Tom Clancy's video game series, Rayman, Far Cry, Watch Dogs and many others. Learn more about our breathtaking games here!",
     "keywords": [
       "ubisoft",
       "ubisoft-com",
       "ubisoft.com"
     ],
     "meta tags": [
-      "mobile-web-app-capable",
-      "theme-color",
-      "application-name",
-      "apple-mobile-web-app-capable",
-      "apple-mobile-web-app-status-bar-style",
-      "msapplication-tooltip",
-      "msapplication-config",
-      "msapplication-tilecolor",
-      "msapplication-tileimage",
-      "description"
+      "description",
+      "og:title",
+      "og:description",
+      "og:image",
+      "twitter:card",
+      "twitter:title",
+      "twitter:description",
+      "twitter:image",
+      "next-size-adjust"
     ],
-    "popular": 27,
+    "popular": 57,
     "launguage": "en",
-    "image": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/3FYr0BWQBNMOtsszigyDo4/b059325673b4a0d2809eae94c9b74053/tctd2-meta_images_default-960x540.jpg"
+    "image": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/6v8ALR81SgkPhJu48ByOdo/7c2f1c8b10cff19155f929bb8cbd5843/ubi-share.jpg"
   }
 ]
