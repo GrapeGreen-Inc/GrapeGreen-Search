@@ -1,0 +1,27 @@
+[
+  {
+    "title": "People Inc. - America's Largest Digital & Print Publisher",
+    "url": "https://www.people.inc/",
+    "description": "People Inc. is owned by People Incorporated, formerly IAC. Learn more about IAC’s transition…",
+    "keywords": [
+      "people",
+      "people-inc",
+      "people.inc"
+    ],
+    "meta tags": [
+      "og:type",
+      "og:locale",
+      "format-detection",
+      "msapplication-tilecolor",
+      "theme-color",
+      "og:url",
+      "robots",
+      "description",
+      "og:description",
+      "og:title"
+    ],
+    "popular": 48,
+    "launguage": "en",
+    "image": "https://images.prismic.io/ddhomepage/aIqLO6Tt2nPbZlRQ_social-share.png?auto=format,compress&rect=223,0,1194,624&w=1200&h=627"
+  }
+]

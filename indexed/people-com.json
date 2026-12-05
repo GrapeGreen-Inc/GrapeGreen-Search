@@ -1,0 +1,27 @@
+[
+  {
+    "title": "People.com | Celebrity News, Exclusives, Photos and Videos",
+    "url": "https://people.com/",
+    "description": "Get breaking news and trending scoops on your favorite celebs, royals, true crime sagas, and more.",
+    "keywords": [
+      "people",
+      "people-com",
+      "people.com"
+    ],
+    "meta tags": [
+      "robots",
+      "applebot",
+      "description",
+      "emailvertical",
+      "sailthru.author",
+      "article:section",
+      "og:type",
+      "og:site_name",
+      "og:url",
+      "og:title"
+    ],
+    "popular": 74,
+    "launguage": "en",
+    "image": "https://people.com/thmb/p59pCo344i0_rNdqBqhEEvBxyQM=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(319x0:321x2)/people_social_image-60e0c8af9eb14624a5b55f2c29dbe25b.png"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Frogrammer - itch.io",
+    "url": "https://frogrammer.itch.io/",
+    "description": "reach out: ms.frogrammer@gmail.com hop in my server: Frogwell",
+    "keywords": [
+      "frogrammer",
+      "frogrammer-itch-io",
+      "frogrammer.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 42,
+    "launguage": "en",
+    "image": "https://frogrammer.itch.io/favicon.ico"
+  }
+]

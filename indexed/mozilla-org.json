@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Internet for people, not profit — Mozilla Global",
+    "url": "https://www.mozilla.org/",
+    "description": "Mozilla is the not-for-profit behind the lightning fast Firefox browser. We put people over profit to give everyone more power online.",
+    "keywords": [
+      "mozilla",
+      "mozilla-org",
+      "mozilla.org"
+    ],
+    "meta tags": [
+      "description",
+      "og:type",
+      "og:site_name",
+      "og:locale",
+      "og:url",
+      "og:image",
+      "og:title",
+      "og:description",
+      "fb:page_id",
+      "twitter:card"
+    ],
+    "popular": 20,
+    "launguage": "en",
+    "image": "https://www.mozilla.org/media/img/m24/og.3a69dffad83e.png"
+  }
+]

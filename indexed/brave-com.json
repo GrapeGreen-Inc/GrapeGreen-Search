@@ -1,0 +1,27 @@
+[
+  {
+    "title": "The browser that puts you first | Brave",
+    "url": "https://brave.com/",
+    "description": "The Brave browser is a fast, private and secure web browser for PC, Mac and mobile. Download now to enjoy a faster ad-free browsing experience that saves data and battery life by blocking tracking software.",
+    "keywords": [
+      "brave",
+      "brave-com",
+      "brave.com"
+    ],
+    "meta tags": [
+      "generator",
+      "description",
+      "apple-itunes-app",
+      "og:title",
+      "og:description",
+      "og:type",
+      "og:url",
+      "og:locale",
+      "og:locale:alternate",
+      "og:image"
+    ],
+    "popular": 73,
+    "launguage": "en",
+    "image": "https://brave.com/home-assets/images/brave-home-og.png"
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "title": "Help Centre",
+    "url": "https://help.joinmastodon.org/",
+    "description": "Common questions, support tutorials, and community standards for mastodon.social",
+    "keywords": [
+      "help",
+      "help-joinmastodon-org",
+      "help.joinmastodon.org"
+    ],
+    "meta tags": [
+      "apple-mobile-web-app-capable",
+      "format-detection",
+      "description",
+      "author"
+    ],
+    "popular": 77,
+    "launguage": "en",
+    "image": "https://d33v4339jhl8k0.cloudfront.net/docs/assets/640bbbf68ca4460845b4a504/images/698e3dfa2a604bd1c9af8c20/Mastodon_logotype_(simple)_new_hue.svg.png"
+  }
+]

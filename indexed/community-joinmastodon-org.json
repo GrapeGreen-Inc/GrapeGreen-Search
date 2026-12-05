@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Mastodon Community Forum",
+    "url": "https://community.joinmastodon.org/",
+    "description": "Powered by Discourse, best viewed with JavaScript enabled",
+    "keywords": [
+      "community",
+      "community-joinmastodon-org",
+      "community.joinmastodon.org"
+    ],
+    "meta tags": [
+      "description",
+      "generator",
+      "theme-color",
+      "color-scheme",
+      "discourse-track-view-session-id",
+      "og:site_name",
+      "og:type",
+      "twitter:card",
+      "og:image",
+      "og:url"
+    ],
+    "popular": 30,
+    "launguage": "en",
+    "image": "https://europe1.discourse-cdn.com/flex014/uploads/mastodon_community/original/1X/8298596cf16279e9f9af044e0e098343e0203085.svg"
+  }
+]

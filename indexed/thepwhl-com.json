@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Home | PWHL - Professional Women's Hockey League",
+    "url": "https://www.thepwhl.com/",
+    "description": "The Professional Women's Hockey League features the best women's hockey players in the world and is blazing the trail for the future of the sport.",
+    "keywords": [
+      "thepwhl",
+      "thepwhl-com",
+      "thepwhl.com"
+    ],
+    "meta tags": [
+      "robots",
+      "twitter:domain",
+      "twitter:card",
+      "twitter:site",
+      "og:title",
+      "twitter:title",
+      "description",
+      "og:description",
+      "twitter:description",
+      "og:image"
+    ],
+    "popular": 68,
+    "launguage": "en",
+    "image": "https://res.cloudinary.com/pwhl-low/image/upload/c_fill,w_600/c_mpad,h_630,w_1200/q_auto/f_jpg/PWHL_Logo_Logotype_Ultra_Violet_cgbt5r?_a=DATAiZUqZAA0"
+  }
+]

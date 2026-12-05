@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Little Ghost - itch.io",
+    "url": "https://littleghost2021.itch.io/",
+    "description": "Explore Little Ghost - itch.io on littleghost2021.itch.io.",
+    "keywords": [
+      "littleghost2021",
+      "littleghost2021-itch-io",
+      "littleghost2021.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 60,
+    "launguage": "en",
+    "image": "https://littleghost2021.itch.io/favicon.ico"
+  }
+]

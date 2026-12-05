@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Wesleyan University | Home",
+    "url": "https://www.wesleyan.edu/",
+    "description": "Founded in 1831, Wesleyan University is a leading liberal arts and sciences university located in the heart of Connecticut.",
+    "keywords": [
+      "wesleyan",
+      "wesleyan-edu",
+      "wesleyan.edu"
+    ],
+    "meta tags": [
+      "description",
+      "og:url",
+      "og:image",
+      "og:image:url",
+      "og:image:secure_url",
+      "og:image:type",
+      "og:image:width",
+      "og:image:height",
+      "og:image:alt",
+      "og:description"
+    ],
+    "popular": 62,
+    "launguage": "en",
+    "image": "https://www.wesleyan.edu/about/_images/about_contact_landinghero_1440x715.jpg"
+  }
+]

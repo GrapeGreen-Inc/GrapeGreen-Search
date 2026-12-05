@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Interacting with Global Privacy Control",
+    "url": "https://global-privacy-control.vercel.app/",
+    "description": "Learn how to detect the “Global Privacy Control” (GPC) signal, a proposed specification backed by over a dozen organizations.",
+    "keywords": [
+      "global-privacy-control",
+      "global-privacy-control-vercel-app",
+      "global-privacy-control.vercel.app"
+    ],
+    "meta tags": [
+      "robots",
+      "referrer",
+      "handheldfriendly",
+      "title",
+      "description",
+      "og:type",
+      "og:url",
+      "og:title",
+      "og:description",
+      "og:image"
+    ],
+    "popular": 28,
+    "launguage": "en",
+    "image": "https://globalprivacycontrol.org/img/gpc-social-big.jpg"
+  }
+]

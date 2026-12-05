@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Oliver Kuso - itch.io",
+    "url": "https://oliver-kuso.itch.io/",
+    "description": "Explore Oliver Kuso - itch.io on oliver-kuso.itch.io.",
+    "keywords": [
+      "oliver-kuso",
+      "oliver-kuso-itch-io",
+      "oliver-kuso.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 23,
+    "launguage": "en",
+    "image": "https://oliver-kuso.itch.io/favicon.ico"
+  }
+]
