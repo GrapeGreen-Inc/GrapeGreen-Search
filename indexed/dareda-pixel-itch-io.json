@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Dareda - itch.io",
+    "url": "https://dareda-pixel.itch.io/",
+    "description": "Explore Dareda - itch.io on dareda-pixel.itch.io.",
+    "keywords": [
+      "dareda-pixel",
+      "dareda-pixel-itch-io",
+      "dareda-pixel.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 84,
+    "launguage": "en",
+    "image": "https://dareda-pixel.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "title": "Landing | Adam Learns notes",
+    "url": "https://notes.adamlearns.com/",
+    "description": "Hi, everyone! I’ve decided to ditch the digital-course site I had here at adamlearns.com.",
+    "keywords": [
+      "notes",
+      "notes-adamlearns-com",
+      "notes.adamlearns.com"
+    ],
+    "meta tags": [
+      "generator",
+      "og:title",
+      "og:type",
+      "og:url",
+      "og:locale",
+      "og:description",
+      "og:site_name",
+      "twitter:card"
+    ],
+    "popular": 78,
+    "launguage": "en",
+    "image": "https://notes.adamlearns.com/favicon.svg"
+  }
+]

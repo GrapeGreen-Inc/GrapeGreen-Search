@@ -1,36 +1,19 @@
 [
   {
-    "title": "TikTok - Make Your Day",
+    "title": "Explore - Find your favorite videos on TikTok",
     "url": "https://www.tiktok.com/",
-    "description": "TikTok - trends start here. On a device or on the web, viewers can watch and discover millions of personalized short videos. Download the app to get started.",
+    "description": "Discover the latest TikTok videos on our Explore page. Stay up-to-date on the latest trends and explore your interests here!",
     "keywords": [
       "tiktok",
       "tiktok-com",
-      "tiktok.com",
-      "tik tok",
-      "musically",
-      "mobile video",
-      "short-form video",
-      "tick tock",
-      "tic tok",
-      "tic toc",
-      "tictok",
-      "тик ток"
+      "tiktok.com"
     ],
     "meta tags": [
       "pumbaa-ctx",
-      "google",
-      "format-detection",
-      "keywords",
-      "description",
-      "robots",
-      "applicable-device",
-      "og:image",
-      "twitter:image",
-      "og:url"
+      "description"
     ],
-    "popular": 39,
+    "popular": 27,
     "launguage": "en",
-    "image": "https://sf-static.tiktokcdn.com/obj/eden-sg/uhtyvueh7nulogpoguhm/tiktok-icon2.png"
+    "image": "https://www.tiktok.com/favicon.ico"
   }
 ]

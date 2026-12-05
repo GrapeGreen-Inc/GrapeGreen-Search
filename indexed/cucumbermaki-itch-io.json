@@ -1,0 +1,25 @@
+[
+  {
+    "title": "Cucumber Maki - itch.io",
+    "url": "https://cucumbermaki.itch.io/",
+    "description": "We are a small sushi-sized game studio that makes sushi-sized videos games.",
+    "keywords": [
+      "cucumbermaki",
+      "cucumbermaki-itch-io",
+      "cucumbermaki.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card"
+    ],
+    "popular": 49,
+    "launguage": "en",
+    "image": "https://cucumbermaki.itch.io/favicon.ico"
+  }
+]

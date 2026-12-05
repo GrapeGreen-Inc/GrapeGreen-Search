@@ -1,0 +1,27 @@
+[
+  {
+    "title": "The Independent Daily Edition",
+    "url": "https://edition.independent.co.uk/",
+    "description": "Explore The Independent Daily Edition on edition.independent.co.uk.",
+    "keywords": [
+      "edition",
+      "edition-independent-co-uk",
+      "edition.independent.co.uk"
+    ],
+    "meta tags": [
+      "description",
+      "theme-color",
+      "pugpigboltreaderversion",
+      "mobile-web-app-capable",
+      "apple-itunes-app",
+      "globalsign-domain-verification",
+      "og:title",
+      "og:image",
+      "og:url",
+      "og:type"
+    ],
+    "popular": 40,
+    "launguage": "en",
+    "image": "https://edition.independent.co.uk/pugpig_assets/icon512x512.png"
+  }
+]

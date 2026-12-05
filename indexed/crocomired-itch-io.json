@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Emma Galler - itch.io",
+    "url": "https://crocomired.itch.io/",
+    "description": "Explore Emma Galler - itch.io on crocomired.itch.io.",
+    "keywords": [
+      "crocomired",
+      "crocomired-itch-io",
+      "crocomired.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 80,
+    "launguage": "en",
+    "image": "https://crocomired.itch.io/favicon.ico"
+  }
+]

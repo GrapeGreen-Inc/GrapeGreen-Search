@@ -1,0 +1,27 @@
+[
+  {
+    "title": "troopsushi - itch.io",
+    "url": "https://troopsushi.itch.io/",
+    "description": "Artist, Graphic Designer, Film-Maker, Musician, Writer, Modder, and Game Developer.",
+    "keywords": [
+      "troopsushi",
+      "troopsushi-itch-io",
+      "troopsushi.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 44,
+    "launguage": "en",
+    "image": "https://troopsushi.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "filgreen3 - itch.io",
+    "url": "https://filgreen3.itch.io/",
+    "description": "contact@filgreen.space",
+    "keywords": [
+      "filgreen3",
+      "filgreen3-itch-io",
+      "filgreen3.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card"
+    ],
+    "popular": 34,
+    "launguage": "en",
+    "image": "https://filgreen3.itch.io/favicon.ico"
+  }
+]

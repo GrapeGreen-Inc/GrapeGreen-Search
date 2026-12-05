@@ -1,0 +1,27 @@
+[
+  {
+    "title": "JAWA11 â€“ Portal Teknologi Cloud, Server & Infrastruktur IT",
+    "url": "https://store-cloudfoundry.org/",
+    "description": "JAWA11 menghadirkan informasi lengkap seputar teknologi cloud, server, infrastruktur IT, DevOps, virtualisasi, keamanan siber, serta solusi digital modern untuk bisnis dan pengembang.",
+    "keywords": [
+      "store-cloudfoundry",
+      "store-cloudfoundry-org",
+      "store-cloudfoundry.org"
+    ],
+    "meta tags": [
+      "description",
+      "og:site_name",
+      "og:title",
+      "og:description",
+      "og:type",
+      "og:url",
+      "og:image",
+      "og:image:width",
+      "og:image:height",
+      "twitter:card"
+    ],
+    "popular": 40,
+    "launguage": "en",
+    "image": "https://ik.imagekit.io/xesbrzczb/JAWA11/cloud.png"
+  }
+]

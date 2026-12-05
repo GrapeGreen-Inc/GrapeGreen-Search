@@ -1,0 +1,26 @@
+[
+  {
+    "title": "thecatamites - itch.io",
+    "url": "https://thecatamites.itch.io/",
+    "description": "==HARMONYZONE.ORG OFFICIAL COMMERCE UNIT - FABULOUS VIDEOGAMES, LIVING DEATH==",
+    "keywords": [
+      "thecatamites",
+      "thecatamites-itch-io",
+      "thecatamites.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 70,
+    "launguage": "en",
+    "image": "https://thecatamites.itch.io/favicon.ico"
+  }
+]

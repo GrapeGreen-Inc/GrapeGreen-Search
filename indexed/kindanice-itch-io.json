@@ -1,0 +1,27 @@
+[
+  {
+    "title": "kindanice - itch.io",
+    "url": "https://kindanice.itch.io/",
+    "description": "Explore kindanice - itch.io on kindanice.itch.io.",
+    "keywords": [
+      "kindanice",
+      "kindanice-itch-io",
+      "kindanice.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 33,
+    "launguage": "en",
+    "image": "https://kindanice.itch.io/favicon.ico"
+  }
+]

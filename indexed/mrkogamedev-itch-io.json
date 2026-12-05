@@ -1,0 +1,27 @@
+[
+  {
+    "title": "mrkogamedev - itch.io",
+    "url": "https://mrkogamedev.itch.io/",
+    "description": "Explore mrkogamedev - itch.io on mrkogamedev.itch.io.",
+    "keywords": [
+      "mrkogamedev",
+      "mrkogamedev-itch-io",
+      "mrkogamedev.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 78,
+    "launguage": "en",
+    "image": "https://mrkogamedev.itch.io/favicon.ico"
+  }
+]

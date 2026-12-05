@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Jawdan's Links",
+    "url": "https://links.jawdan.dev/",
+    "description": "I'm a programmer who mainly focuses on gamedev and does the occasional art thing!",
+    "keywords": [
+      "links",
+      "links-jawdan-dev",
+      "links.jawdan.dev"
+    ],
+    "meta tags": [
+      "og:title",
+      "og:description",
+      "og:url",
+      "og:type",
+      "profile:username",
+      "og:image",
+      "og:image:secure_url",
+      "og:image:height",
+      "og:image:type",
+      "og:image:width"
+    ],
+    "popular": 58,
+    "launguage": "en",
+    "image": "https://links.jawdan.dev/profile.png"
+  }
+]

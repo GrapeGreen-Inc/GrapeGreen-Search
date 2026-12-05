@@ -1,0 +1,27 @@
+[
+  {
+    "title": "patrickgh3 - itch.io",
+    "url": "https://patrickgh3.itch.io/",
+    "description": "Hi! :) I'm Patrick. This is my itch account for some jam games and small projects. See my personal website for my other projects and more about me. You can also see my commercial games on itch.io at https://patricktraynor.itch.io/",
+    "keywords": [
+      "patrickgh3",
+      "patrickgh3-itch-io",
+      "patrickgh3.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 61,
+    "launguage": "en",
+    "image": "https://patrickgh3.itch.io/favicon.ico"
+  }
+]

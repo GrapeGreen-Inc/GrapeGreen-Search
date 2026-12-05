@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Jawdan - itch.io",
+    "url": "https://jawdandev.itch.io/",
+    "description": "Explore Jawdan - itch.io on jawdandev.itch.io.",
+    "keywords": [
+      "jawdandev",
+      "jawdandev-itch-io",
+      "jawdandev.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 34,
+    "launguage": "en",
+    "image": "https://jawdandev.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Welcome to Steam",
+    "url": "https://store.steampowered.com/",
+    "description": "Steam is the ultimate destination for playing, discussing, and creating games.",
+    "keywords": [
+      "store",
+      "store-steampowered-com",
+      "store.steampowered.com"
+    ],
+    "meta tags": [
+      "theme-color",
+      "twitter:card",
+      "description",
+      "twitter:site",
+      "og:title",
+      "twitter:title",
+      "og:type",
+      "fb:app_id",
+      "og:site",
+      "og:url"
+    ],
+    "popular": 45,
+    "launguage": "en",
+    "image": "https://cdn.akamai.steamstatic.com/store/home/store_home_share.jpg"
+  }
+]

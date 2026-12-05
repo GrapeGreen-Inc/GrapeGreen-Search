@@ -1,0 +1,25 @@
+[
+  {
+    "title": "Terry Cavanagh - itch.io",
+    "url": "https://terrycavanagh.itch.io/",
+    "description": "Hello, internet user! I'm Terry, and I'm an independent game designer. Welcome to my itch page!",
+    "keywords": [
+      "terrycavanagh",
+      "terrycavanagh-itch-io",
+      "terrycavanagh.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card"
+    ],
+    "popular": 69,
+    "launguage": "en",
+    "image": "https://terrycavanagh.itch.io/favicon.ico"
+  }
+]

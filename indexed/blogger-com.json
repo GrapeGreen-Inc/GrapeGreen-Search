@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Blogger.com - Create a unique and beautiful blog easily.",
+    "url": "https://www.blogger.com/",
+    "description": "Publish your passions your way. Whether you’d like to share your knowledge, experiences or the latest news, create a unique and beautiful blog.",
+    "keywords": [
+      "blogger",
+      "blogger-com",
+      "blogger.com"
+    ],
+    "meta tags": [
+      "description",
+      "theme-color",
+      "og:title",
+      "og:type",
+      "og:url",
+      "og:image",
+      "og:description",
+      "twitter:card",
+      "twitter:site",
+      "twitter:creator"
+    ],
+    "popular": 22,
+    "launguage": "en",
+    "image": "https://www.blogger.com/about/img/social/facebook-1200x630.jpg"
+  }
+]

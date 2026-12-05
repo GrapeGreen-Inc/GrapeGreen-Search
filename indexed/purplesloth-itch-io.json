@@ -1,0 +1,25 @@
+[
+  {
+    "title": "PurpleSloth - itch.io",
+    "url": "https://purplesloth.itch.io/",
+    "description": "We are an explicitly political Studio that understands itself as queer feminist and emancipatory. A full list of positions we hold cannot be generated, but we generally oppose systems of oppression and try to empower those subjected to said systems.",
+    "keywords": [
+      "purplesloth",
+      "purplesloth-itch-io",
+      "purplesloth.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card"
+    ],
+    "popular": 56,
+    "launguage": "en",
+    "image": "https://purplesloth.itch.io/favicon.ico"
+  }
+]

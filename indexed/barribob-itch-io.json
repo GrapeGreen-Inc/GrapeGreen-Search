@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Barribob - itch.io",
+    "url": "https://barribob.itch.io/",
+    "description": "Hey! I am a hobbyist game developer and pixel artist. I love incremental and deck-builder games!",
+    "keywords": [
+      "barribob",
+      "barribob-itch-io",
+      "barribob.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 85,
+    "launguage": "en",
+    "image": "https://barribob.itch.io/favicon.ico"
+  }
+]

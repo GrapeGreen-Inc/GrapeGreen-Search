@@ -1,0 +1,26 @@
+[
+  {
+    "title": "mokadevs - itch.io",
+    "url": "https://mokadevs.itch.io/",
+    "description": "Hi!! I'm Moka, a gamedev and a vtuber. I'm eternally jumping between projects- what comes next? Who's to say! Whatever excites me in the moment, basically. If I can make something that moves you in some way, I would be happy!",
+    "keywords": [
+      "mokadevs",
+      "mokadevs-itch-io",
+      "mokadevs.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card"
+    ],
+    "popular": 49,
+    "launguage": "en",
+    "image": "https://mokadevs.itch.io/favicon.ico"
+  }
+]

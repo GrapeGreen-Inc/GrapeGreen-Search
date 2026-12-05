@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The Glomp - itch.io",
+    "url": "https://therealglomp.itch.io/",
+    "description": "hello i am the glomp and i cook up games in a big witches cauldron",
+    "keywords": [
+      "therealglomp",
+      "therealglomp-itch-io",
+      "therealglomp.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 64,
+    "launguage": "en",
+    "image": "https://therealglomp.itch.io/favicon.ico"
+  }
+]

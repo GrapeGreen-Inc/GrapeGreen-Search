@@ -10,11 +10,18 @@
     ],
     "meta tags": [
       "robots",
+      "og:image",
+      "og:image:secure_url",
+      "og:image:width",
+      "og:image:height",
+      "og:image:alt",
+      "twitter:card",
+      "twitter:image",
       "generator",
       "msapplication-tileimage"
     ],
-    "popular": 33,
+    "popular": 61,
     "launguage": "en",
-    "image": "https://nephio.org/wp-content/uploads/sites/6/2022/04/cropped-Nephio_Favicon2-300x300.png"
+    "image": "https://nephio.org/wp-content/uploads/sites/6/2023/04/nephio-social.png"
   }
 ]

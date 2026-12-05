@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Mortistar - itch.io",
+    "url": "https://mortistar.itch.io/",
+    "description": "Explore Mortistar - itch.io on mortistar.itch.io.",
+    "keywords": [
+      "mortistar",
+      "mortistar-itch-io",
+      "mortistar.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 52,
+    "launguage": "en",
+    "image": "https://mortistar.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "doruk - itch.io",
+    "url": "https://fuzul.itch.io/",
+    "description": "work featured elsewhere",
+    "keywords": [
+      "fuzul",
+      "fuzul-itch-io",
+      "fuzul.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 62,
+    "launguage": "en",
+    "image": "https://fuzul.itch.io/favicon.ico"
+  }
+]

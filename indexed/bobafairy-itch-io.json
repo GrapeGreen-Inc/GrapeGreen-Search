@@ -1,0 +1,26 @@
+[
+  {
+    "title": "BobaFairy - itch.io",
+    "url": "https://bobafairy.itch.io/",
+    "description": "Hey there. I make games. That's about it.",
+    "keywords": [
+      "bobafairy",
+      "bobafairy-itch-io",
+      "bobafairy.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 40,
+    "launguage": "en",
+    "image": "https://bobafairy.itch.io/favicon.ico"
+  }
+]

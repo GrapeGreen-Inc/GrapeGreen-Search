@@ -1,0 +1,25 @@
+[
+  {
+    "title": "DanHJMW - itch.io",
+    "url": "https://danhjmw.itch.io/",
+    "description": "Explore DanHJMW - itch.io on danhjmw.itch.io.",
+    "keywords": [
+      "danhjmw",
+      "danhjmw-itch-io",
+      "danhjmw.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card"
+    ],
+    "popular": 43,
+    "launguage": "en",
+    "image": "https://danhjmw.itch.io/favicon.ico"
+  }
+]

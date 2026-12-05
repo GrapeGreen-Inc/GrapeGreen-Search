@@ -13,13 +13,14 @@
       "og:site_name",
       "twitter:account_id",
       "itch:path",
+      "twitter:creator",
       "twitter:title",
       "twitter:description",
       "twitter:site",
       "twitter:card",
       "twitter:image"
     ],
-    "popular": 69,
+    "popular": 52,
     "launguage": "en",
     "image": "https://ophanimkei.itch.io/favicon.ico"
   }

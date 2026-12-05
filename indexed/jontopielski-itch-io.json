@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Jon Topielski - itch.io",
+    "url": "https://jontopielski.itch.io/",
+    "description": "hey i'm jon, makin' games with godot and other small tools / engines :)",
+    "keywords": [
+      "jontopielski",
+      "jontopielski-itch-io",
+      "jontopielski.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 46,
+    "launguage": "en",
+    "image": "https://jontopielski.itch.io/favicon.ico"
+  }
+]

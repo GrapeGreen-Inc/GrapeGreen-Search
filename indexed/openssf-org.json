@@ -10,13 +10,18 @@
     ],
     "meta tags": [
       "robots",
+      "og:image",
+      "og:image:secure_url",
+      "og:image:width",
+      "og:image:height",
+      "og:image:alt",
+      "twitter:card",
+      "twitter:image",
       "generator",
-      "tec-api-version",
-      "tec-api-origin",
-      "msapplication-tileimage"
+      "tec-api-version"
     ],
-    "popular": 77,
+    "popular": 41,
     "launguage": "en",
-    "image": "https://openssf.org/wp-content/uploads/2021/09/cropped-favicon-300x300.png"
+    "image": "https://openssf.org/wp-content/uploads/2024/02/Open-Source-Security-Foundation-OpenSSF-Logo.png"
   }
 ]

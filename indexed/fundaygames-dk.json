@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Funday Games",
+    "url": "https://www.fundaygames.dk/",
+    "description": "An incremental game wrapped inside an unsettling mystery. Part workplace simulator, part optimization game, and part surreal short story, it blends methodical progression with a growing sense that something behind the walls of TOPTECH Industries is profoundly wrong.",
+    "keywords": [
+      "fundaygames",
+      "fundaygames-dk",
+      "fundaygames.dk"
+    ],
+    "meta tags": [
+      "og:site_name",
+      "og:title",
+      "og:url",
+      "og:type",
+      "og:image",
+      "og:image:width",
+      "og:image:height",
+      "twitter:title",
+      "twitter:image",
+      "twitter:url"
+    ],
+    "popular": 31,
+    "launguage": "en",
+    "image": "http://static1.squarespace.com/static/65c9e9aeae18be4563f23048/t/6763d23c3913d24975cfb759/1734595132457/Funday_logo_square_white_1024.png?format=1500w"
+  }
+]

@@ -2,24 +2,19 @@
   {
     "title": "Telegram for macOS",
     "url": "https://macos.telegram.org/",
-    "description": "Experience Telegram on your mac in a swift and seamless way.",
+    "description": "Download Telegram for macOS and explore what you can do with Telegram on your Mac.",
     "keywords": [
       "macos",
       "macos-telegram-org",
       "macos.telegram.org"
     ],
     "meta tags": [
-      "og:title",
-      "og:image",
-      "og:site_name",
-      "og:description",
-      "fb:app_id",
-      "vk:app_id",
-      "apple-itunes-app",
-      "telegram:channel"
+      "description",
+      "color-scheme",
+      "theme-color"
     ],
-    "popular": 26,
+    "popular": 37,
     "launguage": "en",
-    "image": "https://osx.telegram.org/updates/site/logo.png"
+    "image": "https://macos.telegram.org/img/apple-touch-icon.png"
   }
 ]
