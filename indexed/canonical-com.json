@@ -1,27 +1,27 @@
 [
   {
-    "title": "Trusted open source for enterprises | Canonical",
+    "title": "Charmcraft 4.5 documentation",
     "url": "https://canonical.com/",
-    "description": "Drive innovation with trusted enterprise open source from Canonical — simple, cost-effective, and supported.",
+    "description": "Charmcraft is the command-line tool for initializing, packaging, and publishing Juju charms.",
     "keywords": [
       "canonical",
       "canonical-com",
       "canonical.com"
     ],
     "meta tags": [
+      "color-scheme",
       "description",
-      "copydoc",
-      "author",
-      "discourse-url",
-      "theme-color",
-      "twitter:account_id",
-      "twitter:site",
+      "og:title",
       "og:type",
       "og:url",
-      "og:site_name"
+      "og:site_name",
+      "og:description",
+      "og:image",
+      "og:image:alt",
+      "readthedocs-project-slug"
     ],
-    "popular": 32,
+    "popular": 64,
     "launguage": "en",
-    "image": "https://assets.ubuntu.com/v1/c797f1d7-og_%20canonical.png"
+    "image": "https://assets.ubuntu.com/v1/cc828679-docs_illustration.svg"
   }
 ]

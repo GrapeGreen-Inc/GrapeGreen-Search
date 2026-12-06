@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Ada Null - itch.io",
+    "url": "https://worldenddisk.itch.io/",
+    "description": "Makes games sometimes.",
+    "keywords": [
+      "worldenddisk",
+      "worldenddisk-itch-io",
+      "worldenddisk.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 58,
+    "launguage": "en",
+    "image": "https://worldenddisk.itch.io/favicon.ico"
+  }
+]

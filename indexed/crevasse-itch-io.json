@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Ovidiu Tepes - itch.io",
+    "url": "https://crevasse.itch.io/",
+    "description": "Explore Ovidiu Tepes - itch.io on crevasse.itch.io.",
+    "keywords": [
+      "crevasse",
+      "crevasse-itch-io",
+      "crevasse.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 60,
+    "launguage": "en",
+    "image": "https://crevasse.itch.io/favicon.ico"
+  }
+]

@@ -1,6 +1,6 @@
 [
   {
-    "title": "Trending - Ubuntu Social",
+    "title": "Explore - Ubuntu Social",
     "url": "https://ubuntu.social/",
     "description": "Mastodon server for official Ubuntu Members. This server is hosted and managed by Canonical.\nTo learn more about Ubuntu Membership, please visit: https://ubuntu.com/community/membership",
     "keywords": [
@@ -20,7 +20,7 @@
       "og:description",
       "og:image"
     ],
-    "popular": 28,
+    "popular": 53,
     "launguage": "en",
     "image": "https://cdn.masto.host/ubuntusocial/site_uploads/files/000/000/004/@1x/f8f9ea7a5622e60e.png"
   }

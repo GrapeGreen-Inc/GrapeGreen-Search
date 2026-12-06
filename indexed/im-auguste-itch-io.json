@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Auguste - itch.io",
+    "url": "https://im-auguste.itch.io/",
+    "description": "Please contact me via email: renegadeknightauguste@gmail.com",
+    "keywords": [
+      "im-auguste",
+      "im-auguste-itch-io",
+      "im-auguste.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 36,
+    "launguage": "en",
+    "image": "https://im-auguste.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "helllst4r - itch.io",
+    "url": "https://helllst4r.itch.io/",
+    "description": "Game design student based in CA",
+    "keywords": [
+      "helllst4r",
+      "helllst4r-itch-io",
+      "helllst4r.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 35,
+    "launguage": "en",
+    "image": "https://helllst4r.itch.io/favicon.ico"
+  }
+]

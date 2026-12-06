@@ -1,0 +1,26 @@
+[
+  {
+    "title": "starmaidgames - itch.io",
+    "url": "https://starmaidgames.itch.io/",
+    "description": "Explore starmaidgames - itch.io on starmaidgames.itch.io.",
+    "keywords": [
+      "starmaidgames",
+      "starmaidgames-itch-io",
+      "starmaidgames.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 35,
+    "launguage": "en",
+    "image": "https://starmaidgames.itch.io/favicon.ico"
+  }
+]
