@@ -1,0 +1,26 @@
+[
+  {
+    "title": "orbitaldot - itch.io",
+    "url": "https://orbitaldot.itch.io/",
+    "description": "Explore orbitaldot - itch.io on orbitaldot.itch.io.",
+    "keywords": [
+      "orbitaldot",
+      "orbitaldot-itch-io",
+      "orbitaldot.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 75,
+    "launguage": "en",
+    "image": "https://orbitaldot.itch.io/favicon.ico"
+  }
+]

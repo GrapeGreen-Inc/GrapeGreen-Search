@@ -1,27 +1,27 @@
 [
   {
-    "title": "Charmcraft 4.5 documentation",
+    "title": "MicroK8s | Canonical",
     "url": "https://canonical.com/",
-    "description": "Charmcraft is the command-line tool for initializing, packaging, and publishing Juju charms.",
+    "description": "High availability Kubernetes with autonomous clusters. MicroK8s is the simplest production-grade conformant K8s for edge and IoT, on Linux, Windows, and macOS.",
     "keywords": [
       "canonical",
       "canonical-com",
       "canonical.com"
     ],
     "meta tags": [
-      "color-scheme",
       "description",
-      "og:title",
+      "copydoc",
+      "author",
+      "discourse-url",
+      "theme-color",
+      "twitter:account_id",
+      "twitter:site",
       "og:type",
       "og:url",
-      "og:site_name",
-      "og:description",
-      "og:image",
-      "og:image:alt",
-      "readthedocs-project-slug"
+      "og:site_name"
     ],
-    "popular": 64,
+    "popular": 36,
     "launguage": "en",
-    "image": "https://assets.ubuntu.com/v1/cc828679-docs_illustration.svg"
+    "image": "https://assets.ubuntu.com/v1/c797f1d7-og_%20canonical.png"
   }
 ]

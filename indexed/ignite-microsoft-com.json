@@ -2,13 +2,15 @@
   {
     "title": "Your home for Microsoft Ignite",
     "url": "https://ignite.microsoft.com/",
-    "description": "Microsoft Ignite delivers major announcements, deep technical learning, and direct access to the people shaping what’s coming next. Register, explore sessions and labs, and see who’s speaking.",
+    "description": "Microsoft Ignite on-demand | Sessions, highlights and more",
     "keywords": [
       "ignite",
       "ignite-microsoft-com",
       "ignite.microsoft.com"
     ],
     "meta tags": [
+      "theme-color",
+      "referrer",
       "description",
       "og:image",
       "og:title",
@@ -16,12 +18,10 @@
       "og:image:alt",
       "og:type",
       "twitter:title",
-      "twitter:description",
-      "twitter:image",
-      "twitter:image:alt"
+      "twitter:description"
     ],
-    "popular": 20,
+    "popular": 62,
     "launguage": "en",
-    "image": "https://eventtools.event.microsoft.com/cdn/Ignite2026/Phase_3_Tools/Open_Graph/FY27_Ignite_NewVisID_Event_OpenGraph_2_EventNameDate.jpg"
+    "image": "https://eventtools.event.microsoft.com/cdn/Ignite2026/Phase_5_Post/Open_Graph/FY27_Ignite_NewVisID_Event_OpenGraph_1_EventName.jpg"
   }
 ]

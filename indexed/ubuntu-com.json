@@ -1,8 +1,8 @@
 [
   {
-    "title": "Robotics documentation",
+    "title": "Ubuntu hardware",
     "url": "https://ubuntu.com/",
-    "description": "Ubuntu gives robotics teams a complete, production-grade platform to package, deploy, and maintain robot software at scale. The Canonical Robotics stack is your end-to-end infrastructure, from firs...",
+    "description": "Ubuntu hardware support documentation covers installing Ubuntu on non-PC hardware — including Raspberry Pi and RISC-V single-board computers — and building custom Ubuntu-based images for hardware n...",
     "keywords": [
       "ubuntu",
       "ubuntu-com",
@@ -20,7 +20,7 @@
       "description",
       "article:modified_time"
     ],
-    "popular": 40,
+    "popular": 62,
     "launguage": "en",
     "image": "https://assets.ubuntu.com/v1/cc828679-docs_illustration.svg"
   }

@@ -1,15 +1,17 @@
 [
   {
-    "title": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
+    "title": "Microsoft Events, Webinars, and Conferences",
     "url": "https://www.microsoft.com/",
-    "description": "Explore Microsoft products and services and support for your home or business. Shop Microsoft 365, Copilot, Teams, Xbox, Windows, Azure, Surface and more.",
+    "description": "Follow the latest technology innovations, build new skills, and connect with industry experts at a variety of Microsoft conferences, events, and webinars.",
     "keywords": [
       "microsoft",
       "microsoft-com",
       "microsoft.com",
-      "javascript",
-      "required",
-      "sign",
+      "working",
+      "script",
+      "disabled",
+      "click",
+      "submit",
       "continue"
     ],
     "meta tags": [
@@ -24,7 +26,7 @@
       "awa-cms",
       "description"
     ],
-    "popular": 57,
+    "popular": 54,
     "launguage": "en",
     "image": "https://www.microsoft.com/favicon.ico?v2"
   }
