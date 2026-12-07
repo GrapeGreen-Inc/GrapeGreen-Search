@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Team Lazerbeam - itch.io",
+    "url": "https://teamlazerbeam.itch.io/",
+    "description": "The shape of punk to come :D",
+    "keywords": [
+      "teamlazerbeam",
+      "teamlazerbeam-itch-io",
+      "teamlazerbeam.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 84,
+    "launguage": "en",
+    "image": "https://teamlazerbeam.itch.io/favicon.ico"
+  }
+]

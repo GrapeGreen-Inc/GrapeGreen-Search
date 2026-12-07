@@ -1,0 +1,27 @@
+[
+  {
+    "title": "ztul - itch.io",
+    "url": "https://ztul.itch.io/",
+    "description": "Explore ztul - itch.io on ztul.itch.io.",
+    "keywords": [
+      "ztul",
+      "ztul-itch-io",
+      "ztul.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 52,
+    "launguage": "en",
+    "image": "https://ztul.itch.io/favicon.ico"
+  }
+]

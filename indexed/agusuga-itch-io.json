@@ -1,0 +1,26 @@
+[
+  {
+    "title": "agusuga - itch.io",
+    "url": "https://agusuga.itch.io/",
+    "description": "Explore agusuga - itch.io on agusuga.itch.io.",
+    "keywords": [
+      "agusuga",
+      "agusuga-itch-io",
+      "agusuga.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 44,
+    "launguage": "en",
+    "image": "https://agusuga.itch.io/favicon.ico"
+  }
+]

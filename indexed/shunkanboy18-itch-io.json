@@ -1,0 +1,26 @@
+[
+  {
+    "title": "俊 - itch.io",
+    "url": "https://shunkanboy18.itch.io/",
+    "description": "Explore 俊 - itch.io on shunkanboy18.itch.io.",
+    "keywords": [
+      "shunkanboy18",
+      "shunkanboy18-itch-io",
+      "shunkanboy18.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card"
+    ],
+    "popular": 62,
+    "launguage": "en",
+    "image": "https://shunkanboy18.itch.io/favicon.ico"
+  }
+]

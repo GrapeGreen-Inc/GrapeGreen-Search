@@ -1,0 +1,27 @@
+[
+  {
+    "title": "freds72 - itch.io",
+    "url": "https://freds72.itch.io/",
+    "description": "Other PICO-8 games and experiments can be found at PICO-8 BBS.",
+    "keywords": [
+      "freds72",
+      "freds72-itch-io",
+      "freds72.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 28,
+    "launguage": "en",
+    "image": "https://freds72.itch.io/favicon.ico"
+  }
+]

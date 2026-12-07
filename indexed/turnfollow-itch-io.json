@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Turnfollow - itch.io",
+    "url": "https://turnfollow.itch.io/",
+    "description": "Explore Turnfollow - itch.io on turnfollow.itch.io.",
+    "keywords": [
+      "turnfollow",
+      "turnfollow-itch-io",
+      "turnfollow.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 55,
+    "launguage": "en",
+    "image": "https://turnfollow.itch.io/favicon.ico"
+  }
+]

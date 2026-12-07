@@ -1,0 +1,26 @@
+[
+  {
+    "title": "hedgefield - itch.io",
+    "url": "https://hedgefield.itch.io/",
+    "description": "Hey there! I'm Hedgefield, a dutch indie game developer creating narrative-driven games about fascinating places, weird mysteries, and the tiny joys of life.",
+    "keywords": [
+      "hedgefield",
+      "hedgefield-itch-io",
+      "hedgefield.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 51,
+    "launguage": "en",
+    "image": "https://hedgefield.itch.io/favicon.ico"
+  }
+]

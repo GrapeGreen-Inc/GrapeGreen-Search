@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Everest Pipkin - itch.io",
+    "url": "https://everestpipkin.itch.io/",
+    "description": "Tabletop Roleplaying Games",
+    "keywords": [
+      "everestpipkin",
+      "everestpipkin-itch-io",
+      "everestpipkin.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 42,
+    "launguage": "en",
+    "image": "https://everestpipkin.itch.io/favicon.ico"
+  }
+]

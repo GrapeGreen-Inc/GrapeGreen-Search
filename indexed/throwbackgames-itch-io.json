@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Throwback Games - itch.io",
+    "url": "https://throwbackgames.itch.io/",
+    "description": "Throwback Games is an independent, one-man-operation dedicated to game creation. 'Jam It' - a 2-on-2 basketball game - is the debut release, with more game ideas in the pipeline.",
+    "keywords": [
+      "throwbackgames",
+      "throwbackgames-itch-io",
+      "throwbackgames.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 45,
+    "launguage": "en",
+    "image": "https://throwbackgames.itch.io/favicon.ico"
+  }
+]

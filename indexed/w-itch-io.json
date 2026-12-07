@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Anna Anthropy - itch.io",
+    "url": "https://w.itch.io/",
+    "description": "Anna Anne Anthropy is a game designer, educator, and cyborg based in Chicago. Her work spans digital indie games and tabletop role-playing. She has over a decade of experience teaching and lecturing about game design and has written a bunch of books.",
+    "keywords": [
+      "w",
+      "w-itch-io",
+      "w.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 34,
+    "launguage": "en",
+    "image": "https://w.itch.io/favicon.ico"
+  }
+]

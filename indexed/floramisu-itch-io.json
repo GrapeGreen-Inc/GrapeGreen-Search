@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Floramisu - itch.io",
+    "url": "https://floramisu.itch.io/",
+    "description": "Hello! I'm Florisam, an artist, writer and visual novel dev from Argentina. I love exploring new ways of telling stories, and visual novels are a wonderful way to do so.",
+    "keywords": [
+      "floramisu",
+      "floramisu-itch-io",
+      "floramisu.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 82,
+    "launguage": "en",
+    "image": "https://floramisu.itch.io/favicon.ico"
+  }
+]

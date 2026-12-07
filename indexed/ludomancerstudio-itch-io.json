@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Ludomancer Studio - itch.io",
+    "url": "https://ludomancerstudio.itch.io/",
+    "description": "Welcome to the Ludomancer's tower!",
+    "keywords": [
+      "ludomancerstudio",
+      "ludomancerstudio-itch-io",
+      "ludomancerstudio.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 66,
+    "launguage": "en",
+    "image": "https://ludomancerstudio.itch.io/favicon.ico"
+  }
+]

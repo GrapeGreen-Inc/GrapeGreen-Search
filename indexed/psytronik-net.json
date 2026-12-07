@@ -1,0 +1,28 @@
+[
+  {
+    "title": "Welcome to Psytronik Software!",
+    "url": "https://www.psytronik.net/",
+    "description": "Psytronik Software - Releasing new software for retro computers!",
+    "keywords": [
+      "psytronik",
+      "psytronik-net",
+      "psytronik.net",
+      "software",
+      "zx",
+      "spectrum",
+      "commodore",
+      "64",
+      "vic",
+      "20",
+      "retro",
+      "games"
+    ],
+    "meta tags": [
+      "description",
+      "keywords"
+    ],
+    "popular": 20,
+    "launguage": "en",
+    "image": "https://www.psytronik.net/favicon.ico"
+  }
+]

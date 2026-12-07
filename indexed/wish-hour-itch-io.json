@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Wish Hour - itch.io",
+    "url": "https://wish-hour.itch.io/",
+    "description": "Wish Hour is a small team making short stories about connection. Games: ✦ Angel Offline",
+    "keywords": [
+      "wish-hour",
+      "wish-hour-itch-io",
+      "wish-hour.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 30,
+    "launguage": "en",
+    "image": "https://wish-hour.itch.io/favicon.ico"
+  }
+]

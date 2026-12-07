@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Megastyle - itch.io",
+    "url": "https://megastyle.itch.io/",
+    "description": "Also available from Megastyle",
+    "keywords": [
+      "megastyle",
+      "megastyle-itch-io",
+      "megastyle.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 70,
+    "launguage": "en",
+    "image": "https://megastyle.itch.io/favicon.ico"
+  }
+]

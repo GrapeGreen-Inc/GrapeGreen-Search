@@ -1,0 +1,26 @@
+[
+  {
+    "title": "prikarin - itch.io",
+    "url": "https://prikarin.itch.io/",
+    "description": "Hello, there! I'm Pri (She/They), an Argentinian queer indie game developer and writer based in Spain who loves telling stories. Apart from game development and writing, I'm a hobbyist singer and lyricist who sometimes writes songs for her games!",
+    "keywords": [
+      "prikarin",
+      "prikarin-itch-io",
+      "prikarin.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 55,
+    "launguage": "en",
+    "image": "https://prikarin.itch.io/favicon.ico"
+  }
+]

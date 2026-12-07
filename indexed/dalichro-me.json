@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Dalichrome",
+    "url": "https://www.dalichro.me/",
+    "description": "Projects and process: indie games, pixel art, figure drawing, and software—documented in fog-tinted pixels",
+    "keywords": [
+      "dalichro",
+      "dalichro-me",
+      "dalichro.me"
+    ],
+    "meta tags": [
+      "description",
+      "robots",
+      "referrer",
+      "og:site_name",
+      "og:type",
+      "og:title",
+      "og:description",
+      "og:url",
+      "og:image",
+      "twitter:card"
+    ],
+    "popular": 29,
+    "launguage": "en",
+    "image": "https://storage.ghost.io/c/06/c0/06c0c89d-2c57-4d21-9ee0-0aa036db84ff/content/images/2025/08/link-banner-dalichrome-v3-x2-1.png"
+  }
+]

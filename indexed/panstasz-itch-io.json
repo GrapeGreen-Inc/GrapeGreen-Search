@@ -1,0 +1,27 @@
+[
+  {
+    "title": "panstasz - itch.io",
+    "url": "https://panstasz.itch.io/",
+    "description": "keep up the good work",
+    "keywords": [
+      "panstasz",
+      "panstasz-itch-io",
+      "panstasz.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 73,
+    "launguage": "en",
+    "image": "https://panstasz.itch.io/favicon.ico"
+  }
+]

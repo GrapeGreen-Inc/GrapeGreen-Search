@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Vlambeer - itch.io",
+    "url": "https://vlambeer.itch.io/",
+    "description": "VLAMBEER IS A DUTCH INDEPENDENT GAME STUDIO made up of Jan Willem Nijman, bringing back arcade games since 1638.",
+    "keywords": [
+      "vlambeer",
+      "vlambeer-itch-io",
+      "vlambeer.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 50,
+    "launguage": "en",
+    "image": "https://vlambeer.itch.io/favicon.ico"
+  }
+]

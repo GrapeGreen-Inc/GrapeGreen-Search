@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Aqarius - itch.io",
+    "url": "https://aqarius.itch.io/",
+    "description": "Independently developed games for modern and retro formats.",
+    "keywords": [
+      "aqarius",
+      "aqarius-itch-io",
+      "aqarius.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 30,
+    "launguage": "en",
+    "image": "https://aqarius.itch.io/favicon.ico"
+  }
+]

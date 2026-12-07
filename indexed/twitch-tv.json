@@ -9,18 +9,18 @@
       "twitch.tv"
     ],
     "meta tags": [
-      "description",
-      "og:title",
-      "og:site_name",
-      "twitter:site",
-      "al:ios:url",
       "twitter:app:url:ipad",
-      "twitter:app:url:iphone",
-      "twitter:app:url:googleplay",
+      "og:url",
+      "description",
+      "og:site_name",
+      "fb:app_id",
+      "al:ios:url",
+      "robots",
       "title",
-      "og:description"
+      "twitter:title",
+      "twitter:description"
     ],
-    "popular": 30,
+    "popular": 40,
     "launguage": "en",
     "image": "https://static-cdn.jtvnw.net/ttv-static-metadata/twitch_logo3.jpg"
   }

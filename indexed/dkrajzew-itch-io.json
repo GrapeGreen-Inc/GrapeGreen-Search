@@ -1,0 +1,27 @@
+[
+  {
+    "title": "dkrajzew - itch.io",
+    "url": "https://dkrajzew.itch.io/",
+    "description": "A long-time hobby programmer.",
+    "keywords": [
+      "dkrajzew",
+      "dkrajzew-itch-io",
+      "dkrajzew.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 63,
+    "launguage": "en",
+    "image": "https://dkrajzew.itch.io/favicon.ico"
+  }
+]

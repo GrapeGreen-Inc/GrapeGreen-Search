@@ -1,0 +1,26 @@
+[
+  {
+    "title": "meganekun_e - itch.io",
+    "url": "https://meganekun-e.itch.io/",
+    "description": "Hiii! I'm Julien - I do lots of art (kinda) :D",
+    "keywords": [
+      "meganekun-e",
+      "meganekun-e-itch-io",
+      "meganekun-e.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 24,
+    "launguage": "en",
+    "image": "https://meganekun-e.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "OXY - itch.io",
+    "url": "https://oxy6.itch.io/",
+    "description": "LUXURY BRAND SINCE 2023",
+    "keywords": [
+      "oxy6",
+      "oxy6-itch-io",
+      "oxy6.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 53,
+    "launguage": "en",
+    "image": "https://oxy6.itch.io/favicon.ico"
+  }
+]

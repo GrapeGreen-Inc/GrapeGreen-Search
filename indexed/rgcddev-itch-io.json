@@ -1,0 +1,27 @@
+[
+  {
+    "title": "RGCD.DEV - itch.io",
+    "url": "https://rgcddev.itch.io/",
+    "description": "Other games we've worked on...",
+    "keywords": [
+      "rgcddev",
+      "rgcddev-itch-io",
+      "rgcddev.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 54,
+    "launguage": "en",
+    "image": "https://rgcddev.itch.io/favicon.ico"
+  }
+]
