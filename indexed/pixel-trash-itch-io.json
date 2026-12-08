@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Pixel Trash - itch.io",
+    "url": "https://pixel-trash.itch.io/",
+    "description": "My Ongoing or Completed Larger Projects",
+    "keywords": [
+      "pixel-trash",
+      "pixel-trash-itch-io",
+      "pixel-trash.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card"
+    ],
+    "popular": 57,
+    "launguage": "en",
+    "image": "https://pixel-trash.itch.io/favicon.ico"
+  }
+]

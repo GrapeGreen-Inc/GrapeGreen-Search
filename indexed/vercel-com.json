@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Agentic Infrastructure - Vercel",
+    "url": "https://vercel.com/",
+    "description": "The autonomous stack for every app and agent.",
+    "keywords": [
+      "vercel",
+      "vercel-com",
+      "vercel.com"
+    ],
+    "meta tags": [
+      "next-size-adjust",
+      "theme-color",
+      "color-scheme",
+      "description",
+      "robots",
+      "trace-attributes",
+      "mobile-web-app-capable",
+      "apple-mobile-web-app-title",
+      "apple-mobile-web-app-status-bar-style",
+      "og:title"
+    ],
+    "popular": 41,
+    "launguage": "en",
+    "image": "https://lishhsx6kmthaacj.public.blob.vercel-storage.com/og-home-not-x.png"
+  }
+]

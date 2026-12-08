@@ -1,0 +1,26 @@
+[
+  {
+    "title": "ben.moradavison - itch.io",
+    "url": "https://benmoradavison.itch.io/",
+    "description": "Explore ben.moradavison - itch.io on benmoradavison.itch.io.",
+    "keywords": [
+      "benmoradavison",
+      "benmoradavison-itch-io",
+      "benmoradavison.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 62,
+    "launguage": "en",
+    "image": "https://benmoradavison.itch.io/favicon.ico"
+  }
+]

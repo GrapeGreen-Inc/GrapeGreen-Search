@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Pjf238 - itch.io",
+    "url": "https://pjf238.itch.io/",
+    "description": "Explore Pjf238 - itch.io on pjf238.itch.io.",
+    "keywords": [
+      "pjf238",
+      "pjf238-itch-io",
+      "pjf238.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 43,
+    "launguage": "en",
+    "image": "https://pjf238.itch.io/favicon.ico"
+  }
+]

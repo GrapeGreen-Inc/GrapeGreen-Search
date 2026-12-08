@@ -1,0 +1,26 @@
+[
+  {
+    "title": "iLLe - itch.io",
+    "url": "https://ille.itch.io/",
+    "description": "Hi, I'm iLLe. I'm a solo dev with a love for retro aesthetics.",
+    "keywords": [
+      "ille",
+      "ille-itch-io",
+      "ille.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 52,
+    "launguage": "en",
+    "image": "https://ille.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Devin: the autonomous software engineer",
+    "url": "https://devin.ai/",
+    "description": "Devin is an AI coding agent and software engineer that helps developers build better software faster. Parallel cloud agents for serious engineering teams.",
+    "keywords": [
+      "devin",
+      "devin-ai",
+      "devin.ai"
+    ],
+    "meta tags": [
+      "next-size-adjust",
+      "description",
+      "og:title",
+      "og:description",
+      "og:url",
+      "og:site_name",
+      "og:locale",
+      "og:image",
+      "og:image:type",
+      "og:image:width"
+    ],
+    "popular": 48,
+    "launguage": "en",
+    "image": "https://devin.ai/assets/images/devin-og-new-logo.jpg"
+  }
+]

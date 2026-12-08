@@ -1,0 +1,27 @@
+[
+  {
+    "title": "belowdecent - itch.io",
+    "url": "https://belowdecent.itch.io/",
+    "description": "the worst of the average the best of the mediocre",
+    "keywords": [
+      "belowdecent",
+      "belowdecent-itch-io",
+      "belowdecent.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 61,
+    "launguage": "en",
+    "image": "https://belowdecent.itch.io/favicon.ico"
+  }
+]

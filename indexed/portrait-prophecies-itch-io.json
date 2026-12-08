@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Portrait Prophecies - itch.io",
+    "url": "https://portrait-prophecies.itch.io/",
+    "description": "Portrait Prophecies is one mentally ill goober creating free games, literature, comics and music until she dies or whatever.",
+    "keywords": [
+      "portrait-prophecies",
+      "portrait-prophecies-itch-io",
+      "portrait-prophecies.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 40,
+    "launguage": "en",
+    "image": "https://portrait-prophecies.itch.io/favicon.ico"
+  }
+]

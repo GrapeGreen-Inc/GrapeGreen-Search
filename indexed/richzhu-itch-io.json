@@ -1,0 +1,26 @@
+[
+  {
+    "title": "richZhu - itch.io",
+    "url": "https://richzhu.itch.io/",
+    "description": "Explore richZhu - itch.io on richzhu.itch.io.",
+    "keywords": [
+      "richzhu",
+      "richzhu-itch-io",
+      "richzhu.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 41,
+    "launguage": "en",
+    "image": "https://richzhu.itch.io/favicon.ico"
+  }
+]

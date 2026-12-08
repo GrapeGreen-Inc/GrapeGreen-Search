@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Zitta - itch.io",
+    "url": "https://zittacheng.itch.io/",
+    "description": "Personal contact: zittacheng@gmail.com",
+    "keywords": [
+      "zittacheng",
+      "zittacheng-itch-io",
+      "zittacheng.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 54,
+    "launguage": "en",
+    "image": "https://zittacheng.itch.io/favicon.ico"
+  }
+]

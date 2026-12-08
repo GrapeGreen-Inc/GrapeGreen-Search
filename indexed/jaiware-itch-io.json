@@ -1,0 +1,27 @@
+[
+  {
+    "title": "JAIWare - itch.io",
+    "url": "https://jaiware.itch.io/",
+    "description": "Explore JAIWare - itch.io on jaiware.itch.io.",
+    "keywords": [
+      "jaiware",
+      "jaiware-itch-io",
+      "jaiware.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 82,
+    "launguage": "en",
+    "image": "https://jaiware.itch.io/favicon.ico"
+  }
+]

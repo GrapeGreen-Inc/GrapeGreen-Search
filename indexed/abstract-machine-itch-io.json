@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Abstract Machine - itch.io",
+    "url": "https://abstract-machine.itch.io/",
+    "description": "I mostly make point and click games.",
+    "keywords": [
+      "abstract-machine",
+      "abstract-machine-itch-io",
+      "abstract-machine.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 78,
+    "launguage": "en",
+    "image": "https://abstract-machine.itch.io/favicon.ico"
+  }
+]

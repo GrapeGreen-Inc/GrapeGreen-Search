@@ -1,0 +1,25 @@
+[
+  {
+    "title": "ApeHardware - itch.io",
+    "url": "https://apehardware.itch.io/",
+    "description": "Some ape that makes weird indie games as a hobby.",
+    "keywords": [
+      "apehardware",
+      "apehardware-itch-io",
+      "apehardware.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card"
+    ],
+    "popular": 33,
+    "launguage": "en",
+    "image": "https://apehardware.itch.io/favicon.ico"
+  }
+]

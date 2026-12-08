@@ -1,0 +1,26 @@
+[
+  {
+    "title": "It's Nathan! - itch.io",
+    "url": "https://wizard-nate.itch.io/",
+    "description": "21 year old amateur game dev and artist. I hope to make indie games professionally one day, but right now I just do game jams with my friends. Games below are sorted in order made from newest to oldest.",
+    "keywords": [
+      "wizard-nate",
+      "wizard-nate-itch-io",
+      "wizard-nate.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 50,
+    "launguage": "en",
+    "image": "https://wizard-nate.itch.io/favicon.ico"
+  }
+]

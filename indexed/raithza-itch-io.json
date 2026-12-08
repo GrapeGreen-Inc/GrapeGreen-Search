@@ -1,0 +1,27 @@
+[
+  {
+    "title": "raithza - itch.io",
+    "url": "https://raithza.itch.io/",
+    "description": "Explore raithza - itch.io on raithza.itch.io.",
+    "keywords": [
+      "raithza",
+      "raithza-itch-io",
+      "raithza.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 27,
+    "launguage": "en",
+    "image": "https://raithza.itch.io/favicon.ico"
+  }
+]

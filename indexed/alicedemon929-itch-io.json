@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Alice Dickens - itch.io",
+    "url": "https://alicedemon929.itch.io/",
+    "description": "Amateur Artists 🎨Games🎮&MMD...",
+    "keywords": [
+      "alicedemon929",
+      "alicedemon929-itch-io",
+      "alicedemon929.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 40,
+    "launguage": "en",
+    "image": "https://alicedemon929.itch.io/favicon.ico"
+  }
+]

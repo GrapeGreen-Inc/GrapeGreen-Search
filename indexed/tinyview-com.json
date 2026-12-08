@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Tinyview Comics",
+    "url": "https://tinyview.com/",
+    "description": "Bite-sized comics for your coffee breaks! Whether you're a kid or a grown-up, a science fanatic or a political junkie, there's something for everyone on Tinyview.",
+    "keywords": [
+      "tinyview",
+      "tinyview-com",
+      "tinyview.com"
+    ],
+    "meta tags": [
+      "next-size-adjust",
+      "description",
+      "application-name",
+      "fb:app_id",
+      "msapplication-tilecolor",
+      "theme-color",
+      "og:title",
+      "og:description",
+      "og:url",
+      "og:site_name"
+    ],
+    "popular": 23,
+    "launguage": "en",
+    "image": "https://cdn.tinyview.com/tinyview/tinyview-fb-cover.jpg"
+  }
+]

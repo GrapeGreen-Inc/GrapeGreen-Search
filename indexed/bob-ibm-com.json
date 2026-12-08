@@ -1,0 +1,31 @@
+[
+  {
+    "title": "IBM Bob",
+    "url": "https://bob.ibm.com/",
+    "description": "AI SDLC (Software Development Lifecycle) partner.",
+    "keywords": [
+      "bob",
+      "bob-ibm-com",
+      "bob.ibm.com",
+      "ibm",
+      "ai",
+      "developer tools",
+      "signup"
+    ],
+    "meta tags": [
+      "description",
+      "languagecode",
+      "countrycode",
+      "searchtitle",
+      "focusarea",
+      "primarytaxonomyen",
+      "sitesection",
+      "primarytopic",
+      "productname",
+      "ut-codes"
+    ],
+    "popular": 43,
+    "launguage": "en",
+    "image": "https://bob.ibm.com/bob-og.png"
+  }
+]

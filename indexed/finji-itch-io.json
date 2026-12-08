@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Finji - itch.io",
+    "url": "https://finji.itch.io/",
+    "description": "Explore Finji - itch.io on finji.itch.io.",
+    "keywords": [
+      "finji",
+      "finji-itch-io",
+      "finji.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 30,
+    "launguage": "en",
+    "image": "https://finji.itch.io/favicon.ico"
+  }
+]

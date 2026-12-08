@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Vercel Community | Discussions, events, and projects",
+    "url": "https://community.vercel.com/",
+    "description": "Discover Vercel community discussions, projects, events, live sessions, meetups, and weekly updates.",
+    "keywords": [
+      "community",
+      "community-vercel-com",
+      "community.vercel.com"
+    ],
+    "meta tags": [
+      "next-size-adjust",
+      "description",
+      "application-name",
+      "og:title",
+      "og:description",
+      "og:url",
+      "og:site_name",
+      "og:locale",
+      "og:image",
+      "og:image:width"
+    ],
+    "popular": 30,
+    "launguage": "en",
+    "image": "https://community.vercel.com/events/open-graph/forum/home"
+  }
+]

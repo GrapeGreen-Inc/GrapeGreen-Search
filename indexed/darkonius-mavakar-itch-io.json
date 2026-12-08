@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Darkonius Mavakar - itch.io",
+    "url": "https://darkonius-mavakar.itch.io/",
+    "description": "Hello! Thanks for browsing my page, I am Darkonius Mavakar, and Indie GameDev from Italy that specialises in Game Design, Writing, a bit of Voice Acting, SFX work and I am ESPECIALLY specialized in Level Design!",
+    "keywords": [
+      "darkonius-mavakar",
+      "darkonius-mavakar-itch-io",
+      "darkonius-mavakar.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 58,
+    "launguage": "en",
+    "image": "https://darkonius-mavakar.itch.io/favicon.ico"
+  }
+]

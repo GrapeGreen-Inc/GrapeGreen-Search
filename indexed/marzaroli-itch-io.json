@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Marzaroli - itch.io",
+    "url": "https://marzaroli.itch.io/",
+    "description": "Recently left my job as a software dev to learn how to make games using Unity.",
+    "keywords": [
+      "marzaroli",
+      "marzaroli-itch-io",
+      "marzaroli.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 53,
+    "launguage": "en",
+    "image": "https://marzaroli.itch.io/favicon.ico"
+  }
+]

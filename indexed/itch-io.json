@@ -1,8 +1,8 @@
 [
   {
-    "title": "Download the latest indie games - itch.io",
+    "title": "ArbitraryMetric - itch.io",
     "url": "https://itch.io/",
-    "description": "itch.io is a simple way to find, download and distribute indie games online. Whether you're a developer looking to upload your game or just someone looking for something new to play itch.io has you covered.",
+    "description": "I should be able to! Let me sort out a build & throw it at a tester tomorrow to make sure that nothing breaks and I'll get back to you when it's live :D",
     "keywords": [
       "itch",
       "itch-io",
@@ -16,11 +16,10 @@
       "og:title",
       "og:site_name",
       "twitter:account_id",
-      "twitter:site",
-      "twitter:title",
-      "twitter:card"
+      "itch:path",
+      "theme-color"
     ],
-    "popular": 20,
+    "popular": 38,
     "launguage": "en",
     "image": "https://itch.io/favicon.ico"
   }

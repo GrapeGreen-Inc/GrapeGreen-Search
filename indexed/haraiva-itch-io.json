@@ -1,0 +1,26 @@
+[
+  {
+    "title": "haraiva - itch.io",
+    "url": "https://haraiva.itch.io/",
+    "description": "im cecile and i make things on my computer",
+    "keywords": [
+      "haraiva",
+      "haraiva-itch-io",
+      "haraiva.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 30,
+    "launguage": "en",
+    "image": "https://haraiva.itch.io/favicon.ico"
+  }
+]

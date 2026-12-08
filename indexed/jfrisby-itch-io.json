@@ -1,0 +1,26 @@
+[
+  {
+    "title": "jfrisby - itch.io",
+    "url": "https://jfrisby.itch.io/",
+    "description": "Explore jfrisby - itch.io on jfrisby.itch.io.",
+    "keywords": [
+      "jfrisby",
+      "jfrisby-itch-io",
+      "jfrisby.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 39,
+    "launguage": "en",
+    "image": "https://jfrisby.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Attica Kish - itch.io",
+    "url": "https://octofan.itch.io/",
+    "description": "Hello, you can call me Attica Kish or Octofan! I'm an indie developer learning the ropes for visual novel and point-and-click games. I hope you enjoy what I put out!",
+    "keywords": [
+      "octofan",
+      "octofan-itch-io",
+      "octofan.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 54,
+    "launguage": "en",
+    "image": "https://octofan.itch.io/favicon.ico"
+  }
+]

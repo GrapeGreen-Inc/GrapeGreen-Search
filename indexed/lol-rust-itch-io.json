@@ -1,0 +1,27 @@
+[
+  {
+    "title": "lol_rust - itch.io",
+    "url": "https://lol-rust.itch.io/",
+    "description": "Explore lol_rust - itch.io on lol-rust.itch.io.",
+    "keywords": [
+      "lol-rust",
+      "lol-rust-itch-io",
+      "lol-rust.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 73,
+    "launguage": "en",
+    "image": "https://lol-rust.itch.io/favicon.ico"
+  }
+]

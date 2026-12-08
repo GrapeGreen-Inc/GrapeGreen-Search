@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Reliq Studios - itch.io",
+    "url": "https://reliq-studios.itch.io/",
+    "description": "Explore Reliq Studios - itch.io on reliq-studios.itch.io.",
+    "keywords": [
+      "reliq-studios",
+      "reliq-studios-itch-io",
+      "reliq-studios.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 75,
+    "launguage": "en",
+    "image": "https://reliq-studios.itch.io/favicon.ico"
+  }
+]

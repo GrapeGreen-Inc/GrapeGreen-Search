@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Draknek & Friends - itch.io",
+    "url": "https://draknek.itch.io/",
+    "description": "Explore Draknek & Friends - itch.io on draknek.itch.io.",
+    "keywords": [
+      "draknek",
+      "draknek-itch-io",
+      "draknek.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 42,
+    "launguage": "en",
+    "image": "https://draknek.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Nachin1998 - itch.io",
+    "url": "https://nachin1998.itch.io/",
+    "description": "Explore Nachin1998 - itch.io on nachin1998.itch.io.",
+    "keywords": [
+      "nachin1998",
+      "nachin1998-itch-io",
+      "nachin1998.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 40,
+    "launguage": "en",
+    "image": "https://nachin1998.itch.io/favicon.ico"
+  }
+]

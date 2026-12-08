@@ -1,0 +1,27 @@
+[
+  {
+    "title": "The Agent Skills Directory",
+    "url": "https://www.skills.sh/",
+    "description": "Discover and install skills for AI agents.",
+    "keywords": [
+      "skills",
+      "skills-sh",
+      "skills.sh"
+    ],
+    "meta tags": [
+      "next-size-adjust",
+      "description",
+      "og:title",
+      "og:description",
+      "og:url",
+      "og:site_name",
+      "og:locale",
+      "og:image",
+      "og:image:width",
+      "og:image:height"
+    ],
+    "popular": 85,
+    "launguage": "en",
+    "image": "https://www.skills.sh/og.jpeg"
+  }
+]

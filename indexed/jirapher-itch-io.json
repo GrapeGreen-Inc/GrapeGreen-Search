@@ -1,0 +1,27 @@
+[
+  {
+    "title": "jirapher - itch.io",
+    "url": "https://jirapher.itch.io/",
+    "description": "Explore jirapher - itch.io on jirapher.itch.io.",
+    "keywords": [
+      "jirapher",
+      "jirapher-itch-io",
+      "jirapher.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 25,
+    "launguage": "en",
+    "image": "https://jirapher.itch.io/favicon.ico"
+  }
+]

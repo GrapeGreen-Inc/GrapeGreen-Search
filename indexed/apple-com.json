@@ -1,8 +1,8 @@
 [
   {
-    "title": "Apple Pay - Apple",
+    "title": "Apple",
     "url": "https://www.apple.com/",
-    "description": "Pay easily in stores, online, and in apps — in full, over time, or with rewards — using the built-in privacy and security of your Apple device.",
+    "description": "Discover the innovative world of Apple and shop everything iPhone, iPad, Apple Watch, Mac, and Apple TV, plus explore accessories, entertainment, and expert device support.",
     "keywords": [
       "apple",
       "apple-com",
@@ -18,10 +18,10 @@
       "og:locale",
       "og:site_name",
       "og:type",
-      "twitter:site"
+      "analytics-track"
     ],
-    "popular": 33,
+    "popular": 32,
     "launguage": "en",
-    "image": "https://www.apple.com/v/apple-pay/w/images/meta/applepay__y5k3pljb97mq_og.png?202612011322"
+    "image": "https://www.apple.com/ac/structured-data/images/open_graph_logo.png?202610011401"
   }
 ]

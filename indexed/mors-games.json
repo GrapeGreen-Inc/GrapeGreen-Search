@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Mors Games",
+    "url": "https://mors.games/",
+    "description": "Games, tools, and ramblings by Mors.",
+    "keywords": [
+      "mors",
+      "mors-games",
+      "mors.games"
+    ],
+    "meta tags": [
+      "theme-color",
+      "description",
+      "og:title",
+      "og:description",
+      "og:type",
+      "og:url",
+      "og:image",
+      "twitter:card",
+      "twitter:creator",
+      "apple-mobile-web-app-title"
+    ],
+    "popular": 29,
+    "launguage": "en",
+    "image": "https://mors.games/_assets/mors-gaming.DQrTFkYE_1INhs4.png"
+  }
+]

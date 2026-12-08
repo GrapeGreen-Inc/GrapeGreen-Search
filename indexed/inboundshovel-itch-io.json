@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Shovel - itch.io",
+    "url": "https://inboundshovel.itch.io/",
+    "description": "Explore Shovel - itch.io on inboundshovel.itch.io.",
+    "keywords": [
+      "inboundshovel",
+      "inboundshovel-itch-io",
+      "inboundshovel.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 31,
+    "launguage": "en",
+    "image": "https://inboundshovel.itch.io/favicon.ico"
+  }
+]

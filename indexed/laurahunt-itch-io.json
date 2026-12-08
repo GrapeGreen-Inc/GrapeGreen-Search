@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Laura Hunt - itch.io",
+    "url": "https://laurahunt.itch.io/",
+    "description": "Explore Laura Hunt - itch.io on laurahunt.itch.io.",
+    "keywords": [
+      "laurahunt",
+      "laurahunt-itch-io",
+      "laurahunt.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 38,
+    "launguage": "en",
+    "image": "https://laurahunt.itch.io/favicon.ico"
+  }
+]

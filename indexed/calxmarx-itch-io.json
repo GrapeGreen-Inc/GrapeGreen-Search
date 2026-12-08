@@ -1,0 +1,26 @@
+[
+  {
+    "title": "calxmarx - itch.io",
+    "url": "https://calxmarx.itch.io/",
+    "description": "Greetings! I make small short games whenever I have time. (and motivation)",
+    "keywords": [
+      "calxmarx",
+      "calxmarx-itch-io",
+      "calxmarx.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 22,
+    "launguage": "en",
+    "image": "https://calxmarx.itch.io/favicon.ico"
+  }
+]

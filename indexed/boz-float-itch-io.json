@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Boz of Aesth - itch.io",
+    "url": "https://boz-float.itch.io/",
+    "description": "Hire Boz for freelance game design! https://caseyweeks.com/",
+    "keywords": [
+      "boz-float",
+      "boz-float-itch-io",
+      "boz-float.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 74,
+    "launguage": "en",
+    "image": "https://boz-float.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "adamgryu - itch.io",
+    "url": "https://adamgryu.itch.io/",
+    "description": "Welcome to my internet webpage!",
+    "keywords": [
+      "adamgryu",
+      "adamgryu-itch-io",
+      "adamgryu.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 78,
+    "launguage": "en",
+    "image": "https://adamgryu.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "title": "The Official NPR Shop – National Public Radio, Inc.",
+    "url": "https://shopnpr.org/",
+    "description": "National Public Radio, Inc.",
+    "keywords": [
+      "shopnpr",
+      "shopnpr-org",
+      "shopnpr.org",
+      "pixels",
+      "manager",
+      "sandbox"
+    ],
+    "meta tags": [
+      "theme-color",
+      "og:site_name",
+      "og:url",
+      "og:title",
+      "og:type",
+      "og:description",
+      "og:image",
+      "og:image:secure_url",
+      "og:image:width",
+      "og:image:height"
+    ],
+    "popular": 73,
+    "launguage": "en",
+    "image": "http://shopnpr.org/cdn/shop/files/npr-shop-avatar.png?v=1759268960"
+  }
+]

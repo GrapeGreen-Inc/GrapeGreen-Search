@@ -1,0 +1,26 @@
+[
+  {
+    "title": "EmberTheSunbro - itch.io",
+    "url": "https://emberthesunbro.itch.io/",
+    "description": "Other Games I Have Made",
+    "keywords": [
+      "emberthesunbro",
+      "emberthesunbro-itch-io",
+      "emberthesunbro.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 73,
+    "launguage": "en",
+    "image": "https://emberthesunbro.itch.io/favicon.ico"
+  }
+]

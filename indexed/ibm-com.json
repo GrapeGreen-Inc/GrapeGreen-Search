@@ -1,0 +1,27 @@
+[
+  {
+    "title": "IBM",
+    "url": "https://www.ibm.com/",
+    "description": "For more than a century, IBM has been a global technology innovator, leading advances in AI, automation and hybrid cloud solutions that help businesses grow.",
+    "keywords": [
+      "ibm",
+      "ibm-com",
+      "ibm.com"
+    ],
+    "meta tags": [
+      "languagecode",
+      "countrycode",
+      "searchtitle",
+      "focusarea",
+      "primarytaxonomyen",
+      "sitesection",
+      "primarytopic",
+      "contenttype",
+      "productname",
+      "pagetype"
+    ],
+    "popular": 62,
+    "launguage": "en",
+    "image": "https://www.ibm.com/content/dam/worldwide-content/creative-assets/s-migr/ul/g/18/f9/ibm_logo_pos_blue60_rgb.png/_jcr_content/renditions/cq5dam.web.1280.1280.jpeg"
+  }
+]

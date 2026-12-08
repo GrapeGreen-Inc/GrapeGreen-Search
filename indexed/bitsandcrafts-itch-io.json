@@ -1,0 +1,26 @@
+[
+  {
+    "title": "bitsandcrafts - itch.io",
+    "url": "https://bitsandcrafts.itch.io/",
+    "description": "ludum dare entries as an artist",
+    "keywords": [
+      "bitsandcrafts",
+      "bitsandcrafts-itch-io",
+      "bitsandcrafts.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card"
+    ],
+    "popular": 28,
+    "launguage": "en",
+    "image": "https://bitsandcrafts.itch.io/favicon.ico"
+  }
+]

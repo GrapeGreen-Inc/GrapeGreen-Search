@@ -1,0 +1,26 @@
+[
+  {
+    "title": "AsyncSystem - itch.io",
+    "url": "https://asyncsystem.itch.io/",
+    "description": "Async System est un studio de jeux vidéo indépendant qui s’émancipe des pratiques mises en œuvre dans l’industrie vidéoludique.",
+    "keywords": [
+      "asyncsystem",
+      "asyncsystem-itch-io",
+      "asyncsystem.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 77,
+    "launguage": "en",
+    "image": "https://asyncsystem.itch.io/favicon.ico"
+  }
+]

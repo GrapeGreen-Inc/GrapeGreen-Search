@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Figglewatts (Game Developer)",
+    "url": "https://figglewatts.co.uk/",
+    "description": "I'm an indie game developer. I've been making things since 2011. I'm currently working on a number of game projects which are detailed on this site.",
+    "keywords": [
+      "figglewatts",
+      "figglewatts-co-uk",
+      "figglewatts.co.uk"
+    ],
+    "meta tags": [
+      "generator",
+      "og:url",
+      "og:site_name",
+      "og:title",
+      "og:locale",
+      "og:type"
+    ],
+    "popular": 78,
+    "launguage": "en",
+    "image": "https://figglewatts.co.uk/img/favicon/apple-touch-icon.png"
+  }
+]

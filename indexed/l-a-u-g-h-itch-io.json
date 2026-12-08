@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Erik - itch.io",
+    "url": "https://l-a-u-g-h.itch.io/",
+    "description": "Join The Endless Empty Discord https://discord.gg/eJUvbkc",
+    "keywords": [
+      "l-a-u-g-h",
+      "l-a-u-g-h-itch-io",
+      "l-a-u-g-h.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 33,
+    "launguage": "en",
+    "image": "https://l-a-u-g-h.itch.io/favicon.ico"
+  }
+]

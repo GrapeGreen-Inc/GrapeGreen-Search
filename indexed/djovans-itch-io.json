@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Djovans - itch.io",
+    "url": "https://djovans.itch.io/",
+    "description": "-Game Designer sempre disposto a aprender e desenvolver algo novo! Alguns dos meus projetos ao lado ( ͡^ ͜ʖ ͡^)",
+    "keywords": [
+      "djovans",
+      "djovans-itch-io",
+      "djovans.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 50,
+    "launguage": "en",
+    "image": "https://djovans.itch.io/favicon.ico"
+  }
+]

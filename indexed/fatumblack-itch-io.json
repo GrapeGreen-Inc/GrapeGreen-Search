@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Fatum Black - itch.io",
+    "url": "https://fatumblack.itch.io/",
+    "description": "digital developer / music producer / writer from earth support me: fatumblack.com/donate",
+    "keywords": [
+      "fatumblack",
+      "fatumblack-itch-io",
+      "fatumblack.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 83,
+    "launguage": "en",
+    "image": "https://fatumblack.itch.io/favicon.ico"
+  }
+]

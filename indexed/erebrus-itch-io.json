@@ -1,0 +1,26 @@
+[
+  {
+    "title": "erebrus - itch.io",
+    "url": "https://erebrus.itch.io/",
+    "description": "Explore erebrus - itch.io on erebrus.itch.io.",
+    "keywords": [
+      "erebrus",
+      "erebrus-itch-io",
+      "erebrus.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 80,
+    "launguage": "en",
+    "image": "https://erebrus.itch.io/favicon.ico"
+  }
+]

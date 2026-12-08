@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Jacob White - itch.io",
+    "url": "https://jacob-white.itch.io/",
+    "description": "I am a Northampton based Programmer working in Unreal Engine, C++ and C#. I have had experience working on large group projects in VR and for consoles, as well as pursuing personal/commission projects on PC and Mobile.",
+    "keywords": [
+      "jacob-white",
+      "jacob-white-itch-io",
+      "jacob-white.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 38,
+    "launguage": "en",
+    "image": "https://jacob-white.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Kayla - itch.io",
+    "url": "https://kaylachu23.itch.io/",
+    "description": "Hello! I’m a 2D digital Artist currently searching for work in the field. I would love to collaborate with other creatives to work on a Video Game together!",
+    "keywords": [
+      "kaylachu23",
+      "kaylachu23-itch-io",
+      "kaylachu23.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 57,
+    "launguage": "en",
+    "image": "https://kaylachu23.itch.io/favicon.ico"
+  }
+]

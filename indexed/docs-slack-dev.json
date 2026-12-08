@@ -13,14 +13,14 @@
       "twitter:card",
       "og:url",
       "og:locale",
+      "google-site-verification",
       "docusaurus_locale",
       "docsearch:language",
       "docusaurus_version",
       "docusaurus_tag",
-      "docsearch:version",
-      "docsearch:docusaurus_tag"
+      "docsearch:version"
     ],
-    "popular": 32,
+    "popular": 76,
     "launguage": "en",
     "image": "https://docs.slack.dev/img/logos/favicon.ico"
   }
