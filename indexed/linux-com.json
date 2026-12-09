@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Linux.com - News For Open Source Professionals",
+    "url": "https://www.linux.com/",
+    "description": "Linux.com is the go-to resource for open source professionals to learn about the latest in Linux and open source technology, careers, best practices, and industry trends. Get news, information, and tutorials to help advance your next project or career – or just to simply stay informed.",
+    "keywords": [
+      "linux",
+      "linux-com",
+      "linux.com"
+    ],
+    "meta tags": [
+      "robots",
+      "description",
+      "og:locale",
+      "og:type",
+      "og:title",
+      "og:description",
+      "og:url",
+      "og:site_name",
+      "og:image",
+      "og:image:secure_url"
+    ],
+    "popular": 66,
+    "launguage": "en",
+    "image": "https://www.linux.com/wp-content/uploads/2019/08/ldc_social.jpg"
+  }
+]

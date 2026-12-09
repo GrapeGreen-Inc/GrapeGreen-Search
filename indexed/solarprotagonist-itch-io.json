@@ -1,0 +1,26 @@
+[
+  {
+    "title": "solarProtag - itch.io",
+    "url": "https://solarprotagonist.itch.io/",
+    "description": "Hi! I'm Solara / Sol, and I like making character focused visual novels, with themes primarily of love and found family!",
+    "keywords": [
+      "solarprotagonist",
+      "solarprotagonist-itch-io",
+      "solarprotagonist.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 50,
+    "launguage": "en",
+    "image": "https://solarprotagonist.itch.io/favicon.ico"
+  }
+]

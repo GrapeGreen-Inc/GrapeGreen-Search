@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Slecornu - itch.io",
+    "url": "https://slecornu.itch.io/",
+    "description": "Developed in the Godot engine.",
+    "keywords": [
+      "slecornu",
+      "slecornu-itch-io",
+      "slecornu.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 25,
+    "launguage": "en",
+    "image": "https://slecornu.itch.io/favicon.ico"
+  }
+]

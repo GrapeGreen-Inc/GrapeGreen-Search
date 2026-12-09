@@ -1,0 +1,25 @@
+[
+  {
+    "title": "麒麟蝙蝠 - itch.io",
+    "url": "https://kirinkoumori.itch.io/",
+    "description": "giraffe🦒 & bat🦇 yuri enthusiasts :)",
+    "keywords": [
+      "kirinkoumori",
+      "kirinkoumori-itch-io",
+      "kirinkoumori.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card"
+    ],
+    "popular": 36,
+    "launguage": "en",
+    "image": "https://kirinkoumori.itch.io/favicon.ico"
+  }
+]

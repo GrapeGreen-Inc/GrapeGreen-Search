@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Tigris Status",
+    "url": "https://status.tigrisdata.com/",
+    "description": "Latest service status for Tigris",
+    "keywords": [
+      "status",
+      "status-tigrisdata-com",
+      "status.tigrisdata.com"
+    ],
+    "meta tags": [
+      "theme-color",
+      "color-scheme",
+      "next-size-adjust",
+      "description",
+      "robots",
+      "og:title",
+      "og:description",
+      "og:url",
+      "og:site_name",
+      "og:locale"
+    ],
+    "popular": 62,
+    "launguage": "en",
+    "image": "https://status.tigrisdata.com/og-image.png"
+  }
+]

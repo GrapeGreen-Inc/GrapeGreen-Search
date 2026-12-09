@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Google's Year in Search",
+    "url": "https://trends.withgoogle.com/",
+    "description": "Explore the searches that shaped 2026, from Google Trends. #yearinsearch",
+    "keywords": [
+      "trends",
+      "trends-withgoogle-com",
+      "trends.withgoogle.com"
+    ],
+    "meta tags": [
+      "description",
+      "og:title",
+      "og:description",
+      "og:image",
+      "og:site_name",
+      "og:url",
+      "og:type",
+      "og:image:type",
+      "og:image:width",
+      "og:image:height"
+    ],
+    "popular": 62,
+    "launguage": "en",
+    "image": "https://storage.googleapis.com/gweb-yis-trends-prod-2026-media/media/images/yis_og_2026.2e16d0ba.fill-1200x630.format-jpeg.jpg"
+  }
+]

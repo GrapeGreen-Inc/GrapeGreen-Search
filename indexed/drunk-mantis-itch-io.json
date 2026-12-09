@@ -1,0 +1,27 @@
+[
+  {
+    "title": "drunk-mantis - itch.io",
+    "url": "https://drunk-mantis.itch.io/",
+    "description": "Good morning!!! I'm 兎角Tokaku, you can also call me drunk-mantis. I do art, writing and some programming. All I do is make games sometimes with my friends or by myself, thanks for stopping by. DMs about my games are welcomed!!",
+    "keywords": [
+      "drunk-mantis",
+      "drunk-mantis-itch-io",
+      "drunk-mantis.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 61,
+    "launguage": "en",
+    "image": "https://drunk-mantis.itch.io/favicon.ico"
+  }
+]

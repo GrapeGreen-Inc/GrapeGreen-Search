@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Demonward - itch.io",
+    "url": "https://demonward.itch.io/",
+    "description": "I'm an indie visual novel developer, currently working on the continuation of Best Friends for Dinner!, an unhinged Visual Novel about a Sheep and a Wolf's twisted bond.",
+    "keywords": [
+      "demonward",
+      "demonward-itch-io",
+      "demonward.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 77,
+    "launguage": "en",
+    "image": "https://demonward.itch.io/favicon.ico"
+  }
+]

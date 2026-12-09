@@ -1,0 +1,27 @@
+[
+  {
+    "title": "NinjaDaLua - itch.io",
+    "url": "https://ninjadalua.itch.io/",
+    "description": "NinjaDaLua studio is a solo Indie studio set on Brazil focused on creating stunning Visual Novels and RPGs! Hope you enjoy our games!",
+    "keywords": [
+      "ninjadalua",
+      "ninjadalua-itch-io",
+      "ninjadalua.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 46,
+    "launguage": "en",
+    "image": "https://ninjadalua.itch.io/favicon.ico"
+  }
+]

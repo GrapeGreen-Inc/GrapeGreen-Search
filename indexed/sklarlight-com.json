@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Welcome To Bonnie Springs! | sklarlight.com",
+    "url": "https://sklarlight.com/",
+    "description": "Far from home, where secrets spill, agony springs to mind, and there's time to kill.",
+    "keywords": [
+      "sklarlight",
+      "sklarlight-com",
+      "sklarlight.com"
+    ],
+    "meta tags": [
+      "robots",
+      "description",
+      "og:locale",
+      "og:type",
+      "og:title",
+      "og:description",
+      "og:url",
+      "og:site_name",
+      "article:modified_time",
+      "og:image"
+    ],
+    "popular": 60,
+    "launguage": "en",
+    "image": "https://sklarlight.com/wp-content/uploads/2025/12/HelpWantedPaperTiltBlue.png"
+  }
+]
