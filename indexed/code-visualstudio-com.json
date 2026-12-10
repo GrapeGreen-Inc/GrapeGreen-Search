@@ -9,8 +9,6 @@
       "code.visualstudio.com"
     ],
     "meta tags": [
-      "awa-expid",
-      "awa-env",
       "google-site-verification",
       "twitter:card",
       "twitter:site",
@@ -18,9 +16,10 @@
       "description",
       "og:title",
       "og:description",
-      "og:image"
+      "og:image",
+      "og:url"
     ],
-    "popular": 24,
+    "popular": 48,
     "launguage": "en",
     "image": "https://code.visualstudio.com/opengraphimg/opengraph-home.png"
   }

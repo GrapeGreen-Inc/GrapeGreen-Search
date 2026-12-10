@@ -18,10 +18,10 @@
       "og:type",
       "og:site_name",
       "og:image",
-      "twitter:card"
+      "og:image:width"
     ],
-    "popular": 22,
+    "popular": 36,
     "launguage": "en",
-    "image": "https://shopify.dev/images/social-share-24de3afa0326f705b84a0a98714acc192611e5a21ade3b7c8f2bd12ba7d1457f.jpg"
+    "image": "https://shopify.dev/og.png?path=%2Fdocs&v=17"
   }
 ]

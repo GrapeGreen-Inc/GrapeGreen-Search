@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Homestuck | Webcomics by Andrew Hussie",
+    "url": "https://www.homestuck.com/",
+    "description": "A tale about a boy and his friends and a game they play together. About 8,000 pages. Don't say we didn't warn you.",
+    "keywords": [
+      "homestuck",
+      "homestuck-com",
+      "homestuck.com"
+    ],
+    "meta tags": [
+      "format-detection",
+      "description",
+      "og:url",
+      "og:title",
+      "og:locale",
+      "og:description",
+      "og:image",
+      "og:image:type",
+      "og:image:height",
+      "og:image:width"
+    ],
+    "popular": 48,
+    "launguage": "en",
+    "image": "https://www.homestuck.com/favicon/apple-touch-icon.png"
+  }
+]

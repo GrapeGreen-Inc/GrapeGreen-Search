@@ -1,0 +1,36 @@
+[
+  {
+    "title": "Dinosaur Comics - December 9th, 2026 - awesome fun times!",
+    "url": "https://www.qwantz.com/",
+    "description": "this comic... might be the best comic?",
+    "keywords": [
+      "qwantz",
+      "qwantz-com",
+      "qwantz.com",
+      "dinosaur",
+      "comics",
+      "utahraptor",
+      "t-rex",
+      "dromiceiomimus",
+      "funny",
+      "humour",
+      "humor",
+      "constrained writing"
+    ],
+    "meta tags": [
+      "title",
+      "description",
+      "keywords",
+      "twitter:card",
+      "twitter:site",
+      "twitter:title",
+      "twitter:description",
+      "twitter:creator",
+      "twitter:image:src",
+      "og:url"
+    ],
+    "popular": 63,
+    "launguage": "en",
+    "image": "https://www.qwantz.com/comics/comic2-5250.png"
+  }
+]

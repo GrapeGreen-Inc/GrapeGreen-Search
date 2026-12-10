@@ -1,0 +1,27 @@
+[
+  {
+    "title": "The Perry Bible Fellowship - Offbeat comic strip by Nicholas Gurewitch. Includes archives, information about the author,",
+    "url": "https://pbfcomics.com/",
+    "description": "Offbeat comic strip by Nicholas Gurewitch. Includes archives, information about the author, and purchases.",
+    "keywords": [
+      "pbfcomics",
+      "pbfcomics-com",
+      "pbfcomics.com"
+    ],
+    "meta tags": [
+      "robots",
+      "description",
+      "twitter:card",
+      "twitter:title",
+      "twitter:description",
+      "og:title",
+      "og:description",
+      "og:type",
+      "og:url",
+      "og:site_name"
+    ],
+    "popular": 60,
+    "launguage": "en",
+    "image": "https://pbfcomics.com/wp-content/themes/Divi/PBF/images/thumbnail_placeholder.png"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "title": "xkcd: Restrictions",
+    "url": "https://xkcd.com/",
+    "description": "This work is licensed under a Creative Commons Attribution-NonCommercial 2.5 License.",
+    "keywords": [
+      "xkcd",
+      "xkcd-com",
+      "xkcd.com"
+    ],
+    "meta tags": [
+      "og:site_name",
+      "og:title",
+      "og:url",
+      "og:image",
+      "twitter:card"
+    ],
+    "popular": 29,
+    "launguage": "en",
+    "image": "https://imgs.xkcd.com/comics/restrictions_2x.png"
+  }
+]

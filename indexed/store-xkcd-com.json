@@ -1,0 +1,30 @@
+[
+  {
+    "title": "xkcd shop",
+    "url": "https://store.xkcd.com/",
+    "description": "xkcd shop",
+    "keywords": [
+      "store",
+      "store-xkcd-com",
+      "store.xkcd.com",
+      "pixels",
+      "manager",
+      "sandbox"
+    ],
+    "meta tags": [
+      "theme-color",
+      "og:site_name",
+      "og:url",
+      "og:title",
+      "og:type",
+      "og:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:title",
+      "twitter:description"
+    ],
+    "popular": 32,
+    "launguage": "en",
+    "image": "https://store.xkcd.com/favicon.ico"
+  }
+]

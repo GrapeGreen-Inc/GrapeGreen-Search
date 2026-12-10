@@ -1,8 +1,8 @@
 [
   {
-    "title": "MiLB Shop",
+    "title": "MiLB Shop | Official Minor League Baseball Hats & Gear",
     "url": "https://milbshop.com/",
-    "description": "MiLB Shop",
+    "description": "Shop officially licensed Minor League Baseball hats, jerseys, apparel and gifts. Find your favorite MiLB team's gear, New Era caps and Copa collections.",
     "keywords": [
       "milbshop",
       "milbshop-com",
@@ -12,6 +12,7 @@
       "sandbox"
     ],
     "meta tags": [
+      "optimiser",
       "theme-color",
       "og:site_name",
       "og:url",
@@ -20,10 +21,9 @@
       "og:description",
       "twitter:card",
       "twitter:title",
-      "twitter:description",
-      "google-site-verification"
+      "twitter:description"
     ],
-    "popular": 30,
+    "popular": 63,
     "launguage": "en",
     "image": "https://milbshop.com/cdn/shop/files/Favicon_32x32_32x32_72937f50-3140-471e-8915-b2971ac9d947.webp?crop=center&height=32&v=1790097956&width=32"
   }

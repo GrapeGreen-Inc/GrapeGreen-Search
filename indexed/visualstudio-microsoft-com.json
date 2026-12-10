@@ -9,19 +9,19 @@
       "visualstudio.microsoft.com"
     ],
     "meta tags": [
-      "description",
       "robots",
-      "og:locale",
-      "og:type",
+      "description",
       "og:title",
+      "twitter:title",
       "og:description",
+      "twitter:description",
+      "og:type",
       "og:url",
-      "og:site_name",
       "og:image",
-      "og:image:width"
+      "twitter:image"
     ],
-    "popular": 30,
+    "popular": 24,
     "launguage": "en",
-    "image": "https://visualstudio.microsoft.com/wp-content/uploads/2025/03/vscom-share-image.jpg"
+    "image": "https://visualstudio.microsoft.com/wp-content/uploads/2026/04/vscom-share-image.jpg"
   }
 ]

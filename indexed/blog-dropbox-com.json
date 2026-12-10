@@ -2,7 +2,7 @@
   {
     "title": "Work in Progress | Dropbox Blog",
     "url": "https://blog.dropbox.com/",
-    "description": "From storage to action: put AI to work in Dropbox",
+    "description": "Bring your files and conversations together with Dropbox and Slack",
     "keywords": [
       "blog",
       "blog-dropbox-com",
@@ -20,7 +20,7 @@
       "og:image",
       "twitter:card"
     ],
-    "popular": 55,
+    "popular": 62,
     "launguage": "en",
     "image": "https://aem.dropbox.com/cms/content/dam/dropbox/blog/files/2019/02/social_card_wip.png"
   }
