@@ -1,8 +1,8 @@
 [
   {
-    "title": "Home | Figma Weave's Knowledge Center",
+    "title": "Home | Figma Weave Knowledge Center",
     "url": "https://help.weavy.ai/",
-    "description": "Figma Weave's Knowledge Center",
+    "description": "Figma Weave Knowledge Center",
     "keywords": [
       "help",
       "help-weavy-ai",
@@ -20,7 +20,7 @@
       "twitter:image",
       "robots"
     ],
-    "popular": 71,
+    "popular": 84,
     "launguage": "en",
     "image": "https://help.weavy.ai/assets/favicon"
   }

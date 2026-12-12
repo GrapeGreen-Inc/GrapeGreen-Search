@@ -1,13 +1,13 @@
 [
   {
-    "title": "♫ 102.3 WPTM | Roanoke Rapids' Country Station",
+    "title": "Listen to Free Radio, Music & Podcasts Online | iHeart",
     "url": "https://www.iheart.com/",
-    "description": "iHeart. All your favorite music, podcasts, and radio stations available for free. Listen to thousands of live radio stations or create your own artist stations and playlists. Get the latest music and trending news, from your favorite artists and bands.",
+    "description": "Listen to free music, podcasts and thousands of live radio stations on iHeartRadio. Create artist stations and playlists from your favorite artists.",
     "keywords": [
       "iheart",
       "iheart-com",
       "iheart.com",
-      "radio",
+      "iheartradio",
       "internet",
       "music",
       "talk",
@@ -19,18 +19,18 @@
     ],
     "meta tags": [
       "mobile-web-app-capable",
-      "theme-color",
       "description",
-      "fb:app_id",
-      "fb:pages",
-      "og:type",
       "thumbnail",
-      "twitter:image",
+      "keywords",
+      "og:description",
       "og:image",
-      "og:description"
+      "og:title",
+      "og:type",
+      "twitter:card",
+      "twitter:description"
     ],
-    "popular": 66,
+    "popular": 48,
     "launguage": "en",
-    "image": "https://www.iheart.com/static/assets/fb_logo.png"
+    "image": "https://www.iheart.com/public/assets/fb_logo.png"
   }
 ]
