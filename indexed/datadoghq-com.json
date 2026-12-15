@@ -1,27 +1,27 @@
 [
   {
-    "title": "Autonomous Observability & Security Platform | Datadog",
+    "title": "Cloud Monitoring as a Service | Datadog",
     "url": "https://www.datadoghq.com/",
-    "description": "One AI platform to observe, secure, and act on any stack, any app, any agent.  Trusted by AI natives and the Fortune 500.",
+    "description": "See inside any stack, any app, at any scale, anywhere.",
     "keywords": [
       "datadoghq",
       "datadoghq-com",
       "datadoghq.com"
     ],
     "meta tags": [
+      "generator",
+      "msapplication-tilecolor",
+      "theme-color",
       "description",
-      "og:title",
-      "og:description",
-      "og:type",
-      "og:url",
-      "og:image",
+      "author",
       "twitter:card",
+      "twitter:site",
+      "twitter:creator",
       "twitter:title",
-      "twitter:description",
-      "twitter:image"
+      "twitter:description"
     ],
-    "popular": 52,
+    "popular": 38,
     "launguage": "en",
-    "image": "https://web-assets.dd-static.net/42588/1779225946-social-card-generic.png"
+    "image": "https://corp.dd-static.net/img/og/og-image-10-25.png?fit=crop&w=1200&h=630"
   }
 ]
