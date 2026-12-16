@@ -1,6 +1,6 @@
 [
   {
-    "title": "cloud-init 26.2 documentation",
+    "title": "cloud-init 26.2.1 documentation",
     "url": "https://docs.cloud-init.io/",
     "description": "Cloud-init documentation",
     "keywords": [
@@ -15,7 +15,7 @@
       "readthedocs-resolver-filename",
       "readthedocs-http-status"
     ],
-    "popular": 71,
+    "popular": 60,
     "launguage": "en",
     "image": "https://docs.cloud-init.io/favicon.ico"
   }

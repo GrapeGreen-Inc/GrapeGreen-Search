@@ -9,6 +9,7 @@
       "cognition.com"
     ],
     "meta tags": [
+      "next-size-adjust",
       "description",
       "ahrefs-site-verification",
       "og:title",
@@ -17,10 +18,9 @@
       "og:site_name",
       "og:image",
       "og:image:type",
-      "og:image:width",
-      "og:image:height"
+      "og:image:width"
     ],
-    "popular": 52,
+    "popular": 76,
     "launguage": "en",
     "image": "https://cognition.com/opengraph-image.jpg?opengraph-image.1mmg6fs-xw9so.jpg"
   }
