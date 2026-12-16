@@ -1,0 +1,27 @@
+[
+  {
+    "title": "MLB.com | The Official Site of Major League Baseball",
+    "url": "https://www.mlb.com/",
+    "description": "Coverage includes audio and video clips, interviews, statistics, schedules and exclusive stories.",
+    "keywords": [
+      "mlb",
+      "mlb-com",
+      "mlb.com"
+    ],
+    "meta tags": [
+      "page_section",
+      "page_name",
+      "locale",
+      "env",
+      "club",
+      "description",
+      "page_id",
+      "og:title",
+      "og:description",
+      "og:image"
+    ],
+    "popular": 69,
+    "launguage": "en",
+    "image": "https://www.mlbstatic.com/team-logos/share/mlb.jpg"
+  }
+]

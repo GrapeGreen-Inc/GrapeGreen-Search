@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Google Antigravity — AI Agent Platform for Coding & Work",
+    "url": "https://antigravity.google/",
+    "description": "Build, verify, and run Gemini-powered AI agents with Google Antigravity. Available free on macOS, Windows, and Linux as a Desktop App, IDE, CLI, and Python SDK.",
+    "keywords": [
+      "antigravity",
+      "antigravity-google",
+      "antigravity.google"
+    ],
+    "meta tags": [
+      "description",
+      "og:type",
+      "og:locale",
+      "og:site_name",
+      "og:url",
+      "og:title",
+      "og:description",
+      "og:image",
+      "og:image:secure_url",
+      "og:image:type"
+    ],
+    "popular": 42,
+    "launguage": "en",
+    "image": "https://antigravity.google/og/index.jpg?v=692e696dc5"
+  }
+]

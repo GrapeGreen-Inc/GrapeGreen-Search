@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Google Developer forums",
+    "url": "https://discuss.google.dev/",
+    "description": "Connect with developers and Google experts on the official Google Developer Forums. Find answers, share knowledge, and get help with Google Cloud, AI, and more.",
+    "keywords": [
+      "discuss",
+      "discuss-google-dev",
+      "discuss.google.dev"
+    ],
+    "meta tags": [
+      "description",
+      "generator",
+      "theme-color",
+      "color-scheme",
+      "discourse-track-view-session-id",
+      "og:site_name",
+      "og:type",
+      "twitter:card",
+      "twitter:image",
+      "og:image"
+    ],
+    "popular": 26,
+    "launguage": "en",
+    "image": "https://d2yds90mtvelsl.cloudfront.net/original/1X/4b63096fdf36ab74e921ba2fc6e4ad947c0ec431.svg"
+  }
+]

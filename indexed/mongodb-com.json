@@ -1,6 +1,6 @@
 [
   {
-    "title": "MongoDB | The Intelligent Data Platform for the AI Era | MongoDB",
+    "title": "The Intelligent Data Platform & Database for the AI Era | MongoDB",
     "url": "https://www.mongodb.com/",
     "description": "MongoDB is the intelligent data platform for the AI era. Get your ideas to market faster with flexible, real-time data that scales across any cloud.",
     "keywords": [
@@ -20,7 +20,7 @@
       "og:type",
       "twitter:card"
     ],
-    "popular": 53,
+    "popular": 35,
     "launguage": "en",
     "image": "https://images.contentstack.io/v3/assets/blt7151619cb9560896/bltfe3bee7877352896/Meta_Generic.png"
   }

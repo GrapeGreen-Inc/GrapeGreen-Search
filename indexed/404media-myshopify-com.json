@@ -1,0 +1,30 @@
+[
+  {
+    "title": "404 Media",
+    "url": "https://404media.myshopify.com/",
+    "description": "Unparalleled access to hidden worlds and t-shirts both online and IRL.",
+    "keywords": [
+      "404media",
+      "404media-myshopify-com",
+      "404media.myshopify.com",
+      "pixels",
+      "manager",
+      "sandbox"
+    ],
+    "meta tags": [
+      "theme-color",
+      "description",
+      "og:site_name",
+      "og:url",
+      "og:title",
+      "og:type",
+      "og:description",
+      "og:image",
+      "og:image:secure_url",
+      "og:image:width"
+    ],
+    "popular": 53,
+    "launguage": "en",
+    "image": "http://404media.myshopify.com/cdn/shop/files/Lockup_on_Black.png?v=1694737729"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Google AI Developers Forum",
+    "url": "https://discuss.ai.google.dev/",
+    "description": "Ask questions and get support from AI enthusiasts",
+    "keywords": [
+      "discuss",
+      "discuss-ai-google-dev",
+      "discuss.ai.google.dev"
+    ],
+    "meta tags": [
+      "description",
+      "generator",
+      "theme-color",
+      "color-scheme",
+      "discourse-track-view-session-id",
+      "og:site_name",
+      "og:type",
+      "twitter:card",
+      "twitter:image",
+      "og:image"
+    ],
+    "popular": 34,
+    "launguage": "en",
+    "image": "https://d3qe71uytubmmx.cloudfront.net/original/2X/8/8bfe64fc593eb7baba8df149ebba4457c16ca1f9.png"
+  }
+]

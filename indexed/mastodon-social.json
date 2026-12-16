@@ -1,6 +1,6 @@
 [
   {
-    "title": "Mastodon.social",
+    "title": "Explore - Mastodon.social",
     "url": "https://mastodon.social/",
     "description": "The original server of Mastodon, operated by Mastodon GmbH for the common good.",
     "keywords": [
@@ -20,7 +20,7 @@
       "og:description",
       "og:image"
     ],
-    "popular": 78,
+    "popular": 79,
     "launguage": "en",
     "image": "https://files.mastodon.social/site_uploads/files/000/000/001/@1x/57c12f441d083cde.png"
   }

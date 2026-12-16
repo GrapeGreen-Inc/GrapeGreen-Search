@@ -1,0 +1,21 @@
+[
+  {
+    "title": "Home - Google Developers Blog",
+    "url": "https://developers.googleblog.com/",
+    "description": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic Published App Analytics.",
+    "keywords": [
+      "developers",
+      "developers-googleblog-com",
+      "developers.googleblog.com"
+    ],
+    "meta tags": [
+      "og:title",
+      "og:image",
+      "twitter:card",
+      "twitter:title"
+    ],
+    "popular": 35,
+    "launguage": "en",
+    "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/developers-social-media.png"
+  }
+]

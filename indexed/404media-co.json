@@ -1,0 +1,27 @@
+[
+  {
+    "title": "404 Media",
+    "url": "https://www.404media.co/",
+    "description": "404 Media is an independent media company founded by technology journalists Jason Koebler, Emanuel Maiberg, Samantha Cole, and Joseph Cox.",
+    "keywords": [
+      "404media",
+      "404media-co",
+      "404media.co"
+    ],
+    "meta tags": [
+      "handheldfriendly",
+      "theme-color",
+      "description",
+      "robots",
+      "referrer",
+      "og:site_name",
+      "og:type",
+      "og:title",
+      "og:description",
+      "og:url"
+    ],
+    "popular": 80,
+    "launguage": "en",
+    "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2023/08/podcast-art-black-1.jpg"
+  }
+]

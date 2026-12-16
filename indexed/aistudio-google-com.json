@@ -10,17 +10,17 @@
     ],
     "meta tags": [
       "referrer",
-      "og:type",
-      "og:title",
-      "og:description",
-      "og:image",
-      "og:image:width",
-      "og:image:height",
-      "og:image:type",
       "mobile-web-app-capable",
-      "apple-mobile-web-app-capable"
+      "apple-mobile-web-app-capable",
+      "application-name",
+      "apple-mobile-web-app-title",
+      "apple-mobile-web-app-status-bar-style",
+      "theme-color",
+      "msapplication-tap-highlight",
+      "description",
+      "og:type"
     ],
-    "popular": 20,
+    "popular": 62,
     "launguage": "en",
     "image": "https://ai.google.dev/static/site-assets/images/share-ais-513315318.png"
   }
