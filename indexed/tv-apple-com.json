@@ -2,7 +2,7 @@
   {
     "title": "‎Browse Apple TV Shows and Movies",
     "url": "https://tv.apple.com/",
-    "description": "Stream hundreds of exclusive shows and movies, with new releases every week.",
+    "description": "Browse all movies, TV shows, and more from Apple TV. Watch all Apple Originals here and on the Apple TV app across your devices.",
     "keywords": [
       "tv",
       "tv-apple-com",
@@ -11,10 +11,17 @@
     "meta tags": [
       "applicable-device",
       "referrer",
-      "version"
+      "version",
+      "description",
+      "apple:content_id",
+      "apple:title",
+      "og:title",
+      "og:description",
+      "og:site_name",
+      "og:url"
     ],
-    "popular": 57,
+    "popular": 22,
     "launguage": "en",
-    "image": "https://tv.apple.com/assets/favicon/favicon-180.png"
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/cx6uAQf2vJTyCdq3e_Otlw/1200x675.jpg"
   }
 ]
