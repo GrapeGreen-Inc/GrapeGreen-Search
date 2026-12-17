@@ -1,0 +1,27 @@
+[
+  {
+    "title": "leafo - itch.io",
+    "url": "https://leafo.itch.io/",
+    "description": "Hello, I created itch.io.",
+    "keywords": [
+      "leafo",
+      "leafo-itch-io",
+      "leafo.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 52,
+    "launguage": "en",
+    "image": "https://leafo.itch.io/favicon.ico"
+  }
+]

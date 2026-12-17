@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Furniture & Mattress - itch.io",
+    "url": "https://furnimat.itch.io/",
+    "description": "Explore Furniture & Mattress - itch.io on furnimat.itch.io.",
+    "keywords": [
+      "furnimat",
+      "furnimat-itch-io",
+      "furnimat.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 58,
+    "launguage": "en",
+    "image": "https://furnimat.itch.io/favicon.ico"
+  }
+]

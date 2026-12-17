@@ -1,0 +1,27 @@
+[
+  {
+    "title": "torcado - itch.io",
+    "url": "https://torcado.itch.io/",
+    "description": "Explore torcado - itch.io on torcado.itch.io.",
+    "keywords": [
+      "torcado",
+      "torcado-itch-io",
+      "torcado.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 68,
+    "launguage": "en",
+    "image": "https://torcado.itch.io/favicon.ico"
+  }
+]

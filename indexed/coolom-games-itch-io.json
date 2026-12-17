@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Coolom Games - itch.io",
+    "url": "https://coolom-games.itch.io/",
+    "description": "Explore Coolom Games - itch.io on coolom-games.itch.io.",
+    "keywords": [
+      "coolom-games",
+      "coolom-games-itch-io",
+      "coolom-games.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 50,
+    "launguage": "en",
+    "image": "https://coolom-games.itch.io/favicon.ico"
+  }
+]

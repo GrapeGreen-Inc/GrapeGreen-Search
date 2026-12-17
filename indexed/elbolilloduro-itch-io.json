@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Elbolilloduro - itch.io",
+    "url": "https://elbolilloduro.itch.io/",
+    "description": "elbolillodur@gmail.com",
+    "keywords": [
+      "elbolilloduro",
+      "elbolilloduro-itch-io",
+      "elbolilloduro.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 32,
+    "launguage": "en",
+    "image": "https://elbolilloduro.itch.io/favicon.ico"
+  }
+]

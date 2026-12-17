@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Morphcat Games - itch.io",
+    "url": "https://morphcatgames.itch.io/",
+    "description": "Explore Morphcat Games - itch.io on morphcatgames.itch.io.",
+    "keywords": [
+      "morphcatgames",
+      "morphcatgames-itch-io",
+      "morphcatgames.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 50,
+    "launguage": "en",
+    "image": "https://morphcatgames.itch.io/favicon.ico"
+  }
+]

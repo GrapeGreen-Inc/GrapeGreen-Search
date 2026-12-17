@@ -1,0 +1,27 @@
+[
+  {
+    "title": "galaxy buster - itch.io",
+    "url": "https://thatshelby.itch.io/",
+    "description": "Explore galaxy buster - itch.io on thatshelby.itch.io.",
+    "keywords": [
+      "thatshelby",
+      "thatshelby-itch-io",
+      "thatshelby.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 28,
+    "launguage": "en",
+    "image": "https://thatshelby.itch.io/favicon.ico"
+  }
+]

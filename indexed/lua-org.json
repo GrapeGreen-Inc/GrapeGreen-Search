@@ -1,0 +1,28 @@
+[
+  {
+    "title": "The Programming Language Lua",
+    "url": "https://lua.org/",
+    "description": "Official website of the Lua language",
+    "keywords": [
+      "lua",
+      "lua-org",
+      "lua.org",
+      "language",
+      "extension",
+      "embedding",
+      "configuration",
+      "scripting",
+      "rapid prototyping",
+      "free",
+      "source",
+      "portable"
+    ],
+    "meta tags": [
+      "description",
+      "keywords"
+    ],
+    "popular": 33,
+    "launguage": "en",
+    "image": "https://lua.org/favicon.ico"
+  }
+]

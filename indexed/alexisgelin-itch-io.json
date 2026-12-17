@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Alexis - itch.io",
+    "url": "https://alexisgelin.itch.io/",
+    "description": "Discord [FR] Passionné par ce domaine depuis le collège, la possibilité de créer tout un univers avec quelques lignes de code me pousse à explorer toutes les possibilités et à me surpasser.",
+    "keywords": [
+      "alexisgelin",
+      "alexisgelin-itch-io",
+      "alexisgelin.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 69,
+    "launguage": "en",
+    "image": "https://alexisgelin.itch.io/favicon.ico"
+  }
+]

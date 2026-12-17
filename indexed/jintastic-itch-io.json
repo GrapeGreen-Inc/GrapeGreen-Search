@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Jintastic - itch.io",
+    "url": "https://jintastic.itch.io/",
+    "description": "Explore Jintastic - itch.io on jintastic.itch.io.",
+    "keywords": [
+      "jintastic",
+      "jintastic-itch-io",
+      "jintastic.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 83,
+    "launguage": "en",
+    "image": "https://jintastic.itch.io/favicon.ico"
+  }
+]

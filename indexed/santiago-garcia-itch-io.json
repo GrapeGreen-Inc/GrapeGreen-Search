@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Santiago Garcia - itch.io",
+    "url": "https://santiago-garcia.itch.io/",
+    "description": "Explore Santiago Garcia - itch.io on santiago-garcia.itch.io.",
+    "keywords": [
+      "santiago-garcia",
+      "santiago-garcia-itch-io",
+      "santiago-garcia.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 42,
+    "launguage": "en",
+    "image": "https://santiago-garcia.itch.io/favicon.ico"
+  }
+]

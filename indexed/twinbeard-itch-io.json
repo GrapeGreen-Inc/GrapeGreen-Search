@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Twinbeard - itch.io",
+    "url": "https://twinbeard.itch.io/",
+    "description": "Explore Twinbeard - itch.io on twinbeard.itch.io.",
+    "keywords": [
+      "twinbeard",
+      "twinbeard-itch-io",
+      "twinbeard.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 76,
+    "launguage": "en",
+    "image": "https://twinbeard.itch.io/favicon.ico"
+  }
+]

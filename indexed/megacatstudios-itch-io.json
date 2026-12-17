@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Mega Cat Studios - itch.io",
+    "url": "https://megacatstudios.itch.io/",
+    "description": "We love to make games for the people that love to play them. We are an independent video game development studio with a global team of cats who have come together to create fun. We are all gamers and collectors first. We love creating games from retro cartridges to PC & current generation consoles.",
+    "keywords": [
+      "megacatstudios",
+      "megacatstudios-itch-io",
+      "megacatstudios.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 51,
+    "launguage": "en",
+    "image": "https://megacatstudios.itch.io/favicon.ico"
+  }
+]

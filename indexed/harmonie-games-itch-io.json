@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Harmonie Games - itch.io",
+    "url": "https://harmonie-games.itch.io/",
+    "description": "Play my games, this is playing nonviolent, sustainable and artisanal games.",
+    "keywords": [
+      "harmonie-games",
+      "harmonie-games-itch-io",
+      "harmonie-games.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 78,
+    "launguage": "en",
+    "image": "https://harmonie-games.itch.io/favicon.ico"
+  }
+]

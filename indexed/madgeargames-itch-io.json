@@ -1,0 +1,27 @@
+[
+  {
+    "title": "MadGearGames - itch.io",
+    "url": "https://madgeargames.itch.io/",
+    "description": "MadGearGames is an small, independent game development team based in Spain.",
+    "keywords": [
+      "madgeargames",
+      "madgeargames-itch-io",
+      "madgeargames.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 71,
+    "launguage": "en",
+    "image": "https://madgeargames.itch.io/favicon.ico"
+  }
+]

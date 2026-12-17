@@ -1,6 +1,6 @@
 [
   {
-    "title": "xkcd: Restrictions",
+    "title": "xkcd: Internet Friends",
     "url": "https://xkcd.com/",
     "description": "This work is licensed under a Creative Commons Attribution-NonCommercial 2.5 License.",
     "keywords": [
@@ -15,8 +15,8 @@
       "og:image",
       "twitter:card"
     ],
-    "popular": 29,
+    "popular": 46,
     "launguage": "en",
-    "image": "https://imgs.xkcd.com/comics/restrictions_2x.png"
+    "image": "https://imgs.xkcd.com/internet_friends_crop.png"
   }
 ]

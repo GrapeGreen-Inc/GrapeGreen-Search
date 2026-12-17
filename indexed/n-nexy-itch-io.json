@@ -1,0 +1,26 @@
+[
+  {
+    "title": "n_nexy - itch.io",
+    "url": "https://n-nexy.itch.io/",
+    "description": "Explore n_nexy - itch.io on n-nexy.itch.io.",
+    "keywords": [
+      "n-nexy",
+      "n-nexy-itch-io",
+      "n-nexy.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card"
+    ],
+    "popular": 26,
+    "launguage": "en",
+    "image": "https://n-nexy.itch.io/favicon.ico"
+  }
+]
