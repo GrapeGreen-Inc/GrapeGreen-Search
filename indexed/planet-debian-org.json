@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Planet Debian",
+    "url": "https://planet.debian.org/",
+    "description": "Recently, I bought an ADDS Viewpoint/3A+ terminal. It was built in 1983. Fun fact: the caps lock button on this keyboard turns OFF all caps, which is on by default.",
+    "keywords": [
+      "planet",
+      "planet-debian-org",
+      "planet.debian.org"
+    ],
+    "meta tags": [
+      "generator"
+    ],
+    "popular": 50,
+    "launguage": "en",
+    "image": "https://planet.debian.org/common/favicon.ico"
+  }
+]

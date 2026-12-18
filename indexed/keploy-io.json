@@ -1,0 +1,36 @@
+[
+  {
+    "title": "Keploy: AI Code Verification with Production Traffic Digital Twins",
+    "url": "https://keploy.io/",
+    "description": "Keploy builds a Digital Twin of your production behavior — real API traffic, mocks, and dependencies — so every AI- or human-written change is verified in CI before it ships. Open source, zero code changes.",
+    "keywords": [
+      "keploy",
+      "keploy-io",
+      "keploy.io",
+      "integration testing",
+      "cypress ai tools free",
+      "playwright testing",
+      "regression testing in software testing",
+      "e2e testing",
+      "ai testing",
+      "unit testing",
+      "api testing",
+      "open source ai testing tool"
+    ],
+    "meta tags": [
+      "next-size-adjust",
+      "description",
+      "keywords",
+      "facebook-domain-verification",
+      "og:title",
+      "og:description",
+      "og:url",
+      "og:site_name",
+      "og:locale",
+      "og:image"
+    ],
+    "popular": 67,
+    "launguage": "en",
+    "image": "https://keploy-devrel.s3.us-west-2.amazonaws.com/keploy-hero.png"
+  }
+]

@@ -15,7 +15,7 @@
       "readthedocs-resolver-filename",
       "readthedocs-http-status"
     ],
-    "popular": 60,
+    "popular": 30,
     "launguage": "en",
     "image": "https://docs.cloud-init.io/favicon.ico"
   }

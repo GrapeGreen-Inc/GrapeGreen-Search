@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Welcome | Submitty",
+    "url": "https://submitty.org/",
+    "description": "Submitty is an open source course management, assignment submission, exam and grading system from the Rensselaer Center for Open Source Software (RCOS), Department of Computer Science at Rensselaer Polytechnic Institute.",
+    "keywords": [
+      "submitty",
+      "submitty-org",
+      "submitty.org"
+    ],
+    "meta tags": [
+      "generator",
+      "og:title",
+      "og:locale",
+      "description",
+      "og:description",
+      "og:url",
+      "og:site_name",
+      "og:type",
+      "article:published_time",
+      "twitter:card"
+    ],
+    "popular": 30,
+    "launguage": "en",
+    "image": "https://submitty.org/apple-touch-icon.png"
+  }
+]

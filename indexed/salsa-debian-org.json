@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Explore projects · GitLab",
+    "url": "https://salsa.debian.org/",
+    "description": "Debian Salsa Gitlab",
+    "keywords": [
+      "salsa",
+      "salsa-debian-org",
+      "salsa.debian.org"
+    ],
+    "meta tags": [
+      "color-scheme",
+      "og:type",
+      "og:site_name",
+      "og:title",
+      "og:description",
+      "og:image",
+      "og:image:width",
+      "og:image:height",
+      "og:url",
+      "twitter:card"
+    ],
+    "popular": 62,
+    "launguage": "en",
+    "image": "https://salsa.debian.org/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg"
+  }
+]

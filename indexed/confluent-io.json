@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Confluent | Real-Time Data Streaming Platform",
+    "url": "https://www.confluent.io/",
+    "description": "Stream, connect, process, govern, and query real-time data with one unified, resilient, and open data streaming platform.",
+    "keywords": [
+      "confluent",
+      "confluent-io",
+      "confluent.io"
+    ],
+    "meta tags": [
+      "app-version",
+      "description",
+      "image",
+      "og:url",
+      "og:type",
+      "og:title",
+      "og:description",
+      "og:site_name",
+      "og:image",
+      "twitter:card"
+    ],
+    "popular": 20,
+    "launguage": "en",
+    "image": "https://cdn.confluent.io/wp-content/uploads/seo-logo-meadow.png"
+  }
+]

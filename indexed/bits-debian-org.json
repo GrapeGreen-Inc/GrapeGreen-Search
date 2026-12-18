@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Bits from Debian - Blog from the Debian Project",
+    "url": "https://bits.debian.org/",
+    "description": "New Debian Developers and Maintainers (September and October 2026)",
+    "keywords": [
+      "bits",
+      "bits-debian-org",
+      "bits.debian.org"
+    ],
+    "meta tags": [
+      "description",
+      "author",
+      "twitter:card",
+      "twitter:site",
+      "twitter:image",
+      "twitter:title",
+      "twitter:description",
+      "og:type",
+      "og:site_name",
+      "og:image"
+    ],
+    "popular": 39,
+    "launguage": "en",
+    "image": "https://www.debian.org/logos/openlogo-100.png"
+  }
+]

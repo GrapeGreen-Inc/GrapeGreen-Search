@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Debian micronews",
+    "url": "https://micronews.debian.org/",
+    "description": "There were 29 different themes proposed to be the next Debian release theme. Please vote for your preferred Debian forky artwork https://wiki.debian.org/DebianDesktop/Artwork/Forky #debian #forky #artwork",
+    "keywords": [
+      "micronews",
+      "micronews-debian-org",
+      "micronews.debian.org"
+    ],
+    "meta tags": [
+      "og:type"
+    ],
+    "popular": 22,
+    "launguage": "en",
+    "image": "https://micronews.debian.org/favicon.ico"
+  }
+]
