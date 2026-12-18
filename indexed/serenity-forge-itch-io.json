@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Serenity Forge - itch.io",
+    "url": "https://serenity-forge.itch.io/",
+    "description": "We are an independent video game development studio, comprised of passionate game developers who seek to create meaningful experiences through our games and services.",
+    "keywords": [
+      "serenity-forge",
+      "serenity-forge-itch-io",
+      "serenity-forge.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 51,
+    "launguage": "en",
+    "image": "https://serenity-forge.itch.io/favicon.ico"
+  }
+]

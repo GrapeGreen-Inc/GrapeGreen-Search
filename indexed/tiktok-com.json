@@ -1,18 +1,17 @@
 [
   {
-    "title": "Explore - Find your favorite videos on TikTok",
+    "title": "TikTok - Make Your Day",
     "url": "https://www.tiktok.com/",
-    "description": "Discover the latest TikTok videos on our Explore page. Stay up-to-date on the latest trends and explore your interests here!",
+    "description": "Explore TikTok - Make Your Day on tiktok.com.",
     "keywords": [
       "tiktok",
       "tiktok-com",
       "tiktok.com"
     ],
     "meta tags": [
-      "pumbaa-ctx",
-      "description"
+      "pumbaa-ctx"
     ],
-    "popular": 33,
+    "popular": 66,
     "launguage": "en",
     "image": "https://www.tiktok.com/favicon.ico"
   }

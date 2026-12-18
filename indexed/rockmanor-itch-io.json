@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Rock Manor Games - itch.io",
+    "url": "https://rockmanor.itch.io/",
+    "description": "Rock Manor Games is a board game publisher based in Wilmington, Delaware best known for the Maximum Apocalypse and Set a Watch series.",
+    "keywords": [
+      "rockmanor",
+      "rockmanor-itch-io",
+      "rockmanor.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 40,
+    "launguage": "en",
+    "image": "https://rockmanor.itch.io/favicon.ico"
+  }
+]

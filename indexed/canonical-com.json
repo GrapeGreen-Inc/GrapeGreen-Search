@@ -1,8 +1,8 @@
 [
   {
-    "title": "MicroK8s | Canonical",
+    "title": "Mir display server | Canonical",
     "url": "https://canonical.com/",
-    "description": "High availability Kubernetes with autonomous clusters. MicroK8s is the simplest production-grade conformant K8s for edge and IoT, on Linux, Windows, and macOS.",
+    "description": "Mir: an open source display server library for building graphical shells on Linux desktops, IoT, and embedded devices.",
     "keywords": [
       "canonical",
       "canonical-com",

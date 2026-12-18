@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Yoss III - itch.io",
+    "url": "https://yossarianiii.itch.io/",
+    "description": "Explore Yoss III - itch.io on yossarianiii.itch.io.",
+    "keywords": [
+      "yossarianiii",
+      "yossarianiii-itch-io",
+      "yossarianiii.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 49,
+    "launguage": "en",
+    "image": "https://yossarianiii.itch.io/favicon.ico"
+  }
+]

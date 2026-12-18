@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Kyanite Heart - itch.io",
+    "url": "https://kyaniteheart.itch.io/",
+    "description": "hii! my name is kyanite heart and i make games c:",
+    "keywords": [
+      "kyaniteheart",
+      "kyaniteheart-itch-io",
+      "kyaniteheart.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 33,
+    "launguage": "en",
+    "image": "https://kyaniteheart.itch.io/favicon.ico"
+  }
+]

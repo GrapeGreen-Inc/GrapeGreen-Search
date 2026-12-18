@@ -1,0 +1,27 @@
+[
+  {
+    "title": "ebi-hime - itch.io",
+    "url": "https://ebihime.itch.io/",
+    "description": "Explore ebi-hime - itch.io on ebihime.itch.io.",
+    "keywords": [
+      "ebihime",
+      "ebihime-itch-io",
+      "ebihime.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 53,
+    "launguage": "en",
+    "image": "https://ebihime.itch.io/favicon.ico"
+  }
+]

@@ -1,6 +1,6 @@
 [
   {
-    "title": "H1 | HackerOne Community",
+    "title": "HackerOne Community",
     "url": "https://h1.community/",
     "description": "At HackerOne, we're making the internet a safer place. Thousands of talented people – hackers, employees, and community members – have dedicated ourselves to making the internet safer by helping organizations close their attack resistance gap.",
     "keywords": [
@@ -9,19 +9,19 @@
       "h1.community"
     ],
     "meta tags": [
+      "next-size-adjust",
       "traceparent",
-      "keywords",
       "description",
-      "robots",
-      "twitter:card",
-      "twitter:title",
-      "twitter:description",
-      "twitter:image",
+      "og:title",
+      "og:description",
+      "og:url",
       "og:site_name",
-      "og:image"
+      "og:image",
+      "og:image:width",
+      "og:image:height"
     ],
-    "popular": 60,
+    "popular": 26,
     "launguage": "en",
-    "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,h_900,q_auto:good,w_1200/v1/gcs/platform-data-hackerone/contentbuilder/social_image.png"
+    "image": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,w_1200,h_900,g_center/f_auto/q_auto/v1/gcs/platform-data-hackerone/contentbuilder/social_image.png?_a=BAVMn6Gg0"
   }
 ]
