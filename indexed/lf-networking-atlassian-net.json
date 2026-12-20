@@ -9,6 +9,7 @@
       "lf-networking.atlassian.net"
     ],
     "meta tags": [
+      "confluence-react-runtime",
       "referrer",
       "apple-itunes-app",
       "slack-app-id",
@@ -17,11 +18,10 @@
       "confluence-base-url",
       "atlassian-token",
       "confluence-request-time",
-      "ajs-discovered-plugin-features",
-      "ajs-keyboardshortcut-hash"
+      "ajs-discovered-plugin-features"
     ],
-    "popular": 63,
+    "popular": 39,
     "launguage": "en",
-    "image": "https://lf-networking.atlassian.net/wiki/s/830513437/6452/f847106fb8a8b1d925da9b115fadd0d8e02cee37/1/_/favicon-update.ico"
+    "image": "https://lf-networking.atlassian.net/wiki/s/702884309/6452/6db65ccccb6ae8d83165d4c0eeb9a47461baea4f/1/_/favicon-update.ico"
   }
 ]
