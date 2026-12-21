@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Pearlyn Sim - itch.io",
+    "url": "https://pearlyn.itch.io/",
+    "description": "Explore Pearlyn Sim - itch.io on pearlyn.itch.io.",
+    "keywords": [
+      "pearlyn",
+      "pearlyn-itch-io",
+      "pearlyn.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 44,
+    "launguage": "en",
+    "image": "https://pearlyn.itch.io/favicon.ico"
+  }
+]

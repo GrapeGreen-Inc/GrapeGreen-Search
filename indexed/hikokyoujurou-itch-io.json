@@ -1,0 +1,27 @@
+[
+  {
+    "title": "HikoKyoujurou - itch.io",
+    "url": "https://hikokyoujurou.itch.io/",
+    "description": "Hi, I'm Hiko. I'm a solo game developer who loves working with Defold and PICO-8.",
+    "keywords": [
+      "hikokyoujurou",
+      "hikokyoujurou-itch-io",
+      "hikokyoujurou.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 23,
+    "launguage": "en",
+    "image": "https://hikokyoujurou.itch.io/favicon.ico"
+  }
+]

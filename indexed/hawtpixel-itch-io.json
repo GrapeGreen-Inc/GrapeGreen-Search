@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Hawtpixel - Darrell Flood - itch.io",
+    "url": "https://hawtpixel.itch.io/",
+    "description": "Hawtpixel - Darrell Flood",
+    "keywords": [
+      "hawtpixel",
+      "hawtpixel-itch-io",
+      "hawtpixel.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 42,
+    "launguage": "en",
+    "image": "https://hawtpixel.itch.io/favicon.ico"
+  }
+]

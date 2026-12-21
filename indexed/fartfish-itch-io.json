@@ -1,0 +1,27 @@
+[
+  {
+    "title": "FartFish - itch.io",
+    "url": "https://fartfish.itch.io/",
+    "description": "Hi! I'm Adam Chean-Udell, and I make games and pixel art.",
+    "keywords": [
+      "fartfish",
+      "fartfish-itch-io",
+      "fartfish.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 22,
+    "launguage": "en",
+    "image": "https://fartfish.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "GlitchedLizard - itch.io",
+    "url": "https://glitchedlizard.itch.io/",
+    "description": "A series of short low poly survival horror games.",
+    "keywords": [
+      "glitchedlizard",
+      "glitchedlizard-itch-io",
+      "glitchedlizard.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 76,
+    "launguage": "en",
+    "image": "https://glitchedlizard.itch.io/favicon.ico"
+  }
+]

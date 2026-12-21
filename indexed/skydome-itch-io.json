@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Skydome Entertainment - itch.io",
+    "url": "https://skydome.itch.io/",
+    "description": "Independent Finnish developer. Creators of The Hive",
+    "keywords": [
+      "skydome",
+      "skydome-itch-io",
+      "skydome.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 29,
+    "launguage": "en",
+    "image": "https://skydome.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Andrew Kiya - itch.io",
+    "url": "https://andrewkiya.itch.io/",
+    "description": "Writer, localizer, game dev, and aspiring hermit.",
+    "keywords": [
+      "andrewkiya",
+      "andrewkiya-itch-io",
+      "andrewkiya.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 74,
+    "launguage": "en",
+    "image": "https://andrewkiya.itch.io/favicon.ico"
+  }
+]

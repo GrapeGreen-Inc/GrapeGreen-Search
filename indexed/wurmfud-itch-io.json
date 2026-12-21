@@ -1,0 +1,26 @@
+[
+  {
+    "title": "WURM FUD - itch.io",
+    "url": "https://wurmfud.itch.io/",
+    "description": "Explore WURM FUD - itch.io on wurmfud.itch.io.",
+    "keywords": [
+      "wurmfud",
+      "wurmfud-itch-io",
+      "wurmfud.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 78,
+    "launguage": "en",
+    "image": "https://wurmfud.itch.io/favicon.ico"
+  }
+]

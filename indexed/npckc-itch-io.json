@@ -1,0 +1,26 @@
+[
+  {
+    "title": "npckc - itch.io",
+    "url": "https://npckc.itch.io/",
+    "description": "Explore npckc - itch.io on npckc.itch.io.",
+    "keywords": [
+      "npckc",
+      "npckc-itch-io",
+      "npckc.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 27,
+    "launguage": "en",
+    "image": "https://npckc.itch.io/favicon.ico"
+  }
+]

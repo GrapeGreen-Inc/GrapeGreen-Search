@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Cezar Capacle - itch.io",
+    "url": "https://capacle.itch.io/",
+    "description": "My name is Cezar Capacle. I’m a Brazilian tabletop game designer, creating and publishing original games for the past five years across a wide range of genres and formats.",
+    "keywords": [
+      "capacle",
+      "capacle-itch-io",
+      "capacle.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 66,
+    "launguage": "en",
+    "image": "https://capacle.itch.io/favicon.ico"
+  }
+]

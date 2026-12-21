@@ -1,0 +1,29 @@
+[
+  {
+    "title": "npckc studio | home",
+    "url": "https://npckc.net/",
+    "description": "npckc, game dev & translator - making games to connect with other people",
+    "keywords": [
+      "npckc",
+      "npckc-net",
+      "npckc.net",
+      "collab",
+      "collection"
+    ],
+    "meta tags": [
+      "generator",
+      "title",
+      "description",
+      "author",
+      "thumbnail",
+      "keywords",
+      "og:url",
+      "og:site_name",
+      "og:title",
+      "og:description"
+    ],
+    "popular": 69,
+    "launguage": "en",
+    "image": "https://npckc.net/img/coverimage.png"
+  }
+]

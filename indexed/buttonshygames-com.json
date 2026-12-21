@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Button Shy",
+    "url": "https://buttonshygames.com/",
+    "description": "Button Shy",
+    "keywords": [
+      "buttonshygames",
+      "buttonshygames-com",
+      "buttonshygames.com",
+      "pixels",
+      "manager",
+      "sandbox"
+    ],
+    "meta tags": [
+      "theme-color",
+      "og:site_name",
+      "og:url",
+      "og:title",
+      "og:type",
+      "og:description",
+      "og:image",
+      "og:image:secure_url",
+      "og:image:width",
+      "og:image:height"
+    ],
+    "popular": 40,
+    "launguage": "en",
+    "image": "http://buttonshygames.com/cdn/shop/files/bs-logo.png?height=628&pad_color=ffffff&v=1744289478&width=1200"
+  }
+]

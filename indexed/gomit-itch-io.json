@@ -1,0 +1,26 @@
+[
+  {
+    "title": "gomit - itch.io",
+    "url": "https://gomit.itch.io/",
+    "description": "Hey Hey Once a full moon, I make games. with friends.",
+    "keywords": [
+      "gomit",
+      "gomit-itch-io",
+      "gomit.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 38,
+    "launguage": "en",
+    "image": "https://gomit.itch.io/favicon.ico"
+  }
+]

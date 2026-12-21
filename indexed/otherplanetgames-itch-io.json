@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Other Planet Games - itch.io",
+    "url": "https://otherplanetgames.itch.io/",
+    "description": "Other Planet Games is a one-person game studio. I make games focused on fun movement set loose in bright, colorful worlds that are fun to explore!",
+    "keywords": [
+      "otherplanetgames",
+      "otherplanetgames-itch-io",
+      "otherplanetgames.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 44,
+    "launguage": "en",
+    "image": "https://otherplanetgames.itch.io/favicon.ico"
+  }
+]

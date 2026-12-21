@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Brem - itch.io",
+    "url": "https://brem444.itch.io/",
+    "description": "Making fragments of a connected whole",
+    "keywords": [
+      "brem444",
+      "brem444-itch-io",
+      "brem444.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 54,
+    "launguage": "en",
+    "image": "https://brem444.itch.io/favicon.ico"
+  }
+]

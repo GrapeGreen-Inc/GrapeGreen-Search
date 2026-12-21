@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Psychefunk - itch.io",
+    "url": "https://thepsychefunk.itch.io/",
+    "description": "Explore Psychefunk - itch.io on thepsychefunk.itch.io.",
+    "keywords": [
+      "thepsychefunk",
+      "thepsychefunk-itch-io",
+      "thepsychefunk.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 60,
+    "launguage": "en",
+    "image": "https://thepsychefunk.itch.io/favicon.ico"
+  }
+]

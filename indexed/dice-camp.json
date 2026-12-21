@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Explore - Dice.camp",
+    "url": "https://dice.camp/",
+    "description": "A Mastodon server for RPG folks to hang out and talk. Not owned by a billionaire.",
+    "keywords": [
+      "dice",
+      "dice-camp",
+      "dice.camp"
+    ],
+    "meta tags": [
+      "theme-color",
+      "mobile-web-app-capable",
+      "style-nonce",
+      "description",
+      "og:site_name",
+      "og:url",
+      "og:type",
+      "og:title",
+      "og:description",
+      "og:image"
+    ],
+    "popular": 69,
+    "launguage": "en",
+    "image": "https://cdn.masto.host/dicecamp/site_uploads/files/000/000/001/@1x/DSC00799.png"
+  }
+]

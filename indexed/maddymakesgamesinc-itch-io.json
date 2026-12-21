@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Maddy Makes Games - itch.io",
+    "url": "https://maddymakesgamesinc.itch.io/",
+    "description": "Explore Maddy Makes Games - itch.io on maddymakesgamesinc.itch.io.",
+    "keywords": [
+      "maddymakesgamesinc",
+      "maddymakesgamesinc-itch-io",
+      "maddymakesgamesinc.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 77,
+    "launguage": "en",
+    "image": "https://maddymakesgamesinc.itch.io/favicon.ico"
+  }
+]

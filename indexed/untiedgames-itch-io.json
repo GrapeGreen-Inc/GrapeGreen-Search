@@ -1,0 +1,26 @@
+[
+  {
+    "title": "unTied Games - itch.io",
+    "url": "https://untiedgames.itch.io/",
+    "description": "If you become my patron, you can download my assets directly from here. New pixel art comes out regularly!",
+    "keywords": [
+      "untiedgames",
+      "untiedgames-itch-io",
+      "untiedgames.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 33,
+    "launguage": "en",
+    "image": "https://untiedgames.itch.io/favicon.ico"
+  }
+]

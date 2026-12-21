@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Eros - itch.io",
+    "url": "https://residentrabbit.itch.io/",
+    "description": "Queer artist/writer/whatever making games and art.",
+    "keywords": [
+      "residentrabbit",
+      "residentrabbit-itch-io",
+      "residentrabbit.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 69,
+    "launguage": "en",
+    "image": "https://residentrabbit.itch.io/favicon.ico"
+  }
+]

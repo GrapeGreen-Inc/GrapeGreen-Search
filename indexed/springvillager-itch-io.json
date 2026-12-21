@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Spring Villager - itch.io",
+    "url": "https://springvillager.itch.io/",
+    "description": "I create narrative TTRPGs that explore story and tone, inviting players to explore worlds shaped by dust, mist, moss, and sunlight. My games encourage reflection, atmosphere, and discovery—where meaning unfolds through play.",
+    "keywords": [
+      "springvillager",
+      "springvillager-itch-io",
+      "springvillager.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 51,
+    "launguage": "en",
+    "image": "https://springvillager.itch.io/favicon.ico"
+  }
+]

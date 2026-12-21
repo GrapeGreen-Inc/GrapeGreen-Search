@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Leafy Games - itch.io",
+    "url": "https://leafygames.itch.io/",
+    "description": "We are a small indie game studio.",
+    "keywords": [
+      "leafygames",
+      "leafygames-itch-io",
+      "leafygames.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 62,
+    "launguage": "en",
+    "image": "https://leafygames.itch.io/favicon.ico"
+  }
+]

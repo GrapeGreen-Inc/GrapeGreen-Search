@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Johan Peitz - itch.io",
+    "url": "https://johanpeitz.itch.io/",
+    "description": "Hey there, I've been making games and interactive things for as long as I can remember. Just can't get enough small games with big pixels.",
+    "keywords": [
+      "johanpeitz",
+      "johanpeitz-itch-io",
+      "johanpeitz.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 35,
+    "launguage": "en",
+    "image": "https://johanpeitz.itch.io/favicon.ico"
+  }
+]

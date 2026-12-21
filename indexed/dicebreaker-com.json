@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Dicebreaker",
+    "url": "https://www.dicebreaker.com/",
+    "description": "Board games. For everyone.",
+    "keywords": [
+      "dicebreaker",
+      "dicebreaker-com",
+      "dicebreaker.com"
+    ],
+    "meta tags": [
+      "format-detection",
+      "og:description",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:url",
+      "og:image",
+      "description",
+      "bingbot",
+      "twitter:card"
+    ],
+    "popular": 36,
+    "launguage": "en",
+    "image": "https://assetsio.gnwcdn.com/0502_dicebreaker-logo-og.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp"
+  }
+]

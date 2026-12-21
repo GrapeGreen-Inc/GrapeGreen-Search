@@ -1,0 +1,26 @@
+[
+  {
+    "title": "uchuzine - itch.io",
+    "url": "https://uchuzine.itch.io/",
+    "description": "Explore uchuzine - itch.io on uchuzine.itch.io.",
+    "keywords": [
+      "uchuzine",
+      "uchuzine-itch-io",
+      "uchuzine.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 72,
+    "launguage": "en",
+    "image": "https://uchuzine.itch.io/favicon.ico"
+  }
+]

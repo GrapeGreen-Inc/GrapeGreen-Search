@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Ranarh - itch.io",
+    "url": "https://ranarh.itch.io/",
+    "description": "In 2024, I was an artist, and thanks to a wonderful jam team, decided to give game development a go. This is my personal account, where I show off my jam games, toys, and tools, zines and TTRPGs. My games studio is called Make it a Triple.",
+    "keywords": [
+      "ranarh",
+      "ranarh-itch-io",
+      "ranarh.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 63,
+    "launguage": "en",
+    "image": "https://ranarh.itch.io/favicon.ico"
+  }
+]

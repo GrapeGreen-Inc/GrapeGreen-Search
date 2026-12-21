@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Remar Games - itch.io",
+    "url": "https://remar-games.itch.io/",
+    "description": "I make games and stuff!",
+    "keywords": [
+      "remar-games",
+      "remar-games-itch-io",
+      "remar-games.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 22,
+    "launguage": "en",
+    "image": "https://remar-games.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Lily Belmira - itch.io",
+    "url": "https://lilybelmira.itch.io/",
+    "description": "lilybelmira@gmail.com | my homepage",
+    "keywords": [
+      "lilybelmira",
+      "lilybelmira-itch-io",
+      "lilybelmira.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 84,
+    "launguage": "en",
+    "image": "https://lilybelmira.itch.io/favicon.ico"
+  }
+]

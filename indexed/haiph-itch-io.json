@@ -1,0 +1,26 @@
+[
+  {
+    "title": "hải - itch.io",
+    "url": "https://haiph.itch.io/",
+    "description": "i make games, assuming no one plays them. but if you do, i'd love to hear how you feel.",
+    "keywords": [
+      "haiph",
+      "haiph-itch-io",
+      "haiph.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 58,
+    "launguage": "en",
+    "image": "https://haiph.itch.io/favicon.ico"
+  }
+]

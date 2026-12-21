@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Haymaker Game Studios - itch.io",
+    "url": "https://haymakergamestudios.itch.io/",
+    "description": "Hi, I'm Ryan. I create spooky little games, most of which include hand-drawn 2D graphics to some extent. I don't use any AI to generate the assets for my games, and all the music in them is original and safe for streaming. Thanks for visiting my page!",
+    "keywords": [
+      "haymakergamestudios",
+      "haymakergamestudios-itch-io",
+      "haymakergamestudios.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 56,
+    "launguage": "en",
+    "image": "https://haymakergamestudios.itch.io/favicon.ico"
+  }
+]

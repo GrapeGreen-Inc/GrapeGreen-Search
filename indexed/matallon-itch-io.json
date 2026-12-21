@@ -1,0 +1,25 @@
+[
+  {
+    "title": "matallon - itch.io",
+    "url": "https://matallon.itch.io/",
+    "description": "a digital artist working on some worlds - marytallontire.co.uk",
+    "keywords": [
+      "matallon",
+      "matallon-itch-io",
+      "matallon.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card"
+    ],
+    "popular": 31,
+    "launguage": "en",
+    "image": "https://matallon.itch.io/favicon.ico"
+  }
+]

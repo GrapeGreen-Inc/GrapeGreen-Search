@@ -1,0 +1,26 @@
+[
+  {
+    "title": "BB - itch.io",
+    "url": "https://leanderish.itch.io/",
+    "description": "Explore BB - itch.io on leanderish.itch.io.",
+    "keywords": [
+      "leanderish",
+      "leanderish-itch-io",
+      "leanderish.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 37,
+    "launguage": "en",
+    "image": "https://leanderish.itch.io/favicon.ico"
+  }
+]

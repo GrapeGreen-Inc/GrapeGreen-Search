@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Kuraishimi - itch.io",
+    "url": "https://kuraishimi.itch.io/",
+    "description": "I try to create games",
+    "keywords": [
+      "kuraishimi",
+      "kuraishimi-itch-io",
+      "kuraishimi.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 69,
+    "launguage": "en",
+    "image": "https://kuraishimi.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "HauntedPicnic - itch.io",
+    "url": "https://haunted-picnic.itch.io/",
+    "description": "Kofi // Twitter // Bluesky",
+    "keywords": [
+      "haunted-picnic",
+      "haunted-picnic-itch-io",
+      "haunted-picnic.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 42,
+    "launguage": "en",
+    "image": "https://haunted-picnic.itch.io/favicon.ico"
+  }
+]

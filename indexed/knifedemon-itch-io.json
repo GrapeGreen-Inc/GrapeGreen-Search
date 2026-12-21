@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Knife Demon Software - itch.io",
+    "url": "https://knifedemon.itch.io/",
+    "description": "Entertainment at the end of the world.",
+    "keywords": [
+      "knifedemon",
+      "knifedemon-itch-io",
+      "knifedemon.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 73,
+    "launguage": "en",
+    "image": "https://knifedemon.itch.io/favicon.ico"
+  }
+]

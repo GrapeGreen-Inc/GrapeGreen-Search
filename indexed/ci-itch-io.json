@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Chequered Ink - itch.io",
+    "url": "https://ci.itch.io/",
+    "description": "Hey! We're Allison 💖 and Daniel🌳 and we make funky little bite-sized games & lots of fonts.",
+    "keywords": [
+      "ci",
+      "ci-itch-io",
+      "ci.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 40,
+    "launguage": "en",
+    "image": "https://ci.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "hello_tazzina - itch.io",
+    "url": "https://hello-tazzina.itch.io/",
+    "description": "Hello! I'm Ilaria Lazzarotto and I'm an illustrator, printmaker and pixel artist from Milan, Italy",
+    "keywords": [
+      "hello-tazzina",
+      "hello-tazzina-itch-io",
+      "hello-tazzina.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 54,
+    "launguage": "en",
+    "image": "https://hello-tazzina.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Live feeds - People Making Games",
+    "url": "https://peoplemaking.games/",
+    "description": "We're a community of folks who celebrate the craft of creating interactive experiences, whether they're working in games or around them! This is a space for games folks and creatives to call home!",
+    "keywords": [
+      "peoplemaking",
+      "peoplemaking-games",
+      "peoplemaking.games"
+    ],
+    "meta tags": [
+      "theme-color",
+      "mobile-web-app-capable",
+      "style-nonce",
+      "description",
+      "og:site_name",
+      "og:url",
+      "og:type",
+      "og:title",
+      "og:description",
+      "og:image"
+    ],
+    "popular": 52,
+    "launguage": "en",
+    "image": "https://media.peoplemaking.games/site_uploads/files/000/000/007/@1x/8c92e4c11918ccec.png"
+  }
+]

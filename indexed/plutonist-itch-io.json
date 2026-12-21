@@ -1,0 +1,26 @@
+[
+  {
+    "title": "PLUTONIST - itch.io",
+    "url": "https://plutonist.itch.io/",
+    "description": "plutonist[at]protonmail[dot]com",
+    "keywords": [
+      "plutonist",
+      "plutonist-itch-io",
+      "plutonist.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 44,
+    "launguage": "en",
+    "image": "https://plutonist.itch.io/favicon.ico"
+  }
+]

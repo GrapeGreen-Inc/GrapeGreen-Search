@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Yami Kurae - itch.io",
+    "url": "https://yamikurae.itch.io/",
+    "description": "Yami Kurae is a duo consisting of Matteo Polato and Jacopo Bortolussi, making noise, music and videogames with lo-fi processes and malfunctioning haunted media.",
+    "keywords": [
+      "yamikurae",
+      "yamikurae-itch-io",
+      "yamikurae.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 80,
+    "launguage": "en",
+    "image": "https://yamikurae.itch.io/favicon.ico"
+  }
+]

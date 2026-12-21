@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Creatalsoftware Games - itch.io",
+    "url": "https://creatalsoft.itch.io/",
+    "description": "Creatalsoftware Games",
+    "keywords": [
+      "creatalsoft",
+      "creatalsoft-itch-io",
+      "creatalsoft.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 24,
+    "launguage": "en",
+    "image": "https://creatalsoft.itch.io/favicon.ico"
+  }
+]

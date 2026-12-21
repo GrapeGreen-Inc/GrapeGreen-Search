@@ -1,0 +1,27 @@
+[
+  {
+    "title": "John Harper - itch.io",
+    "url": "https://johnharper.itch.io/",
+    "description": "Game designer and graphic artist in Seattle, WA. Grab all my games in one bundle here.",
+    "keywords": [
+      "johnharper",
+      "johnharper-itch-io",
+      "johnharper.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 80,
+    "launguage": "en",
+    "image": "https://johnharper.itch.io/favicon.ico"
+  }
+]

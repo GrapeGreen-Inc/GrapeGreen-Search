@@ -1,0 +1,26 @@
+[
+  {
+    "title": "ConeCvltist - itch.io",
+    "url": "https://conecvltist.itch.io/",
+    "description": "You must be 18+ to view this content",
+    "keywords": [
+      "conecvltist",
+      "conecvltist-itch-io",
+      "conecvltist.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 27,
+    "launguage": "en",
+    "image": "https://conecvltist.itch.io/favicon.ico"
+  }
+]

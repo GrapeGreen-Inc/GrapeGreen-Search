@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Rae White - itch.io",
+    "url": "https://raewhite.itch.io/",
+    "description": "Rae is the Creative Director and Founder of Uplift Poetry, a community poetry initiative; the Founding Editor of #EnbyLife, a journal for non-binary and gender diverse creatives; and a co-host on the 4ZZZ radio show Tranzmission.",
+    "keywords": [
+      "raewhite",
+      "raewhite-itch-io",
+      "raewhite.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 46,
+    "launguage": "en",
+    "image": "https://raewhite.itch.io/favicon.ico"
+  }
+]

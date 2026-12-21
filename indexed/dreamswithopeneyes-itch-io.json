@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Of Evernost - itch.io",
+    "url": "https://dreamswithopeneyes.itch.io/",
+    "description": "Here pieces of my decades-spanning passion project, Of Evernost, will appear in the form of...illuminated hypertext literature? Living poems? Point-and-click ungames? What William Blake would make if he'd learned JavaScript instead of engraving?",
+    "keywords": [
+      "dreamswithopeneyes",
+      "dreamswithopeneyes-itch-io",
+      "dreamswithopeneyes.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 51,
+    "launguage": "en",
+    "image": "https://dreamswithopeneyes.itch.io/favicon.ico"
+  }
+]

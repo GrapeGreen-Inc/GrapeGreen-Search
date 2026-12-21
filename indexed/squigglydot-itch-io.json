@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Roxy S. - itch.io",
+    "url": "https://squigglydot.itch.io/",
+    "description": "Explore Roxy S. - itch.io on squigglydot.itch.io.",
+    "keywords": [
+      "squigglydot",
+      "squigglydot-itch-io",
+      "squigglydot.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 35,
+    "launguage": "en",
+    "image": "https://squigglydot.itch.io/favicon.ico"
+  }
+]

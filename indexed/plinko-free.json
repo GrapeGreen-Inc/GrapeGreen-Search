@@ -1,33 +1,27 @@
 [
   {
-    "title": "Plinko - Play Free Game Online",
+    "title": "Plinko Free - Play Free Online Plinko Game Demo (No Sign Up)",
     "url": "https://plinko.free/",
-    "description": "Drop a ball and watch it bounce through the pegs in this free Plinko game. No sign up, no download - just click and play. 3 risk modes, up to 16 rows, and real physics. Try your luck now.",
+    "description": "Play Plinko free online with real peg physics, 8 to 16 rows, and Low, Medium, or High risk modes. Up to 1,000x virtual multipliers, no sign up or download.",
     "keywords": [
       "plinko",
       "plinko-free",
-      "plinko.free",
-      "free plinko",
-      "plinko game",
-      "plinko simulator",
-      "casino game",
-      "plinko online",
-      "free casino game"
+      "plinko.free"
     ],
     "meta tags": [
       "description",
-      "keywords",
-      "author",
       "robots",
       "og:type",
+      "og:url",
       "og:title",
       "og:description",
+      "og:image",
       "og:site_name",
       "og:locale",
       "twitter:card"
     ],
-    "popular": 71,
+    "popular": 35,
     "launguage": "en",
-    "image": "https://plinko.free/favicon.png"
+    "image": "https://plinko.free/og-plinko.png"
   }
 ]

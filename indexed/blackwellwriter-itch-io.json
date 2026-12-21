@@ -1,0 +1,27 @@
+[
+  {
+    "title": "BlackwellWriter - itch.io",
+    "url": "https://blackwellwriter.itch.io/",
+    "description": "Thanks for checking me out! My name's Anna, I'm a solo designer making the niche games that I want to play, and weird things I want to read. Whether that be dungeon drawing games, RPG systems, or games that reimagine kids toys in novel ways.",
+    "keywords": [
+      "blackwellwriter",
+      "blackwellwriter-itch-io",
+      "blackwellwriter.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 82,
+    "launguage": "en",
+    "image": "https://blackwellwriter.itch.io/favicon.ico"
+  }
+]

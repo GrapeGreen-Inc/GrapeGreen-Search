@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Drazglb. - itch.io",
+    "url": "https://drazglb.itch.io/",
+    "description": "Explore Drazglb. - itch.io on drazglb.itch.io.",
+    "keywords": [
+      "drazglb",
+      "drazglb-itch-io",
+      "drazglb.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 37,
+    "launguage": "en",
+    "image": "https://drazglb.itch.io/favicon.ico"
+  }
+]
