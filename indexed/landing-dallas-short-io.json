@@ -1,0 +1,36 @@
+[
+  {
+    "title": "Short.io — URL shortener with custom domains & analytics",
+    "url": "https://landing-dallas.short.io/",
+    "description": "Free URL shortener with custom branded domains, analytics, and QR codes. Create up to 1,000 branded short links at no cost. No credit card required.",
+    "keywords": [
+      "landing-dallas",
+      "landing-dallas-short-io",
+      "landing-dallas.short.io",
+      "url shortener",
+      "link shortener",
+      "free url shortener",
+      "free link shortener",
+      "custom domain",
+      "branded links",
+      "short link",
+      "link analytics",
+      "qr code generator"
+    ],
+    "meta tags": [
+      "description",
+      "keywords",
+      "og:type",
+      "og:url",
+      "og:title",
+      "og:description",
+      "og:image",
+      "og:image:width",
+      "og:image:height",
+      "og:image:alt"
+    ],
+    "popular": 57,
+    "launguage": "en",
+    "image": "https://short.io/images/og-image-default.png"
+  }
+]
