@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Google Antigravity",
+    "url": "https://antigravity.google.com/",
+    "description": "Google Antigravity is our agentic development platform, allowing anyone to build in the agent-first era.",
+    "keywords": [
+      "antigravity",
+      "antigravity-google-com",
+      "antigravity.google.com"
+    ],
+    "meta tags": [
+      "referrer",
+      "robots",
+      "description",
+      "og:type",
+      "og:site_name",
+      "og:url",
+      "og:title",
+      "og:description",
+      "og:image",
+      "twitter:card"
+    ],
+    "popular": 57,
+    "launguage": "en",
+    "image": "https://antigravity.google/assets/image/sitecards/sitecard-default.png"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Emiel Boven - itch.io",
+    "url": "https://emielboven.itch.io/",
+    "description": "Emiel Boven | CULT OF THE LIZARD KING",
+    "keywords": [
+      "emielboven",
+      "emielboven-itch-io",
+      "emielboven.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 33,
+    "launguage": "en",
+    "image": "https://emielboven.itch.io/favicon.ico"
+  }
+]

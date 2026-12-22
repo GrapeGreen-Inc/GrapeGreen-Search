@@ -1,0 +1,27 @@
+[
+  {
+    "title": "tioomeow - itch.io",
+    "url": "https://tioomeow.itch.io/",
+    "description": "Explore tioomeow - itch.io on tioomeow.itch.io.",
+    "keywords": [
+      "tioomeow",
+      "tioomeow-itch-io",
+      "tioomeow.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 28,
+    "launguage": "en",
+    "image": "https://tioomeow.itch.io/favicon.ico"
+  }
+]

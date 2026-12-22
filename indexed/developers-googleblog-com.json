@@ -2,7 +2,7 @@
   {
     "title": "Home - Google Developers Blog",
     "url": "https://developers.googleblog.com/",
-    "description": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic Published App Analytics.",
+    "description": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
     "keywords": [
       "developers",
       "developers-googleblog-com",
@@ -14,7 +14,7 @@
       "twitter:card",
       "twitter:title"
     ],
-    "popular": 35,
+    "popular": 39,
     "launguage": "en",
     "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/meta/developers-social-media.png"
   }

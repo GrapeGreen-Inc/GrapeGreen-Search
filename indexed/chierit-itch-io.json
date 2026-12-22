@@ -1,0 +1,27 @@
+[
+  {
+    "title": "chierit - itch.io",
+    "url": "https://chierit.itch.io/",
+    "description": "Hi! Thanks for visiting my page and supporting my work here on itch. Your downloads, follows, ratings, comments, credits, etc., really means a lot, so thank you. :)",
+    "keywords": [
+      "chierit",
+      "chierit-itch-io",
+      "chierit.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 74,
+    "launguage": "en",
+    "image": "https://chierit.itch.io/favicon.ico"
+  }
+]

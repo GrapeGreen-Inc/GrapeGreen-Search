@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Intelligent Eyewear with Gemini | Google",
+    "url": "https://glasses.google/",
+    "description": "Meet intelligent eyewear powered by Gemini. Stylish smart glasses designed for all-day comfort, featuring hands-free help, real-time translation, open-ear speakers, and an ultra-wide 12 MP camera.",
+    "keywords": [
+      "glasses",
+      "glasses-google",
+      "glasses.google"
+    ],
+    "meta tags": [
+      "og:title",
+      "og:url",
+      "og:image",
+      "og:image:url",
+      "og:image:width",
+      "og:image:height",
+      "og:image:type",
+      "og:image:alt",
+      "og:description",
+      "og:locale"
+    ],
+    "popular": 37,
+    "launguage": "en",
+    "image": "https://www.gstatic.com/marketing-cms/assets/images/08/57/ab2909294df79d0a6582dc2d0276/intelligent-eyewear.webp=n-w1440-h700-fcrop64=1,00000000ffffffff-rw"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Rolling Crown - itch.io",
+    "url": "https://rollingcrown.itch.io/",
+    "description": "rolling.crown.games Discord",
+    "keywords": [
+      "rollingcrown",
+      "rollingcrown-itch-io",
+      "rollingcrown.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 21,
+    "launguage": "en",
+    "image": "https://rollingcrown.itch.io/favicon.ico"
+  }
+]

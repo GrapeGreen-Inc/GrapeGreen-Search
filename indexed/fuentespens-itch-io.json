@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Megan Fuentes - itch.io",
+    "url": "https://fuentespens.itch.io/",
+    "description": "I release new games here on the 7th of every month.",
+    "keywords": [
+      "fuentespens",
+      "fuentespens-itch-io",
+      "fuentespens.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 21,
+    "launguage": "en",
+    "image": "https://fuentespens.itch.io/favicon.ico"
+  }
+]

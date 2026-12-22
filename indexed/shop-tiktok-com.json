@@ -1,30 +1,19 @@
 [
   {
-    "title": "TikTok Shop: Free Shipping on Clothing, Beauty & More",
+    "title": "shop.tiktok.com",
     "url": "https://shop.tiktok.com/",
-    "description": "Discover deals on clothing, beauty, electronics & more on TikTok Shop. Get free shipping on eligible items. Shop now to unlock exclusive offers!",
+    "description": "Explore shop.tiktok.com on shop.tiktok.com.",
     "keywords": [
       "shop",
       "shop-tiktok-com",
-      "shop.tiktok.com",
-      "discover deals on clothing",
-      "beauty",
-      "electronics & more on tiktok shop. get free shipping on eligible items. shop now to unlock exclusive offers!"
+      "shop.tiktok.com"
     ],
     "meta tags": [
-      "renderer",
-      "layoutmode",
-      "imagemode",
-      "wap-font-scale",
-      "format-detection",
-      "keywords",
-      "description",
-      "google-site-verification",
       "robots",
-      "applicable-device"
+      "ssr-challenge-config"
     ],
-    "popular": 25,
+    "popular": 67,
     "launguage": "en",
-    "image": "https://lf16-tiktok-common.tiktokcdn-us.com/obj/tiktok-web-common-tx/i18n_ecom_fe/tiktok_shop_web_mono/apps/homepage_desktop/static/image/tts-logo-light.110a247a.png"
+    "image": "data:,"
   }
 ]
