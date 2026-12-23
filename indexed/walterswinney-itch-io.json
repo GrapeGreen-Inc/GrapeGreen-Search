@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Walter Swinney - itch.io",
+    "url": "https://walterswinney.itch.io/",
+    "description": "Explore Walter Swinney - itch.io on walterswinney.itch.io.",
+    "keywords": [
+      "walterswinney",
+      "walterswinney-itch-io",
+      "walterswinney.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 80,
+    "launguage": "en",
+    "image": "https://walterswinney.itch.io/favicon.ico"
+  }
+]

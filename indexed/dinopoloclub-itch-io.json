@@ -1,0 +1,27 @@
+[
+  {
+    "title": "DPC Labs - itch.io",
+    "url": "https://dinopoloclub.itch.io/",
+    "description": "Welcome to DPC Labs, an alternative label for Dinosaur Polo Club, where we hope to share more of our experimental projects created during in-house game jams! You can also find one of our flagship titles, Mini Metro, on here.",
+    "keywords": [
+      "dinopoloclub",
+      "dinopoloclub-itch-io",
+      "dinopoloclub.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 23,
+    "launguage": "en",
+    "image": "https://dinopoloclub.itch.io/favicon.ico"
+  }
+]

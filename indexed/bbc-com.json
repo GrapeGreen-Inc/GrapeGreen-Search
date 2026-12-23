@@ -1,8 +1,8 @@
 [
   {
-    "title": "BBC Home | Breaking News, World News, US News, Sports, Business, Innovation, Climate, Culture, Travel, Video & Audio",
+    "title": "BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",
     "url": "https://www.bbc.com/",
-    "description": "Visit BBC for trusted reporting on the latest world and US news, sports, business, climate, innovation, culture and much more",
+    "description": "Visit BBC News for the latest news, breaking news, video, audio and analysis. BBC News provides trusted World, U.S. and U.K. news as well as local and regional perspectives. Also entertainment, climate, business, science, technology and health news.",
     "keywords": [
       "bbc",
       "bbc-com",
@@ -20,7 +20,7 @@
       "twitter:description",
       "og:image"
     ],
-    "popular": 59,
+    "popular": 38,
     "launguage": "en",
     "image": "https://ichef.bbci.co.uk/images/ic/raw/p0pk35zn.jpg"
   }

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Tymedust Games - itch.io",
+    "url": "https://tymedust.itch.io/",
+    "description": "Rise and shine, Dwellers!",
+    "keywords": [
+      "tymedust",
+      "tymedust-itch-io",
+      "tymedust.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 25,
+    "launguage": "en",
+    "image": "https://tymedust.itch.io/favicon.ico"
+  }
+]

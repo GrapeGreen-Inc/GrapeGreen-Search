@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Libra Bits - itch.io",
+    "url": "https://libra-bits.itch.io/",
+    "description": "While I don't judge anyone, no AI is used in my games.",
+    "keywords": [
+      "libra-bits",
+      "libra-bits-itch-io",
+      "libra-bits.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 28,
+    "launguage": "en",
+    "image": "https://libra-bits.itch.io/favicon.ico"
+  }
+]

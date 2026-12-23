@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Caravan Cult - itch.io",
+    "url": "https://caravancult.itch.io/",
+    "description": "Explore Caravan Cult - itch.io on caravancult.itch.io.",
+    "keywords": [
+      "caravancult",
+      "caravancult-itch-io",
+      "caravancult.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 63,
+    "launguage": "en",
+    "image": "https://caravancult.itch.io/favicon.ico"
+  }
+]

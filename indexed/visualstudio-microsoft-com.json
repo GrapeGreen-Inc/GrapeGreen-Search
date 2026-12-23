@@ -10,6 +10,7 @@
     ],
     "meta tags": [
       "robots",
+      "msba-wordpress-proxy-base",
       "description",
       "og:title",
       "twitter:title",
@@ -17,10 +18,9 @@
       "twitter:description",
       "og:type",
       "og:url",
-      "og:image",
-      "twitter:image"
+      "og:image"
     ],
-    "popular": 64,
+    "popular": 66,
     "launguage": "en",
     "image": "https://visualstudio.microsoft.com/wp-content/uploads/2026/04/vscom-share-image.jpg"
   }

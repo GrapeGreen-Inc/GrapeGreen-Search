@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Exeunt Press - itch.io",
+    "url": "https://exeuntpress.itch.io/",
+    "description": "💀 Exeunt Press Shop: Physical games and stuff you can wear on your body",
+    "keywords": [
+      "exeuntpress",
+      "exeuntpress-itch-io",
+      "exeuntpress.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 41,
+    "launguage": "en",
+    "image": "https://exeuntpress.itch.io/favicon.ico"
+  }
+]

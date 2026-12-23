@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Hatchlings Games - itch.io",
+    "url": "https://hatchlingdm.itch.io/",
+    "description": "For physical copies of our games, click the image!",
+    "keywords": [
+      "hatchlingdm",
+      "hatchlingdm-itch-io",
+      "hatchlingdm.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 76,
+    "launguage": "en",
+    "image": "https://hatchlingdm.itch.io/favicon.ico"
+  }
+]

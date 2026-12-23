@@ -1,0 +1,27 @@
+[
+  {
+    "title": "James Poole - itch.io",
+    "url": "https://jamespoole.itch.io/",
+    "description": "My name is James Poole and I am making small games with friends that I care a lot about.",
+    "keywords": [
+      "jamespoole",
+      "jamespoole-itch-io",
+      "jamespoole.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 22,
+    "launguage": "en",
+    "image": "https://jamespoole.itch.io/favicon.ico"
+  }
+]

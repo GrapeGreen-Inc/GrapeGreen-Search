@@ -1,0 +1,26 @@
+[
+  {
+    "title": "house interactive - itch.io",
+    "url": "https://houseinteractive.itch.io/",
+    "description": "house interactive is comprised of 2 people.",
+    "keywords": [
+      "houseinteractive",
+      "houseinteractive-itch-io",
+      "houseinteractive.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 44,
+    "launguage": "en",
+    "image": "https://houseinteractive.itch.io/favicon.ico"
+  }
+]

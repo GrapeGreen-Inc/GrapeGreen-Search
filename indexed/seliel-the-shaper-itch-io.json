@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Seliel the Shaper - itch.io",
+    "url": "https://seliel-the-shaper.itch.io/",
+    "description": "A collection of high quality pixel art game assets in a faithful 16-bit SNES RPG style.",
+    "keywords": [
+      "seliel-the-shaper",
+      "seliel-the-shaper-itch-io",
+      "seliel-the-shaper.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 27,
+    "launguage": "en",
+    "image": "https://seliel-the-shaper.itch.io/favicon.ico"
+  }
+]

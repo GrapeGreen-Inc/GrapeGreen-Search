@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Elthen's Pixel Art Shop - itch.io",
+    "url": "https://elthen.itch.io/",
+    "description": "📜 You can read about licensing here! 🎁Check out my Patreon page to subscribe to the new assets! 📄Complete list of Elthen Assets and where to find them.",
+    "keywords": [
+      "elthen",
+      "elthen-itch-io",
+      "elthen.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 65,
+    "launguage": "en",
+    "image": "https://elthen.itch.io/favicon.ico"
+  }
+]

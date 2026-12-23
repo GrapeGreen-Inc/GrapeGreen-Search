@@ -9,16 +9,16 @@
       "twitch.tv"
     ],
     "meta tags": [
-      "twitter:image",
-      "twitter:app:name:googleplay",
-      "twitter:app:id:googleplay",
-      "og:site_name",
-      "robots",
-      "og:type",
-      "al:ios:app_name",
+      "twitter:app:url:ipad",
+      "twitter:app:url:iphone",
+      "twitter:card",
       "al:android:package",
-      "twitter:app:name:iphone",
-      "twitter:app:id:ipad"
+      "og:description",
+      "twitter:app:id:iphone",
+      "twitter:app:id:ipad",
+      "twitter:app:url:googleplay",
+      "og:url",
+      "twitter:site"
     ],
     "popular": 70,
     "launguage": "en",

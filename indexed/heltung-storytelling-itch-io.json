@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Heltung Storytelling - itch.io",
+    "url": "https://heltung-storytelling.itch.io/",
+    "description": "Heltung Storytelling is a project by Paweł Kicman, designed to publish TTRPGs in all shapes and forms. From one-page miniatures, be it standalone or 3-rd party content for some of the greatest systems out there, up to the fat, full of content zines.",
+    "keywords": [
+      "heltung-storytelling",
+      "heltung-storytelling-itch-io",
+      "heltung-storytelling.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 33,
+    "launguage": "en",
+    "image": "https://heltung-storytelling.itch.io/favicon.ico"
+  }
+]
