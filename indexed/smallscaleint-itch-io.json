@@ -1,0 +1,26 @@
+[
+  {
+    "title": "SmallScaleInt - itch.io",
+    "url": "https://smallscaleint.itch.io/",
+    "description": "Explore SmallScaleInt - itch.io on smallscaleint.itch.io.",
+    "keywords": [
+      "smallscaleint",
+      "smallscaleint-itch-io",
+      "smallscaleint.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 65,
+    "launguage": "en",
+    "image": "https://smallscaleint.itch.io/favicon.ico"
+  }
+]

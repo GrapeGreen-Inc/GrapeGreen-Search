@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Urania Games - itch.io",
+    "url": "https://urania-games.itch.io/",
+    "description": "If you like my work and want to read about my writing process, you can toss me a coffee here! You can also find a fuller bibliography of my work here! And if you want updates on what I write and do, check out my newsletter here!",
+    "keywords": [
+      "urania-games",
+      "urania-games-itch-io",
+      "urania-games.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 72,
+    "launguage": "en",
+    "image": "https://urania-games.itch.io/favicon.ico"
+  }
+]

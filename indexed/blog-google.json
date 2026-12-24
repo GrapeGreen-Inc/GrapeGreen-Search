@@ -1,8 +1,8 @@
 [
   {
-    "title": "News from Google | Google Product and Technology News and Stories",
+    "title": "Chromium Blog",
     "url": "https://blog.google/",
-    "description": "Get the latest news and stories about Google products, technology and innovation on News from Google, Google's official blog.",
+    "description": "The latest updates and news from Chromium.",
     "keywords": [
       "blog",
       "blog-google",
@@ -20,8 +20,8 @@
       "og:url",
       "twitter:card"
     ],
-    "popular": 84,
+    "popular": 34,
     "launguage": "en",
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SocialShare_gradient.max-1440x810.jpg"
+    "image": "https://blog.google/static/blogv2/images/google-1440x754.jpg?version=pr20261214-1839"
   }
 ]

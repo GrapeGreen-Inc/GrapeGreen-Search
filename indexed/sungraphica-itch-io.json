@@ -1,0 +1,26 @@
+[
+  {
+    "title": "SunGraphica - itch.io",
+    "url": "https://sungraphica.itch.io/",
+    "description": "I design UI components, icon sets, and resource packs to help developers build better games. Free versions and bundle options included.",
+    "keywords": [
+      "sungraphica",
+      "sungraphica-itch-io",
+      "sungraphica.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 50,
+    "launguage": "en",
+    "image": "https://sungraphica.itch.io/favicon.ico"
+  }
+]

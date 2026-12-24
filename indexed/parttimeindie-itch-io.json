@@ -1,0 +1,26 @@
+[
+  {
+    "title": "PartTimeIndie - itch.io",
+    "url": "https://parttimeindie.itch.io/",
+    "description": "Explore PartTimeIndie - itch.io on parttimeindie.itch.io.",
+    "keywords": [
+      "parttimeindie",
+      "parttimeindie-itch-io",
+      "parttimeindie.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 65,
+    "launguage": "en",
+    "image": "https://parttimeindie.itch.io/favicon.ico"
+  }
+]

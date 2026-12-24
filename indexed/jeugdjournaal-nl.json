@@ -1,0 +1,27 @@
+[
+  {
+    "title": "NOS Jeugdjournaal",
+    "url": "https://jeugdjournaal.nl/",
+    "description": "Altijd. Overal. Met het NOS Jeugdjournaal blijf je altijd en overal op de hoogte van het laatste nieuws.",
+    "keywords": [
+      "jeugdjournaal",
+      "jeugdjournaal-nl",
+      "jeugdjournaal.nl"
+    ],
+    "meta tags": [
+      "description",
+      "title",
+      "og:type",
+      "og:url",
+      "og:title",
+      "og:description",
+      "og:image",
+      "og:image:width",
+      "og:image:height",
+      "twitter:card"
+    ],
+    "popular": 63,
+    "launguage": "nl",
+    "image": "https://static.nos.nl/img/jeugd/socials/share.png"
+  }
+]

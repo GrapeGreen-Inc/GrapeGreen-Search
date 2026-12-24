@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Sharkbomb Studios - itch.io",
+    "url": "https://sharkbombs.itch.io/",
+    "description": "Sharkbomb Studios is the independent game development label of Martin Nerurkar. I make games about community, vulnerability and growth.",
+    "keywords": [
+      "sharkbombs",
+      "sharkbombs-itch-io",
+      "sharkbombs.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 70,
+    "launguage": "en",
+    "image": "https://sharkbombs.itch.io/favicon.ico"
+  }
+]

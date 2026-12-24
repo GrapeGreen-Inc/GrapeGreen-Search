@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Welkom bij NPO | NPO Start",
+    "url": "https://npo.nl/",
+    "description": "Start programma's waar en wanneer je maar wilt op NPO Start. Met een plus-abonnement kijk je zonder reclame alle afleveringen van je favoriete Nederlandse series.",
+    "keywords": [
+      "npo",
+      "npo-nl",
+      "npo.nl"
+    ],
+    "meta tags": [
+      "theme-color",
+      "description",
+      "robots",
+      "msapplication-tilecolor",
+      "apple-itunes-app",
+      "mobile-web-app-capable",
+      "apple-mobile-web-app-status-bar-style",
+      "og:title",
+      "og:description",
+      "og:url"
+    ],
+    "popular": 50,
+    "launguage": "nl",
+    "image": "https://npo.nl/start/open-graph-facebook.jpg?dimensions=1200x630&resize_fit_method=cover"
+  }
+]

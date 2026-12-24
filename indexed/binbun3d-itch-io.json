@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Binbun - itch.io",
+    "url": "https://binbun3d.itch.io/",
+    "description": "Explore Binbun - itch.io on binbun3d.itch.io.",
+    "keywords": [
+      "binbun3d",
+      "binbun3d-itch-io",
+      "binbun3d.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 32,
+    "launguage": "en",
+    "image": "https://binbun3d.itch.io/favicon.ico"
+  }
+]

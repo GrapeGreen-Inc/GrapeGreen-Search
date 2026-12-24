@@ -1,0 +1,27 @@
+[
+  {
+    "title": "NOS.nl - Nieuws, Sport en Evenementen | Nederlandse Omroep Stichting",
+    "url": "https://nos.nl/",
+    "description": "NOS.nl - Nieuws, Sport en Evenementen op Radio, TV en Internet",
+    "keywords": [
+      "nos",
+      "nos-nl",
+      "nos.nl"
+    ],
+    "meta tags": [
+      "description",
+      "title",
+      "og:type",
+      "og:url",
+      "og:title",
+      "og:description",
+      "og:image",
+      "robots",
+      "bingbot",
+      "og:image:width"
+    ],
+    "popular": 37,
+    "launguage": "nl",
+    "image": "https://static.nos.nl/img/nos/nos-social-2026.png"
+  }
+]

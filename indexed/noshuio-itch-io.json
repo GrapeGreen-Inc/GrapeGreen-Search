@@ -1,0 +1,27 @@
+[
+  {
+    "title": "noshuio - itch.io",
+    "url": "https://noshuio.itch.io/",
+    "description": "Contact: contact(at)noshuio(dot)dev",
+    "keywords": [
+      "noshuio",
+      "noshuio-itch-io",
+      "noshuio.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 23,
+    "launguage": "en",
+    "image": "https://noshuio.itch.io/favicon.ico"
+  }
+]

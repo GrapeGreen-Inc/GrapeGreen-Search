@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Home - Omroepombudsman",
+    "url": "https://www.omroepombudsman.nl/",
+    "description": "Een verwarrend skypegesprek",
+    "keywords": [
+      "omroepombudsman",
+      "omroepombudsman-nl",
+      "omroepombudsman.nl"
+    ],
+    "meta tags": [
+      "og:title",
+      "og:image",
+      "twitter:title",
+      "apple-mobile-web-app-status-bar",
+      "theme-color"
+    ],
+    "popular": 22,
+    "launguage": "nl",
+    "image": "https://media.prod.cc.bijnpo.nl/large_Schermafbeelding_Goedemorgen_Nederland_26_juni_ebe95a0539.jpg"
+  }
+]

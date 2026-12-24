@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Polypane. The browser for web developers",
+    "url": "https://polypane.app/",
+    "description": "See every screen, device & user preference in sync while you build. Plus all the tools to ship responsive, fast, accessible and SEO-friendly sites.",
+    "keywords": [
+      "polypane",
+      "polypane-app",
+      "polypane.app"
+    ],
+    "meta tags": [
+      "text-scale",
+      "description",
+      "og:title",
+      "og:url",
+      "og:description",
+      "og:type",
+      "og:image",
+      "og:image:alt",
+      "og:image:width",
+      "og:image:height"
+    ],
+    "popular": 51,
+    "launguage": "en",
+    "image": "https://polypane.app/static/e4308456df9a4993bf251982bab22896/banner.jpg"
+  }
+]
