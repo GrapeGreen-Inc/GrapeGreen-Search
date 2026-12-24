@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Modus Interactive - itch.io",
+    "url": "https://modus-interactive.itch.io/",
+    "description": "Explore Modus Interactive - itch.io on modus-interactive.itch.io.",
+    "keywords": [
+      "modus-interactive",
+      "modus-interactive-itch-io",
+      "modus-interactive.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card"
+    ],
+    "popular": 59,
+    "launguage": "en",
+    "image": "https://modus-interactive.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "O. Kaya - itch.io",
+    "url": "https://oksoft.itch.io/",
+    "description": "Hi, I'm O. Kaya and this is my software.",
+    "keywords": [
+      "oksoft",
+      "oksoft-itch-io",
+      "oksoft.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 56,
+    "launguage": "en",
+    "image": "https://oksoft.itch.io/favicon.ico"
+  }
+]

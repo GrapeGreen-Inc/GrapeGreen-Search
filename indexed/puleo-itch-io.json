@@ -2,7 +2,7 @@
   {
     "title": "puleo - itch.io",
     "url": "https://puleo.itch.io/",
-    "description": "Jam Games - Likely to be very unpolished!",
+    "description": "My PICO-8 work (including some works not featured on this page) can also be found on the Lexaloffle BBS: https://www.lexaloffle.com/bbs/?uid=141555",
     "keywords": [
       "puleo",
       "puleo-itch-io",
@@ -19,7 +19,7 @@
       "twitter:card",
       "twitter:image"
     ],
-    "popular": 80,
+    "popular": 52,
     "launguage": "en",
     "image": "https://puleo.itch.io/favicon.ico"
   }

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Valerie Dusk - itch.io",
+    "url": "https://valerie-dusk.itch.io/",
+    "description": "Making wierd games inspired by dreams and desert landscapes.",
+    "keywords": [
+      "valerie-dusk",
+      "valerie-dusk-itch-io",
+      "valerie-dusk.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 59,
+    "launguage": "en",
+    "image": "https://valerie-dusk.itch.io/favicon.ico"
+  }
+]

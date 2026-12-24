@@ -1,0 +1,27 @@
+[
+  {
+    "title": "RotHeartGames - itch.io",
+    "url": "https://rotheartgames.itch.io/",
+    "description": "Explore RotHeartGames - itch.io on rotheartgames.itch.io.",
+    "keywords": [
+      "rotheartgames",
+      "rotheartgames-itch-io",
+      "rotheartgames.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 37,
+    "launguage": "en",
+    "image": "https://rotheartgames.itch.io/favicon.ico"
+  }
+]

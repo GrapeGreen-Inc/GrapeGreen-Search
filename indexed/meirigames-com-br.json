@@ -2,7 +2,7 @@
   {
     "title": "Meiri Games",
     "url": "https://meirigames.com.br/",
-    "description": "Queer indie visual novels by Meiri — emotional stories for people who want to feel seen.",
+    "description": "Queer visual novels about feelings, made by Meiri.",
     "keywords": [
       "meirigames",
       "meirigames-com-br",
@@ -14,7 +14,7 @@
       "og:description",
       "og:image"
     ],
-    "popular": 21,
+    "popular": 71,
     "launguage": "en",
     "image": "https://meirigames.com.br/meiri-logo.png"
   }

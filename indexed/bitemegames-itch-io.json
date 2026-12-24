@@ -1,0 +1,27 @@
+[
+  {
+    "title": "BiteMe Games - itch.io",
+    "url": "https://bitemegames.itch.io/",
+    "description": "We're a gamedev studio & content creators, documenting our journey as an indie studio and sharing our lessons with the rest of the gamedev community. Throughout the development of our games, we've created various assets that we believe can be valuable for other gamedevs. Our games (Upcoming)",
+    "keywords": [
+      "bitemegames",
+      "bitemegames-itch-io",
+      "bitemegames.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 66,
+    "launguage": "en",
+    "image": "https://bitemegames.itch.io/favicon.ico"
+  }
+]

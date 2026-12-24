@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Impostersyndrome - itch.io",
+    "url": "https://impostersyndrome.itch.io/",
+    "description": "I have no idea what I'm doing but I don't let that stop me.",
+    "keywords": [
+      "impostersyndrome",
+      "impostersyndrome-itch-io",
+      "impostersyndrome.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 29,
+    "launguage": "en",
+    "image": "https://impostersyndrome.itch.io/favicon.ico"
+  }
+]

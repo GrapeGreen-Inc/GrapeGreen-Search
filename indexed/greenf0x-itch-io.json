@@ -1,0 +1,26 @@
+[
+  {
+    "title": "GreenF0x - itch.io",
+    "url": "https://greenf0x.itch.io/",
+    "description": "Explore GreenF0x - itch.io on greenf0x.itch.io.",
+    "keywords": [
+      "greenf0x",
+      "greenf0x-itch-io",
+      "greenf0x.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 52,
+    "launguage": "en",
+    "image": "https://greenf0x.itch.io/favicon.ico"
+  }
+]

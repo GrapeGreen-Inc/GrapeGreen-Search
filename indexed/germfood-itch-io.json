@@ -1,0 +1,27 @@
+[
+  {
+    "title": "germfood - itch.io",
+    "url": "https://germfood.itch.io/",
+    "description": "Supported by germfood",
+    "keywords": [
+      "germfood",
+      "germfood-itch-io",
+      "germfood.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 30,
+    "launguage": "en",
+    "image": "https://germfood.itch.io/favicon.ico"
+  }
+]

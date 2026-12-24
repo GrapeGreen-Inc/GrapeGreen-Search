@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Kalonica - itch.io",
+    "url": "https://kalonica.itch.io/",
+    "description": "Explore Kalonica - itch.io on kalonica.itch.io.",
+    "keywords": [
+      "kalonica",
+      "kalonica-itch-io",
+      "kalonica.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 79,
+    "launguage": "en",
+    "image": "https://kalonica.itch.io/favicon.ico"
+  }
+]

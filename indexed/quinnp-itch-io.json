@@ -1,0 +1,26 @@
+[
+  {
+    "title": "quinnp - itch.io",
+    "url": "https://quinnp.itch.io/",
+    "description": "Explore quinnp - itch.io on quinnp.itch.io.",
+    "keywords": [
+      "quinnp",
+      "quinnp-itch-io",
+      "quinnp.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 29,
+    "launguage": "en",
+    "image": "https://quinnp.itch.io/favicon.ico"
+  }
+]

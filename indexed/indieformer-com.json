@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Indieformer, indie game publisher run by Josh & Clem",
+    "url": "https://indieformer.com/",
+    "description": "Indieformer publishes indie games and talks about the process. Run by Josh and Clem.",
+    "keywords": [
+      "indieformer",
+      "indieformer-com",
+      "indieformer.com"
+    ],
+    "meta tags": [
+      "referrer",
+      "description",
+      "robots",
+      "author",
+      "og:type",
+      "og:site_name",
+      "og:title",
+      "og:description",
+      "og:url",
+      "og:image"
+    ],
+    "popular": 83,
+    "launguage": "en",
+    "image": "https://indieformer.com/og-image.png"
+  }
+]

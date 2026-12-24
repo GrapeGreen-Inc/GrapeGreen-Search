@@ -1,0 +1,26 @@
+[
+  {
+    "title": "BB's Itch - itch.io",
+    "url": "https://bbs-itch.itch.io/",
+    "description": "Explore BB's Itch - itch.io on bbs-itch.itch.io.",
+    "keywords": [
+      "bbs-itch",
+      "bbs-itch-itch-io",
+      "bbs-itch.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 33,
+    "launguage": "en",
+    "image": "https://bbs-itch.itch.io/favicon.ico"
+  }
+]

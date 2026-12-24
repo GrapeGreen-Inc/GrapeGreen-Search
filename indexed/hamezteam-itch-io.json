@@ -1,0 +1,27 @@
+[
+  {
+    "title": "HamezTeam - itch.io",
+    "url": "https://hamezteam.itch.io/",
+    "description": "Explore HamezTeam - itch.io on hamezteam.itch.io.",
+    "keywords": [
+      "hamezteam",
+      "hamezteam-itch-io",
+      "hamezteam.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 67,
+    "launguage": "en",
+    "image": "https://hamezteam.itch.io/favicon.ico"
+  }
+]

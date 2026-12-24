@@ -1,0 +1,27 @@
+[
+  {
+    "title": "pale room - itch.io",
+    "url": "https://paleroom.itch.io/",
+    "description": "- gabrielle genevieve & chris chappelear",
+    "keywords": [
+      "paleroom",
+      "paleroom-itch-io",
+      "paleroom.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 69,
+    "launguage": "en",
+    "image": "https://paleroom.itch.io/favicon.ico"
+  }
+]

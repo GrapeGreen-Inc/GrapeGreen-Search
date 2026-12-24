@@ -1,0 +1,27 @@
+[
+  {
+    "title": "invertedHat - itch.io",
+    "url": "https://invertedhat.itch.io/",
+    "description": "Hobby game developer and Game Boy enthusiast",
+    "keywords": [
+      "invertedhat",
+      "invertedhat-itch-io",
+      "invertedhat.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 84,
+    "launguage": "en",
+    "image": "https://invertedhat.itch.io/favicon.ico"
+  }
+]

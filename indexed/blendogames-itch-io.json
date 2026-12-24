@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Blendo Games - itch.io",
+    "url": "https://blendogames.itch.io/",
+    "description": "Delicious video games Est. 2010 site | steam | bluesky | discord | youtube | merch | newsletter",
+    "keywords": [
+      "blendogames",
+      "blendogames-itch-io",
+      "blendogames.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 48,
+    "launguage": "en",
+    "image": "https://blendogames.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "juliansanchez - itch.io",
+    "url": "https://juliansanchez.itch.io/",
+    "description": "Explore juliansanchez - itch.io on juliansanchez.itch.io.",
+    "keywords": [
+      "juliansanchez",
+      "juliansanchez-itch-io",
+      "juliansanchez.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 78,
+    "launguage": "en",
+    "image": "https://juliansanchez.itch.io/favicon.ico"
+  }
+]

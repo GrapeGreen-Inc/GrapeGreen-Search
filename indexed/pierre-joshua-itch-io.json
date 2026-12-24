@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Pierre Joshua - itch.io",
+    "url": "https://pierre-joshua.itch.io/",
+    "description": "I'm a designer from London with a passion for all things creative, including software, game, and product design. I love bringing ideas to life!",
+    "keywords": [
+      "pierre-joshua",
+      "pierre-joshua-itch-io",
+      "pierre-joshua.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 66,
+    "launguage": "en",
+    "image": "https://pierre-joshua.itch.io/favicon.ico"
+  }
+]

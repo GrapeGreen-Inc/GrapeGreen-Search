@@ -11,16 +11,16 @@
     "meta tags": [
       "generator",
       "twitter:card",
+      "docs-sha",
       "og:url",
       "og:locale",
       "og:locale:alternate",
       "docusaurus_locale",
       "docusaurus_tag",
       "docsearch:language",
-      "docsearch:docusaurus_tag",
-      "og:title"
+      "docsearch:docusaurus_tag"
     ],
-    "popular": 83,
+    "popular": 79,
     "launguage": "en",
     "image": "https://www.electronjs.org/assets/img/favicon.ico"
   }

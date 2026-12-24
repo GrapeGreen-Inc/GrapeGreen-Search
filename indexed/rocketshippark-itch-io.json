@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Rocketship Park - itch.io",
+    "url": "https://rocketshippark.itch.io/",
+    "description": "A digital design studio focused on creating unique, emotive games that eschew derivative design. TL;DR we make video games",
+    "keywords": [
+      "rocketshippark",
+      "rocketshippark-itch-io",
+      "rocketshippark.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 71,
+    "launguage": "en",
+    "image": "https://rocketshippark.itch.io/favicon.ico"
+  }
+]

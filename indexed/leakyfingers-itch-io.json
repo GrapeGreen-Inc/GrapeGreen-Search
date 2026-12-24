@@ -1,0 +1,27 @@
+[
+  {
+    "title": "LEAKYFINGERS - itch.io",
+    "url": "https://leakyfingers.itch.io/",
+    "description": "lurching amalgam of rotted metal and rusting flesh maker of short, surreal horror games",
+    "keywords": [
+      "leakyfingers",
+      "leakyfingers-itch-io",
+      "leakyfingers.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 43,
+    "launguage": "en",
+    "image": "https://leakyfingers.itch.io/favicon.ico"
+  }
+]

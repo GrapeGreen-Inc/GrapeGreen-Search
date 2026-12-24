@@ -1,0 +1,27 @@
+[
+  {
+    "title": "grapefrukt - itch.io",
+    "url": "https://grapefrukt.itch.io/",
+    "description": "Explore grapefrukt - itch.io on grapefrukt.itch.io.",
+    "keywords": [
+      "grapefrukt",
+      "grapefrukt-itch-io",
+      "grapefrukt.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 21,
+    "launguage": "en",
+    "image": "https://grapefrukt.itch.io/favicon.ico"
+  }
+]

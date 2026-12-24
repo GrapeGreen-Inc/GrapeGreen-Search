@@ -1,0 +1,27 @@
+[
+  {
+    "title": "FobTi interactive - itch.io",
+    "url": "https://fobti.itch.io/",
+    "description": "FobTi interactive is a small \"one-man\" independent game development studio based in the Slovakia.",
+    "keywords": [
+      "fobti",
+      "fobti-itch-io",
+      "fobti.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 48,
+    "launguage": "en",
+    "image": "https://fobti.itch.io/favicon.ico"
+  }
+]

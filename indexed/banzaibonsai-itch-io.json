@@ -1,0 +1,27 @@
+[
+  {
+    "title": "BanzaiBonsai - itch.io",
+    "url": "https://banzaibonsai.itch.io/",
+    "description": "Writer, Game Developer, Music Appreciator. Fan of horror and weird stuff.",
+    "keywords": [
+      "banzaibonsai",
+      "banzaibonsai-itch-io",
+      "banzaibonsai.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 73,
+    "launguage": "en",
+    "image": "https://banzaibonsai.itch.io/favicon.ico"
+  }
+]

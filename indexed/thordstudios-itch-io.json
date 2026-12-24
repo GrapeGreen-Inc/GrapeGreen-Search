@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Thord Studios - itch.io",
+    "url": "https://thordstudios.itch.io/",
+    "description": "I hope you Enjoy my games!",
+    "keywords": [
+      "thordstudios",
+      "thordstudios-itch-io",
+      "thordstudios.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 76,
+    "launguage": "en",
+    "image": "https://thordstudios.itch.io/favicon.ico"
+  }
+]

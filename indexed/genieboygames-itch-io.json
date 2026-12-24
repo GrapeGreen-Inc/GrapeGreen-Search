@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Genie Boy Games - itch.io",
+    "url": "https://genieboygames.itch.io/",
+    "description": "Genie Boy Games is founded on a narrative-first vision to maximize gaming as an art form, and make the games we needed when we were learning what stories could do.",
+    "keywords": [
+      "genieboygames",
+      "genieboygames-itch-io",
+      "genieboygames.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 64,
+    "launguage": "en",
+    "image": "https://genieboygames.itch.io/favicon.ico"
+  }
+]

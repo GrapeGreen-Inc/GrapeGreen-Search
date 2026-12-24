@@ -1,0 +1,26 @@
+[
+  {
+    "title": "VladimereLhore - itch.io",
+    "url": "https://vladimerelhore.itch.io/",
+    "description": "Other Games I Worked On",
+    "keywords": [
+      "vladimerelhore",
+      "vladimerelhore-itch-io",
+      "vladimerelhore.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 20,
+    "launguage": "en",
+    "image": "https://vladimerelhore.itch.io/favicon.ico"
+  }
+]

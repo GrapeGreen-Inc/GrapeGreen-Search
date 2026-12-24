@@ -1,0 +1,26 @@
+[
+  {
+    "title": "z_bill - itch.io",
+    "url": "https://zbill.itch.io/",
+    "description": "Encroacher: Snakes is out! Solve cryptic puzzles while hurling snakes (as an ape on Mars)!",
+    "keywords": [
+      "zbill",
+      "zbill-itch-io",
+      "zbill.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 42,
+    "launguage": "en",
+    "image": "https://zbill.itch.io/favicon.ico"
+  }
+]

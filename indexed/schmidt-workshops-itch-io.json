@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Schmidt Workshops - itch.io",
+    "url": "https://schmidt-workshops.itch.io/",
+    "description": "Artist and solo game developer - currently working on #Cyclopean",
+    "keywords": [
+      "schmidt-workshops",
+      "schmidt-workshops-itch-io",
+      "schmidt-workshops.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 24,
+    "launguage": "en",
+    "image": "https://schmidt-workshops.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "The Haunted PS1 - itch.io",
+    "url": "https://hauntedps1.itch.io/",
+    "description": "Explore The Haunted PS1 - itch.io on hauntedps1.itch.io.",
+    "keywords": [
+      "hauntedps1",
+      "hauntedps1-itch-io",
+      "hauntedps1.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 66,
+    "launguage": "en",
+    "image": "https://hauntedps1.itch.io/favicon.ico"
+  }
+]

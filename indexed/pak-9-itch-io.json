@@ -1,0 +1,26 @@
+[
+  {
+    "title": "PAK-9 - itch.io",
+    "url": "https://pak-9.itch.io/",
+    "description": "Explore PAK-9 - itch.io on pak-9.itch.io.",
+    "keywords": [
+      "pak-9",
+      "pak-9-itch-io",
+      "pak-9.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 49,
+    "launguage": "en",
+    "image": "https://pak-9.itch.io/favicon.ico"
+  }
+]

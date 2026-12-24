@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Chris from EASTPIXEL - itch.io",
+    "url": "https://eastpixel.itch.io/",
+    "description": "EASTPIXEL is an independent video game development studio, located in the east of Germany.",
+    "keywords": [
+      "eastpixel",
+      "eastpixel-itch-io",
+      "eastpixel.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 56,
+    "launguage": "en",
+    "image": "https://eastpixel.itch.io/favicon.ico"
+  }
+]

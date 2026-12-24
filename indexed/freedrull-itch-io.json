@@ -1,0 +1,27 @@
+[
+  {
+    "title": "freedrull - itch.io",
+    "url": "https://freedrull.itch.io/",
+    "description": "Explore freedrull - itch.io on freedrull.itch.io.",
+    "keywords": [
+      "freedrull",
+      "freedrull-itch-io",
+      "freedrull.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 69,
+    "launguage": "en",
+    "image": "https://freedrull.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "98demake - itch.io",
+    "url": "https://98demake.itch.io/",
+    "description": "You must be 18+ to view this content",
+    "keywords": [
+      "98demake",
+      "98demake-itch-io",
+      "98demake.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 29,
+    "launguage": "en",
+    "image": "https://98demake.itch.io/favicon.ico"
+  }
+]

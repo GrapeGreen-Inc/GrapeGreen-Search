@@ -1,0 +1,26 @@
+[
+  {
+    "title": "User0x7f - itch.io",
+    "url": "https://user0x7f.itch.io/",
+    "description": "Explore User0x7f - itch.io on user0x7f.itch.io.",
+    "keywords": [
+      "user0x7f",
+      "user0x7f-itch-io",
+      "user0x7f.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 23,
+    "launguage": "en",
+    "image": "https://user0x7f.itch.io/favicon.ico"
+  }
+]

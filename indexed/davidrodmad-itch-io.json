@@ -1,0 +1,27 @@
+[
+  {
+    "title": "davidrodmad - itch.io",
+    "url": "https://davidrodmad.itch.io/",
+    "description": "I'll appreciate all feedback, let me know what you liked and didn't.",
+    "keywords": [
+      "davidrodmad",
+      "davidrodmad-itch-io",
+      "davidrodmad.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 72,
+    "launguage": "en",
+    "image": "https://davidrodmad.itch.io/favicon.ico"
+  }
+]
