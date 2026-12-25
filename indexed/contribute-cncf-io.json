@@ -10,7 +10,6 @@
     ],
     "meta tags": [
       "generator",
-      "twitter:card",
       "og:image",
       "twitter:image",
       "og:url",
@@ -18,9 +17,10 @@
       "docusaurus_locale",
       "docusaurus_tag",
       "docsearch:language",
-      "docsearch:docusaurus_tag"
+      "docsearch:docusaurus_tag",
+      "twitter:card"
     ],
-    "popular": 85,
+    "popular": 20,
     "launguage": "en",
     "image": "https://contribute.cncf.io/img/cloud-native-contributors.jpg"
   }

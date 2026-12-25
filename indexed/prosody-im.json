@@ -1,0 +1,28 @@
+[
+  {
+    "title": "Welcome – Prosody IM",
+    "url": "https://prosody.im/",
+    "description": "Prosody is a Jabber/XMPP server\nwritten in Lua",
+    "keywords": [
+      "prosody",
+      "prosody-im",
+      "prosody.im",
+      "xmpp",
+      "jabber",
+      "server",
+      "lua",
+      "daemon"
+    ],
+    "meta tags": [
+      "author",
+      "dcterms.modified",
+      "keywords",
+      "description",
+      "generator",
+      "revision"
+    ],
+    "popular": 41,
+    "launguage": "en",
+    "image": "https://prosody.im/prosody.svg"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "frog friend jams - itch.io",
+    "url": "https://jammyjams.itch.io/",
+    "description": "hi! its your frog friends!",
+    "keywords": [
+      "jammyjams",
+      "jammyjams-itch-io",
+      "jammyjams.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 38,
+    "launguage": "en",
+    "image": "https://jammyjams.itch.io/favicon.ico"
+  }
+]

@@ -2,7 +2,7 @@
   {
     "title": "Kernel Planet",
     "url": "https://planet.kernel.org/",
-    "description": "December 15, 2026 06:44 AM",
+    "description": "Can we just review patches better? Maybe require more signoffs? I don’t think that flies either. We simply don’t have enough people to have every package require even two signoffs per patch. Even the kernel doesn’t require that in anything other than a very nominal way.",
     "keywords": [
       "planet",
       "planet-kernel-org",
@@ -11,7 +11,7 @@
     "meta tags": [
       "generator"
     ],
-    "popular": 34,
+    "popular": 69,
     "launguage": "en",
     "image": "https://planet.kernel.org/favicon.ico"
   }

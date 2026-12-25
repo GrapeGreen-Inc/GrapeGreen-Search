@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Wanderlust Games",
+    "url": "https://wanderlust-games.com/",
+    "description": "Andromeda Six is a sci-fi inspired visual novel, with romance elements and an immersive, choice based story.",
+    "keywords": [
+      "wanderlust-games",
+      "wanderlust-games-com",
+      "wanderlust-games.com"
+    ],
+    "meta tags": [
+      "author",
+      "generator",
+      "og:url",
+      "og:site_name",
+      "og:title",
+      "og:type",
+      "og:image",
+      "og:locale",
+      "twitter:card",
+      "twitter:site"
+    ],
+    "popular": 20,
+    "launguage": "en",
+    "image": "https://img1.wsimg.com/isteam/ip/e50cf86a-83b5-4af5-bb29-96e712a5790e/gm6.png"
+  }
+]

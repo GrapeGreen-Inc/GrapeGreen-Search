@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Armanda - itch.io",
+    "url": "https://armandah.itch.io/",
+    "description": "Hola! I'm Armanda (she/her, bi), a TTRPG designer who focuses on solo games. I'm from Argentina and a proud member of #RPGLATAM. I'm also a published poet, and I'm a sommelier. I live in a town surrounded by nature and enjoy that a lot. All these experiences mark my game design in so many ways.",
+    "keywords": [
+      "armandah",
+      "armandah-itch-io",
+      "armandah.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 45,
+    "launguage": "en",
+    "image": "https://armandah.itch.io/favicon.ico"
+  }
+]

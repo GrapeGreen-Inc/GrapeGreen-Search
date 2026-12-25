@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Xlyph Bara Games - itch.io",
+    "url": "https://xlyph.itch.io/",
+    "description": "You must be 18+ to view this content",
+    "keywords": [
+      "xlyph",
+      "xlyph-itch-io",
+      "xlyph.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 80,
+    "launguage": "en",
+    "image": "https://xlyph.itch.io/favicon.ico"
+  }
+]

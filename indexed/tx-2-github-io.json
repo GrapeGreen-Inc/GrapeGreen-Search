@@ -1,0 +1,27 @@
+[
+  {
+    "title": "TX-2 | TX-2 Project",
+    "url": "https://tx-2.github.io/",
+    "description": "Re-creating the historically important TX-2 computer",
+    "keywords": [
+      "tx-2",
+      "tx-2-github-io",
+      "tx-2.github.io"
+    ],
+    "meta tags": [
+      "generator",
+      "og:title",
+      "og:locale",
+      "description",
+      "og:description",
+      "og:url",
+      "og:site_name",
+      "og:type",
+      "twitter:card",
+      "twitter:title"
+    ],
+    "popular": 35,
+    "launguage": "en",
+    "image": "https://tx-2.github.io/favicon.png"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Daniel Nora - itch.io",
+    "url": "https://danijmn.itch.io/",
+    "description": "Explore Daniel Nora - itch.io on danijmn.itch.io.",
+    "keywords": [
+      "danijmn",
+      "danijmn-itch-io",
+      "danijmn.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 55,
+    "launguage": "en",
+    "image": "https://danijmn.itch.io/favicon.ico"
+  }
+]

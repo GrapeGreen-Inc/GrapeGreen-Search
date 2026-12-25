@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Free Game Assets (GUI, Sprite, Tilesets) - itch.io",
+    "url": "https://free-game-assets.itch.io/",
+    "description": "Free and Premium Game Assets (GUI, Sprite, Tilesets)",
+    "keywords": [
+      "free-game-assets",
+      "free-game-assets-itch-io",
+      "free-game-assets.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 61,
+    "launguage": "en",
+    "image": "https://free-game-assets.itch.io/favicon.ico"
+  }
+]

@@ -1,8 +1,8 @@
 [
   {
-    "title": "GitHub Docs",
+    "title": "GitHub Pages documentation - GitHub Docs",
     "url": "https://docs.github.com/",
-    "description": "Get started, troubleshoot, and make the most of GitHub. Documentation for new users, developers, administrators, and all of GitHub's products.",
+    "description": "GitHub Pages turns any GitHub repository into a live website—no separate hosting required.",
     "keywords": [
       "docs",
       "docs-github-com",
@@ -13,15 +13,15 @@
       "description",
       "path-language",
       "path-version",
+      "path-product",
       "path-article",
       "page-document-type",
       "status",
       "og:site_name",
-      "og:title",
-      "og:type"
+      "og:title"
     ],
-    "popular": 33,
+    "popular": 26,
     "launguage": "en",
-    "image": "https://docs.github.com/assets/cb-345/images/social-cards/default.png"
+    "image": "https://docs.github.com/assets/cb-345/images/social-cards/pages.png"
   }
 ]

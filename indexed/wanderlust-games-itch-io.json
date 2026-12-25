@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Wanderlust Games - itch.io",
+    "url": "https://wanderlust-games.itch.io/",
+    "description": "Explore Wanderlust Games - itch.io on wanderlust-games.itch.io.",
+    "keywords": [
+      "wanderlust-games",
+      "wanderlust-games-itch-io",
+      "wanderlust-games.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 81,
+    "launguage": "en",
+    "image": "https://wanderlust-games.itch.io/favicon.ico"
+  }
+]
