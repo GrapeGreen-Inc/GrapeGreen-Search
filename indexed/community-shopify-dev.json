@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Shopify Developer Community Forums",
+    "url": "https://community.shopify.dev/",
+    "description": "The Shopify Developer Community forums is a space for developers building on Shopify to find help and discuss working with Shopify's APIs.",
+    "keywords": [
+      "community",
+      "community-shopify-dev",
+      "community.shopify.dev"
+    ],
+    "meta tags": [
+      "description",
+      "generator",
+      "theme-color",
+      "color-scheme",
+      "discourse-track-view-session-id",
+      "og:site_name",
+      "og:type",
+      "twitter:card",
+      "twitter:image",
+      "og:image"
+    ],
+    "popular": 36,
+    "launguage": "en",
+    "image": "https://global.discourse-cdn.com/shopifycommunity/original/1X/6263175c147451c38b49d33bcbc04a37a89a0b1b.jpeg"
+  }
+]

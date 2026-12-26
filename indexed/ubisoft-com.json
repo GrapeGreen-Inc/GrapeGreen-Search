@@ -1,26 +1,27 @@
 [
   {
-    "title": "Ubisoft | Welcome to the official Ubisoft website",
+    "title": "Ubisoft Connect | Ubisoft (US)",
     "url": "https://www.ubisoft.com/",
-    "description": "Welcome to the official website for Ubisoft, creator of Assassin's Creed, Just Dance, Tom Clancy's video game series, Rayman, Far Cry, Watch Dogs and many others. Learn more about our breathtaking games here!",
+    "description": "Ubisoft Connect is a multi-platform ecosystem of player services and the go-to destination for your Ubisoft games.",
     "keywords": [
       "ubisoft",
       "ubisoft-com",
       "ubisoft.com"
     ],
     "meta tags": [
-      "description",
-      "og:title",
-      "og:description",
-      "og:image",
-      "twitter:card",
-      "twitter:title",
-      "twitter:description",
-      "twitter:image",
-      "next-size-adjust"
+      "mobile-web-app-capable",
+      "theme-color",
+      "application-name",
+      "apple-mobile-web-app-capable",
+      "apple-mobile-web-app-status-bar-style",
+      "msapplication-tooltip",
+      "msapplication-config",
+      "msapplication-tilecolor",
+      "msapplication-tileimage",
+      "description"
     ],
-    "popular": 38,
+    "popular": 59,
     "launguage": "en",
-    "image": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/6v8ALR81SgkPhJu48ByOdo/7c2f1c8b10cff19155f929bb8cbd5843/ubi-share.jpg"
+    "image": "https://static-dm.ubisoft.com/ubisoft/prod/favicon-57x57.png"
   }
 ]

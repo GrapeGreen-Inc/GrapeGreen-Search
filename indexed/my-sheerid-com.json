@@ -1,19 +1,19 @@
 [
   {
-    "title": "SheerID",
+    "title": "my.sheerid.com",
     "url": "https://my.sheerid.com/",
-    "description": "Explore SheerID on my.sheerid.com.",
+    "description": "Explore my.sheerid.com on my.sheerid.com.",
     "keywords": [
       "my",
       "my-sheerid-com",
       "my.sheerid.com"
     ],
     "meta tags": [
-      "msapplication-tilecolor",
-      "theme-color"
+      "ulp-version",
+      "robots"
     ],
-    "popular": 59,
+    "popular": 81,
     "launguage": "en",
-    "image": "https://my.sheerid.com/static-assets/logo/apple-touch-icon.png"
+    "image": "https://my.sheerid.com/static-assets/logo/favicon.ico"
   }
 ]

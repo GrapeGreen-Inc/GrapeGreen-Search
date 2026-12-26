@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Stream Live News, Sports, TV Shows & Entertainment | FOX One",
+    "url": "https://www.fox.com/",
+    "description": "Live TV streaming service for sports, news and entertainment. Watch FOX live, stream TV shows on demand, and more. Start your 3-day free trial.",
+    "keywords": [
+      "fox",
+      "fox-com",
+      "fox.com"
+    ],
+    "meta tags": [
+      "application-version",
+      "description",
+      "robots",
+      "og:title",
+      "og:description",
+      "og:url",
+      "og:site_name",
+      "og:locale",
+      "og:image",
+      "og:image:width"
+    ],
+    "popular": 77,
+    "launguage": "en",
+    "image": "https://images.api.fox.com/dtc/pmt/assets/opengraph_foxone_1784249448512.gif"
+  }
+]

@@ -1,26 +1,18 @@
 [
   {
-    "title": "Ubisoft Creators Program",
+    "title": "creatorsprogram.ubisoft.com",
     "url": "https://creatorsprogram.ubisoft.com/",
-    "description": "Explore Ubisoft Creators Program on creatorsprogram.ubisoft.com.",
+    "description": "Explore creatorsprogram.ubisoft.com on creatorsprogram.ubisoft.com.",
     "keywords": [
       "creatorsprogram",
       "creatorsprogram-ubisoft-com",
       "creatorsprogram.ubisoft.com"
     ],
     "meta tags": [
-      "generator",
-      "twitter:card",
-      "og:type",
-      "og:url",
-      "og:image",
-      "og:image:alt",
-      "og:title",
-      "og:description",
-      "og:locale"
+      "generator"
     ],
-    "popular": 71,
+    "popular": 57,
     "launguage": "en",
-    "image": "https://static-webservicesops.akamaized.net/sponsalia/prod/land/static/section-1-e77dbd159f9828c09f701f016e641b51.png"
+    "image": "https://static-webservicesops.akamaized.net/sponsalia/prod/land/icons/icon-48x48.png?v=8ebcd528b12d22ff448bd3dbd747ee54"
   }
 ]
