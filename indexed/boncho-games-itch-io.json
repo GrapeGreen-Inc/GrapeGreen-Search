@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Boncho Games - itch.io",
+    "url": "https://boncho-games.itch.io/",
+    "description": "Just a guy from Vancouver Island. Apparently I enjoy playing & making games. I enjoy lots of other things too, but game stuff goes here.",
+    "keywords": [
+      "boncho-games",
+      "boncho-games-itch-io",
+      "boncho-games.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 28,
+    "launguage": "en",
+    "image": "https://boncho-games.itch.io/favicon.ico"
+  }
+]

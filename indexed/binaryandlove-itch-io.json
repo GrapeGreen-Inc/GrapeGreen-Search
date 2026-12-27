@@ -1,0 +1,26 @@
+[
+  {
+    "title": "BinaryAndLove - itch.io",
+    "url": "https://binaryandlove.itch.io/",
+    "description": "Hello! I'm Julie / Kate East and I'm a graphic novelist, romance prose author, software developer, and trying to become a game dev. I have a lot of ideas and it's hard to funnel them into finished projects but hopefully I can post a few things here every now and then.",
+    "keywords": [
+      "binaryandlove",
+      "binaryandlove-itch-io",
+      "binaryandlove.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 21,
+    "launguage": "en",
+    "image": "https://binaryandlove.itch.io/favicon.ico"
+  }
+]

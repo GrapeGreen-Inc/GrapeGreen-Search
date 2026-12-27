@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Night Signal Entertainment - itch.io",
+    "url": "https://nightsignalentertainment.itch.io/",
+    "description": "Crafting horror media from your half-forgotten memories. Run by Nicholas Lives and David Johnsen (Home Safety Hotline, Night Signal, A Wonderful Day For Fishing).",
+    "keywords": [
+      "nightsignalentertainment",
+      "nightsignalentertainment-itch-io",
+      "nightsignalentertainment.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 43,
+    "launguage": "en",
+    "image": "https://nightsignalentertainment.itch.io/favicon.ico"
+  }
+]

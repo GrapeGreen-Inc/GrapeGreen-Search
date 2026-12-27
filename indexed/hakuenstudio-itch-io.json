@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Hakuen Studio - itch.io",
+    "url": "https://hakuenstudio.itch.io/",
+    "description": "Welcome to Hakuen Studio!",
+    "keywords": [
+      "hakuenstudio",
+      "hakuenstudio-itch-io",
+      "hakuenstudio.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 82,
+    "launguage": "en",
+    "image": "https://hakuenstudio.itch.io/favicon.ico"
+  }
+]

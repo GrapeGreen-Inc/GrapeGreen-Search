@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Dead Dove Studio - itch.io",
+    "url": "https://deaddove-studio.itch.io/",
+    "description": "Horror game developer inspired by old-school horror movies.",
+    "keywords": [
+      "deaddove-studio",
+      "deaddove-studio-itch-io",
+      "deaddove-studio.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 69,
+    "launguage": "en",
+    "image": "https://deaddove-studio.itch.io/favicon.ico"
+  }
+]

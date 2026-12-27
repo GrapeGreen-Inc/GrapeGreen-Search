@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Lucas Museum of Narrative Art",
+    "url": "https://shop.lucasmuseum.org/",
+    "description": "Welcome to the Lucas Museum of Narrative Art online store",
+    "keywords": [
+      "shop",
+      "shop-lucasmuseum-org",
+      "shop.lucasmuseum.org",
+      "pixels",
+      "manager",
+      "sandbox"
+    ],
+    "meta tags": [
+      "description",
+      "og:type",
+      "og:title",
+      "og:description",
+      "og:url",
+      "og:site_name",
+      "twitter:card",
+      "twitter:title",
+      "twitter:description",
+      "shopify-digital-wallet"
+    ],
+    "popular": 27,
+    "launguage": "en",
+    "image": "https://shop.lucasmuseum.org/cdn/shop/files/LM_Symbol_Favicon_180px_sq.png?v=1796328988&width=180"
+  }
+]

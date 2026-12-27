@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Butter Milk - itch.io",
+    "url": "https://butterymilk.itch.io/",
+    "description": "I create game assets! ᨐᵉᵒʷ",
+    "keywords": [
+      "butterymilk",
+      "butterymilk-itch-io",
+      "butterymilk.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 77,
+    "launguage": "en",
+    "image": "https://butterymilk.itch.io/favicon.ico"
+  }
+]

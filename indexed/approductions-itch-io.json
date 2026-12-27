@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Andrea Pignataro - itch.io",
+    "url": "https://approductions.itch.io/",
+    "description": "Official Discord Mastodon",
+    "keywords": [
+      "approductions",
+      "approductions-itch-io",
+      "approductions.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 84,
+    "launguage": "en",
+    "image": "https://approductions.itch.io/favicon.ico"
+  }
+]
