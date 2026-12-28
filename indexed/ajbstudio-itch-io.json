@@ -1,0 +1,26 @@
+[
+  {
+    "title": "AJB GAMES STUDIO - itch.io",
+    "url": "https://ajbstudio.itch.io/",
+    "description": "We build the games we want to play.",
+    "keywords": [
+      "ajbstudio",
+      "ajbstudio-itch-io",
+      "ajbstudio.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 22,
+    "launguage": "en",
+    "image": "https://ajbstudio.itch.io/favicon.ico"
+  }
+]

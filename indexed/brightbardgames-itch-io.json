@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Bright Bard Games - itch.io",
+    "url": "https://brightbardgames.itch.io/",
+    "description": "If you're an author, artist, or designer interested in working with us, a retailer or publisher interested in our games, or several goblins in a trench coat with a message for us, please reach out to us at BrightBardGames@gmail.com",
+    "keywords": [
+      "brightbardgames",
+      "brightbardgames-itch-io",
+      "brightbardgames.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 64,
+    "launguage": "en",
+    "image": "https://brightbardgames.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "title": "RED - itch.io",
+    "url": "https://redembergames.itch.io/",
+    "description": "Solo game dev making a high-speed physics marbles platformer full of speed tech. Join our Discord/Wishlist on Steam! ⬇️ https://discord.gg/9KqgJcxxVd",
+    "keywords": [
+      "redembergames",
+      "redembergames-itch-io",
+      "redembergames.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 33,
+    "launguage": "en",
+    "image": "https://redembergames.itch.io/favicon.ico"
+  }
+]

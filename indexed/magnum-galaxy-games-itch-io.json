@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Magnum Galaxy Games - itch.io",
+    "url": "https://magnum-galaxy-games.itch.io/",
+    "description": "Here's everything available now:",
+    "keywords": [
+      "magnum-galaxy-games",
+      "magnum-galaxy-games-itch-io",
+      "magnum-galaxy-games.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 32,
+    "launguage": "en",
+    "image": "https://magnum-galaxy-games.itch.io/favicon.ico"
+  }
+]

@@ -10,17 +10,17 @@
     ],
     "meta tags": [
       "generator",
+      "google-site-verification",
       "twitter:card",
       "og:url",
       "og:locale",
       "docusaurus_locale",
       "docsearch:language",
-      "google-site-verification",
       "docusaurus_version",
       "docusaurus_tag",
       "docsearch:version"
     ],
-    "popular": 56,
+    "popular": 45,
     "launguage": "en",
     "image": "https://docs.slack.dev/img/logos/favicon.ico"
   }
