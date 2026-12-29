@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Hidden Line Games - itch.io",
+    "url": "https://hiddenlinegames.itch.io/",
+    "description": "One person making old-school games as a hobby, for the love of it: lines, flat polygons, pixels and a CRT glow, the way games looked in 1988. VECTORBORNE, HELLGRADE, GRAVELINE (early build) and VECTORMANCER (early build), all pay what you want.",
+    "keywords": [
+      "hiddenlinegames",
+      "hiddenlinegames-itch-io",
+      "hiddenlinegames.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 20,
+    "launguage": "en",
+    "image": "https://hiddenlinegames.itch.io/favicon.ico"
+  }
+]

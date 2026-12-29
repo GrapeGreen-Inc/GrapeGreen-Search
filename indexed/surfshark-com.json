@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Surfshark: identity & scam protection, antivirus, VPN",
+    "url": "https://surfshark.com/",
+    "description": "Protect your devices, identity, & data ● Scam & phishing protection ● Identity theft protection ● Device security ● Secure connection ● Fast VPN",
+    "keywords": [
+      "surfshark",
+      "surfshark-com",
+      "surfshark.com"
+    ],
+    "meta tags": [
+      "msapplication-tileimage",
+      "description",
+      "og:title",
+      "og:description",
+      "og:locale",
+      "og:locale:alternate",
+      "og:type",
+      "og:url",
+      "og:site_name",
+      "og:image"
+    ],
+    "popular": 62,
+    "launguage": "en",
+    "image": "https://surfshark.com/website/_next/public/_shared/images/i18n-sections/section-hero-deal-hands/og.png"
+  }
+]

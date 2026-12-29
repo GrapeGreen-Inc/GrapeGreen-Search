@@ -1,0 +1,26 @@
+[
+  {
+    "title": "gestaltist - itch.io",
+    "url": "https://gestaltist.itch.io/",
+    "description": "Welcome to my Itch page. My name is Stefan Stryjecki and I'm a hobbyist worldbuilder and TTRPG-er. On this page, I post my RPG-related projects in English, and Polish translations of indie RPGs.",
+    "keywords": [
+      "gestaltist",
+      "gestaltist-itch-io",
+      "gestaltist.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 48,
+    "launguage": "en",
+    "image": "https://gestaltist.itch.io/favicon.ico"
+  }
+]

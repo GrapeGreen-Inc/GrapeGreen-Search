@@ -1,0 +1,27 @@
+[
+  {
+    "title": "aamatniekss - itch.io",
+    "url": "https://aamatniekss.itch.io/",
+    "description": "Bitcrawl - Asset Packs",
+    "keywords": [
+      "aamatniekss",
+      "aamatniekss-itch-io",
+      "aamatniekss.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 84,
+    "launguage": "en",
+    "image": "https://aamatniekss.itch.io/favicon.ico"
+  }
+]

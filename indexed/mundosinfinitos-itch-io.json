@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Mundos Infinitos - itch.io",
+    "url": "https://mundosinfinitos.itch.io/",
+    "description": "Mundos Infinitos in english",
+    "keywords": [
+      "mundosinfinitos",
+      "mundosinfinitos-itch-io",
+      "mundosinfinitos.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 66,
+    "launguage": "en",
+    "image": "https://mundosinfinitos.itch.io/favicon.ico"
+  }
+]

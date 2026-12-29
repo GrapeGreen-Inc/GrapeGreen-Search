@@ -1,0 +1,27 @@
+[
+  {
+    "title": "VuVuu Inc. - itch.io",
+    "url": "https://vuvuu-inc.itch.io/",
+    "description": "Explore VuVuu Inc. - itch.io on vuvuu-inc.itch.io.",
+    "keywords": [
+      "vuvuu-inc",
+      "vuvuu-inc-itch-io",
+      "vuvuu-inc.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 82,
+    "launguage": "en",
+    "image": "https://vuvuu-inc.itch.io/favicon.ico"
+  }
+]

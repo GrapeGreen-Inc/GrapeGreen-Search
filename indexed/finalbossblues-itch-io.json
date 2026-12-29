@@ -1,0 +1,27 @@
+[
+  {
+    "title": "finalbossblues - itch.io",
+    "url": "https://finalbossblues.itch.io/",
+    "description": "Welcome to my pixel art shop!",
+    "keywords": [
+      "finalbossblues",
+      "finalbossblues-itch-io",
+      "finalbossblues.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 51,
+    "launguage": "en",
+    "image": "https://finalbossblues.itch.io/favicon.ico"
+  }
+]

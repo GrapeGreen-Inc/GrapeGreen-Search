@@ -1,0 +1,26 @@
+[
+  {
+    "title": "emmynn - itch.io",
+    "url": "https://emmynn.itch.io/",
+    "description": "Explore emmynn - itch.io on emmynn.itch.io.",
+    "keywords": [
+      "emmynn",
+      "emmynn-itch-io",
+      "emmynn.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 69,
+    "launguage": "en",
+    "image": "https://emmynn.itch.io/favicon.ico"
+  }
+]

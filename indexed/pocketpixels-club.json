@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Explore - Pocket Pixels Club",
+    "url": "https://pocketpixels.club/",
+    "description": "The Pocket Pixels club is a place where everyone shares a love of retro handheld games. GB Devs, Low-res pixel arists, Modders, Collectors, and Players!",
+    "keywords": [
+      "pocketpixels",
+      "pocketpixels-club",
+      "pocketpixels.club"
+    ],
+    "meta tags": [
+      "theme-color",
+      "mobile-web-app-capable",
+      "style-nonce",
+      "description",
+      "og:site_name",
+      "og:url",
+      "og:type",
+      "og:title",
+      "og:description",
+      "og:image"
+    ],
+    "popular": 71,
+    "launguage": "en",
+    "image": "https://cdn.masto.host/pocketpixelsclub/site_uploads/files/000/000/001/@1x/714a8ebc87b3526c.png"
+  }
+]

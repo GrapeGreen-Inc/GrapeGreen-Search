@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Robbie Fraser - itch.io",
+    "url": "https://squidcor.itch.io/",
+    "description": "Explore Robbie Fraser - itch.io on squidcor.itch.io.",
+    "keywords": [
+      "squidcor",
+      "squidcor-itch-io",
+      "squidcor.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 60,
+    "launguage": "en",
+    "image": "https://squidcor.itch.io/favicon.ico"
+  }
+]

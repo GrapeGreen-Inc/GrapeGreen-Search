@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Turkraft Games",
+    "url": "https://games.turkraft.com/",
+    "description": "Games by Turkraft. Trench Engr., a real-time strategy game about the trenches of the First World War, is on itch.io for Windows and on Google Play for Android.",
+    "keywords": [
+      "games",
+      "games-turkraft-com",
+      "games.turkraft.com"
+    ],
+    "meta tags": [
+      "description",
+      "robots",
+      "theme-color",
+      "og:type",
+      "og:locale",
+      "og:site_name",
+      "og:title",
+      "og:description",
+      "og:url",
+      "og:image"
+    ],
+    "popular": 82,
+    "launguage": "en",
+    "image": "https://games.turkraft.com/assets/brand/og-trench-engr.94e25c32fe.jpg"
+  }
+]

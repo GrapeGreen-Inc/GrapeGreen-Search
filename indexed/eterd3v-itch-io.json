@@ -1,0 +1,25 @@
+[
+  {
+    "title": "Etéreø - itch.io",
+    "url": "https://eterd3v.itch.io/",
+    "description": "games are 🆒 proud founder of Jaén Jam 🦎",
+    "keywords": [
+      "eterd3v",
+      "eterd3v-itch-io",
+      "eterd3v.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card"
+    ],
+    "popular": 22,
+    "launguage": "en",
+    "image": "https://eterd3v.itch.io/favicon.ico"
+  }
+]

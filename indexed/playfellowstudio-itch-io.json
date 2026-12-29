@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Playfellow Studio - itch.io",
+    "url": "https://playfellowstudio.itch.io/",
+    "description": "Explore Playfellow Studio - itch.io on playfellowstudio.itch.io.",
+    "keywords": [
+      "playfellowstudio",
+      "playfellowstudio-itch-io",
+      "playfellowstudio.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 50,
+    "launguage": "en",
+    "image": "https://playfellowstudio.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Cosmo D - itch.io",
+    "url": "https://cosmoddd.itch.io/",
+    "description": "Explore Cosmo D - itch.io on cosmoddd.itch.io.",
+    "keywords": [
+      "cosmoddd",
+      "cosmoddd-itch-io",
+      "cosmoddd.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 48,
+    "launguage": "en",
+    "image": "https://cosmoddd.itch.io/favicon.ico"
+  }
+]

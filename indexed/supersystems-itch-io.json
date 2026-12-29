@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Super Systems Softworks - itch.io",
+    "url": "https://supersystems.itch.io/",
+    "description": "Latest project updates available on Drift Stage Steam page: https://store.steampowered.com/app/349470/Drift_Stage/",
+    "keywords": [
+      "supersystems",
+      "supersystems-itch-io",
+      "supersystems.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 55,
+    "launguage": "en",
+    "image": "https://supersystems.itch.io/favicon.ico"
+  }
+]

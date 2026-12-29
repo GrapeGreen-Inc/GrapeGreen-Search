@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Little Martian - itch.io",
+    "url": "https://little-martian.itch.io/",
+    "description": "UK based indie developer, making my first game \"Little Martian\", and trying my hand at pixel art.",
+    "keywords": [
+      "little-martian",
+      "little-martian-itch-io",
+      "little-martian.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card"
+    ],
+    "popular": 80,
+    "launguage": "en",
+    "image": "https://little-martian.itch.io/favicon.ico"
+  }
+]

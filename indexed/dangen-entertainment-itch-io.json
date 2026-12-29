@@ -1,0 +1,27 @@
+[
+  {
+    "title": "DANGEN Entertainment - itch.io",
+    "url": "https://dangen-entertainment.itch.io/",
+    "description": "Dangen Entertainment is an Osaka-based publisher of indie games. We believe in the passion of indie developer and fans alike, and it's our goal to bring games of impeccable quality to players we know will appreciate them.",
+    "keywords": [
+      "dangen-entertainment",
+      "dangen-entertainment-itch-io",
+      "dangen-entertainment.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 54,
+    "launguage": "en",
+    "image": "https://dangen-entertainment.itch.io/favicon.ico"
+  }
+]

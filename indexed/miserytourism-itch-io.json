@@ -1,0 +1,27 @@
+[
+  {
+    "title": "miserytourism - itch.io",
+    "url": "https://miserytourism.itch.io/",
+    "description": "Tabletop Games and TTRPGs",
+    "keywords": [
+      "miserytourism",
+      "miserytourism-itch-io",
+      "miserytourism.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 47,
+    "launguage": "en",
+    "image": "https://miserytourism.itch.io/favicon.ico"
+  }
+]

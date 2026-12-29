@@ -1,0 +1,27 @@
+[
+  {
+    "title": "DANGEN Entertainment",
+    "url": "https://dangenentertainment.com/",
+    "description": "DANGEN Entertainment is a small multi-lingual publishing team based primarily in Osaka, Japan, built up of developers, programmers, writers, musicians, localizers and all-around gamers.",
+    "keywords": [
+      "dangenentertainment",
+      "dangenentertainment-com",
+      "dangenentertainment.com"
+    ],
+    "meta tags": [
+      "robots",
+      "description",
+      "og:site_name",
+      "og:type",
+      "og:title",
+      "og:description",
+      "og:url",
+      "og:locale",
+      "og:image",
+      "twitter:image"
+    ],
+    "popular": 61,
+    "launguage": "en",
+    "image": "https://dangenentertainment.com/wp-content/uploads/2026/12/site-about-bg.jpg"
+  }
+]

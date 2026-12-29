@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Santini Cycling",
+    "url": "https://www.santinicycling.com/",
+    "description": "Santini Cycling",
+    "keywords": [
+      "santinicycling",
+      "santinicycling-com",
+      "santinicycling.com"
+    ],
+    "meta tags": [
+      "view-transition",
+      "theme-color",
+      "og:site_name",
+      "og:url",
+      "og:title",
+      "og:type",
+      "og:description",
+      "twitter:card",
+      "twitter:title",
+      "twitter:description"
+    ],
+    "popular": 53,
+    "launguage": "it",
+    "image": "https://www.santinicycling.com/cdn/shop/files/favicon.jpg?crop=center&height=32&v=1788796793&width=32"
+  }
+]

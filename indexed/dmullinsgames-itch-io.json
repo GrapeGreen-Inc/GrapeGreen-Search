@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Daniel Mullins - itch.io",
+    "url": "https://dmullinsgames.itch.io/",
+    "description": "Hey! My name is Daniel and I'm an indie game developer. I'm best known for creating Pony Island, The Hex, and Inscryption. I also frequently take part in game jams, the results of which you can find here.",
+    "keywords": [
+      "dmullinsgames",
+      "dmullinsgames-itch-io",
+      "dmullinsgames.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 48,
+    "launguage": "en",
+    "image": "https://dmullinsgames.itch.io/favicon.ico"
+  }
+]

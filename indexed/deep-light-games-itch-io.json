@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Deep Light Games - itch.io",
+    "url": "https://deep-light-games.itch.io/",
+    "description": "Hi, my name is Diego Barreto. I'm a brazilian tabletop roleplaying game designer.",
+    "keywords": [
+      "deep-light-games",
+      "deep-light-games-itch-io",
+      "deep-light-games.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 44,
+    "launguage": "en",
+    "image": "https://deep-light-games.itch.io/favicon.ico"
+  }
+]

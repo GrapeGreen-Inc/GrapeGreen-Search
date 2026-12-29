@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Zwift | The Indoor Cycling App for Smart Trainers & Bikes",
+    "url": "https://www.zwift.com/",
+    "description": "Zwift is a virtual cycling app that is transforming indoor cycling. Discover training plans, ride with friends from around the world, and workout anytime.",
+    "keywords": [
+      "zwift",
+      "zwift-com",
+      "zwift.com"
+    ],
+    "meta tags": [
+      "og:site_name",
+      "og:type",
+      "twitter:card",
+      "twitter:site",
+      "twitter:creator",
+      "fb:app_id",
+      "og:url",
+      "title",
+      "og:title",
+      "twitter:title"
+    ],
+    "popular": 20,
+    "launguage": "en",
+    "image": "https://images.prismic.io/zwift-web/bd4ea5c3-9d0d-422e-b282-a78409c84df6_zwift_meta_1200x680_12-17-21.jpg?auto=compress,format&rect=0,0,1200,680&w=1200&h=680"
+  }
+]

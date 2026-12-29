@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Turkraft Games - itch.io",
+    "url": "https://turkraftgames.itch.io/",
+    "description": "Turkraft Games is a small independent studio. We make Trench Engr., a real-time strategy game set in the trenches of the First World War. It's out now here on itch.io for Windows and Linux, and coming to Steam in January 2027.",
+    "keywords": [
+      "turkraftgames",
+      "turkraftgames-itch-io",
+      "turkraftgames.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 29,
+    "launguage": "en",
+    "image": "https://turkraftgames.itch.io/favicon.ico"
+  }
+]

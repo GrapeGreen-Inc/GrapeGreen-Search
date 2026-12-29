@@ -1,0 +1,27 @@
+[
+  {
+    "title": "TrainingPeaks | Your complete training platform.",
+    "url": "https://trainingpeaks.com/",
+    "description": "Achieve your goals with the best in endurance training plus strength and conditioning, all in one place. Sign up free.",
+    "keywords": [
+      "trainingpeaks",
+      "trainingpeaks-com",
+      "trainingpeaks.com"
+    ],
+    "meta tags": [
+      "robots",
+      "generator",
+      "color-scheme",
+      "msapplication-tilecolor",
+      "msapplication-tileimage",
+      "theme-color",
+      "tp-home-uri",
+      "tp-api-uri",
+      "tp-rollbar-token",
+      "tp-rollbar-env"
+    ],
+    "popular": 51,
+    "launguage": "en",
+    "image": "https://wpassets.trainingpeaks.com/wp-content/uploads/2026/06/30120931/060426_TdF26_Homepage_Refresh_FrenchFT2.jpg"
+  }
+]
