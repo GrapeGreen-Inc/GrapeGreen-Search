@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Zeta - itch.io",
+    "url": "https://zeta2391.itch.io/",
+    "description": "Soy José Córdoba, un aficionado más a los juegos de rol.",
+    "keywords": [
+      "zeta2391",
+      "zeta2391-itch-io",
+      "zeta2391.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 32,
+    "launguage": "en",
+    "image": "https://zeta2391.itch.io/favicon.ico"
+  }
+]

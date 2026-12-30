@@ -1,0 +1,27 @@
+[
+  {
+    "title": "arielsan - itch.io",
+    "url": "https://arielsan.itch.io/",
+    "description": "I enjoy making mini game experiences in a short period of time, sometimes more complete than others. My objective is to learn as much as possible from them so I can decide at some point making a bigger, better and more complete experience, a game.",
+    "keywords": [
+      "arielsan",
+      "arielsan-itch-io",
+      "arielsan.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 47,
+    "launguage": "en",
+    "image": "https://arielsan.itch.io/favicon.ico"
+  }
+]

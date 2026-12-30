@@ -1,0 +1,27 @@
+[
+  {
+    "title": "¡Rol o Barbarie! - itch.io",
+    "url": "https://rolobarbarie.itch.io/",
+    "description": "Somos un grupo creativo apasionado por los juegos de rol, unidos por la convicción de que la creatividad es un viaje colectivo. Nos gusta desafiar los convencionalismos, explorar nuevas ideas y, sobre todo, ¡divertirnos!",
+    "keywords": [
+      "rolobarbarie",
+      "rolobarbarie-itch-io",
+      "rolobarbarie.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 36,
+    "launguage": "en",
+    "image": "https://rolobarbarie.itch.io/favicon.ico"
+  }
+]

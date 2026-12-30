@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Retroworks - itch.io",
+    "url": "https://retroworks.itch.io/",
+    "description": "We are a group of friends who enjoy creating new games for old computers, and sometimes also old games for current computers.",
+    "keywords": [
+      "retroworks",
+      "retroworks-itch-io",
+      "retroworks.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 45,
+    "launguage": "en",
+    "image": "https://retroworks.itch.io/favicon.ico"
+  }
+]

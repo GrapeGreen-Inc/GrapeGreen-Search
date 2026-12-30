@@ -1,0 +1,27 @@
+[
+  {
+    "title": "roseverte - itch.io",
+    "url": "https://roseverte.itch.io/",
+    "description": "An indie game developer, specialized in developing shoujo manga styled games, such as otome games or mystery games.",
+    "keywords": [
+      "roseverte",
+      "roseverte-itch-io",
+      "roseverte.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 78,
+    "launguage": "en",
+    "image": "https://roseverte.itch.io/favicon.ico"
+  }
+]

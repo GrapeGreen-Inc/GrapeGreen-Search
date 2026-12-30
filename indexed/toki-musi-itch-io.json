@@ -1,0 +1,26 @@
+[
+  {
+    "title": "La rana que da la brasa - itch.io",
+    "url": "https://toki-musi.itch.io/",
+    "description": "La rana que da la brasa",
+    "keywords": [
+      "toki-musi",
+      "toki-musi-itch-io",
+      "toki-musi.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 45,
+    "launguage": "en",
+    "image": "https://toki-musi.itch.io/favicon.ico"
+  }
+]

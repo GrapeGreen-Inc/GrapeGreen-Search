@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Rolparauno Studio - itch.io",
+    "url": "https://rolparauno.itch.io/",
+    "description": "Nuestro pilar es el rol en solitario, una joven modalidad de rol que nos encanta y que tiene aún mucho camino que recorrer en el mundo del rol",
+    "keywords": [
+      "rolparauno",
+      "rolparauno-itch-io",
+      "rolparauno.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 50,
+    "launguage": "en",
+    "image": "https://rolparauno.itch.io/favicon.ico"
+  }
+]

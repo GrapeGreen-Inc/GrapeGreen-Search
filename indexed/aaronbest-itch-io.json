@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Aaron Best - itch.io",
+    "url": "https://aaronbest.itch.io/",
+    "description": "I try to make table top games.",
+    "keywords": [
+      "aaronbest",
+      "aaronbest-itch-io",
+      "aaronbest.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 24,
+    "launguage": "en",
+    "image": "https://aaronbest.itch.io/favicon.ico"
+  }
+]

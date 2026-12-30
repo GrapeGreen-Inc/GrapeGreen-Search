@@ -1,0 +1,26 @@
+[
+  {
+    "title": "BigWander - itch.io",
+    "url": "https://bigwander.itch.io/",
+    "description": "To support my work you can do so by purchasing my assets or with a donation here",
+    "keywords": [
+      "bigwander",
+      "bigwander-itch-io",
+      "bigwander.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 66,
+    "launguage": "en",
+    "image": "https://bigwander.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "zneeke - itch.io",
+    "url": "https://zneeke.itch.io/",
+    "description": "I'm a pixel artist / animator. I've started learning about and creating pixel art in September 2022 and kept learning and improving ever since. I think it's a fun hobby, I like doing it because it's not as easy as it seems, it's challenging, sometimes even limiting, but that only makes it more fun.",
+    "keywords": [
+      "zneeke",
+      "zneeke-itch-io",
+      "zneeke.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 73,
+    "launguage": "en",
+    "image": "https://zneeke.itch.io/favicon.ico"
+  }
+]

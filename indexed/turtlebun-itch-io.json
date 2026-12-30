@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Turtlebun - itch.io",
+    "url": "https://turtlebun.itch.io/",
+    "description": "TTRPG duo making games about imaginary worlds.",
+    "keywords": [
+      "turtlebun",
+      "turtlebun-itch-io",
+      "turtlebun.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 52,
+    "launguage": "en",
+    "image": "https://turtlebun.itch.io/favicon.ico"
+  }
+]

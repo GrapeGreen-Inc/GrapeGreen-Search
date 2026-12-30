@@ -1,0 +1,26 @@
+[
+  {
+    "title": "SPARSE//GameDev - itch.io",
+    "url": "https://sparsegamedev.itch.io/",
+    "description": "SPARSE//GameDev is a one-human studio located in Ottawa, Canada, focusing on atmospheric games with simple mechanics but deep and interesting interactions.",
+    "keywords": [
+      "sparsegamedev",
+      "sparsegamedev-itch-io",
+      "sparsegamedev.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 71,
+    "launguage": "en",
+    "image": "https://sparsegamedev.itch.io/favicon.ico"
+  }
+]

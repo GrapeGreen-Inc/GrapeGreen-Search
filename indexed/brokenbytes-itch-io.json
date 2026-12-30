@@ -1,0 +1,27 @@
+[
+  {
+    "title": "brokenbytes - itch.io",
+    "url": "https://brokenbytes.itch.io/",
+    "description": "Explore brokenbytes - itch.io on brokenbytes.itch.io.",
+    "keywords": [
+      "brokenbytes",
+      "brokenbytes-itch-io",
+      "brokenbytes.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 74,
+    "launguage": "en",
+    "image": "https://brokenbytes.itch.io/favicon.ico"
+  }
+]

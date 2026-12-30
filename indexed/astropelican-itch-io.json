@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Astropelican Games - itch.io",
+    "url": "https://astropelican.itch.io/",
+    "description": "Small games. Big arcade energy.",
+    "keywords": [
+      "astropelican",
+      "astropelican-itch-io",
+      "astropelican.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 40,
+    "launguage": "en",
+    "image": "https://astropelican.itch.io/favicon.ico"
+  }
+]

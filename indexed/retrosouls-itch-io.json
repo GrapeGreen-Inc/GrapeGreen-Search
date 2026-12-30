@@ -1,0 +1,27 @@
+[
+  {
+    "title": "RetroSouls - itch.io",
+    "url": "https://retrosouls.itch.io/",
+    "description": "RetroSouls is a small team based in Novosibirsk, Russia We create retrostyled games and games for retroplatforms.",
+    "keywords": [
+      "retrosouls",
+      "retrosouls-itch-io",
+      "retrosouls.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 39,
+    "launguage": "en",
+    "image": "https://retrosouls.itch.io/favicon.ico"
+  }
+]

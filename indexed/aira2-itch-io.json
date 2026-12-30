@@ -1,0 +1,26 @@
+[
+  {
+    "title": "aira2 - itch.io",
+    "url": "https://aira2.itch.io/",
+    "description": "Explore aira2 - itch.io on aira2.itch.io.",
+    "keywords": [
+      "aira2",
+      "aira2-itch-io",
+      "aira2.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 33,
+    "launguage": "en",
+    "image": "https://aira2.itch.io/favicon.ico"
+  }
+]

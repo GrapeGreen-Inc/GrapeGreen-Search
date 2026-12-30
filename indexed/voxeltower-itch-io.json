@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Voxel Tower - itch.io",
+    "url": "https://voxeltower.itch.io/",
+    "description": "Hello friends, Voxel Tower is a micro group of retro developers who bring you a small selection of video games.",
+    "keywords": [
+      "voxeltower",
+      "voxeltower-itch-io",
+      "voxeltower.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 33,
+    "launguage": "en",
+    "image": "https://voxeltower.itch.io/favicon.ico"
+  }
+]

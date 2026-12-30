@@ -1,0 +1,28 @@
+[
+  {
+    "title": "Upfall Studios",
+    "url": "https://www.upfallstudios.com/",
+    "description": "Upfall Studios is a independent game development studio",
+    "keywords": [
+      "upfallstudios",
+      "upfallstudios-com",
+      "upfallstudios.com",
+      "upfall studios",
+      "quest of dungeons",
+      "indie studio"
+    ],
+    "meta tags": [
+      "og:type",
+      "og:title",
+      "og:url",
+      "og:site_name",
+      "twitter:site",
+      "description",
+      "keywords",
+      "author"
+    ],
+    "popular": 50,
+    "launguage": "en",
+    "image": "https://www.upfallstudios.com/favicon.ico"
+  }
+]

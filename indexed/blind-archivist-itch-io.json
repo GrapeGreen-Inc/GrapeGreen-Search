@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Blind Archivist - itch.io",
+    "url": "https://blind-archivist.itch.io/",
+    "description": "Proyectos de ¡Rol o Barbarie!",
+    "keywords": [
+      "blind-archivist",
+      "blind-archivist-itch-io",
+      "blind-archivist.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 64,
+    "launguage": "en",
+    "image": "https://blind-archivist.itch.io/favicon.ico"
+  }
+]

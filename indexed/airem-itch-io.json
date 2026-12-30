@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Airem - itch.io",
+    "url": "https://airem.itch.io/",
+    "description": "Note: You often ask me about YouTube, Twitch, and other platforms. Feel free to record, stream, and monetize my games! And don't forget to share your videos/streams on the game profile :-D",
+    "keywords": [
+      "airem",
+      "airem-itch-io",
+      "airem.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 71,
+    "launguage": "en",
+    "image": "https://airem.itch.io/favicon.ico"
+  }
+]

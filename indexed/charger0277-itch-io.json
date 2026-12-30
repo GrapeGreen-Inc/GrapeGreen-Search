@@ -1,0 +1,26 @@
+[
+  {
+    "title": "gerla.cc - itch.io",
+    "url": "https://charger0277.itch.io/",
+    "description": "New games for old machines. I write games for the Commodore 64, the Mega Drive and the Game Boy Advance: real programs for the original hardware, which also run on flashcarts and on any emulator. No engines: everything is written for the machine it runs on.",
+    "keywords": [
+      "charger0277",
+      "charger0277-itch-io",
+      "charger0277.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 52,
+    "launguage": "en",
+    "image": "https://charger0277.itch.io/favicon.ico"
+  }
+]

@@ -12,10 +12,10 @@
       "game assets",
       "assets",
       "gamedev",
-      "aircraft",
-      "alphanumeric",
-      "animals",
-      "blasters"
+      "asset",
+      "forge",
+      "collections",
+      "aircraft"
     ],
     "meta tags": [
       "description",
@@ -29,7 +29,7 @@
       "twitter:card",
       "twitter:domain"
     ],
-    "popular": 80,
+    "popular": 41,
     "launguage": "en",
     "image": "https://kenney.nl/data/img/kenney-promo.png"
   }

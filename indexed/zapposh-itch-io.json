@@ -1,0 +1,27 @@
+[
+  {
+    "title": "pixel games SARL-S - itch.io",
+    "url": "https://zapposh.itch.io/",
+    "description": "Physical release for the N64 via Kickstarter: Donut Dodo - A New Nintendo 64 Game",
+    "keywords": [
+      "zapposh",
+      "zapposh-itch-io",
+      "zapposh.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 57,
+    "launguage": "en",
+    "image": "https://zapposh.itch.io/favicon.ico"
+  }
+]
