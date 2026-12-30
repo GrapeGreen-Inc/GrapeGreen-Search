@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Greg L - itch.io",
+    "url": "https://gleather.itch.io/",
+    "description": "Explore Greg L - itch.io on gleather.itch.io.",
+    "keywords": [
+      "gleather",
+      "gleather-itch-io",
+      "gleather.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 55,
+    "launguage": "en",
+    "image": "https://gleather.itch.io/favicon.ico"
+  }
+]

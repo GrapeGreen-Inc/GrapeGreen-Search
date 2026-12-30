@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Mega Tiles - itch.io",
+    "url": "https://megatiles.itch.io/",
+    "description": "2D game asset creators | Tiny Tales 2D assets | Mega Tiles assets",
+    "keywords": [
+      "megatiles",
+      "megatiles-itch-io",
+      "megatiles.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 58,
+    "launguage": "en",
+    "image": "https://megatiles.itch.io/favicon.ico"
+  }
+]

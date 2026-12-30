@@ -1,0 +1,27 @@
+[
+  {
+    "title": "¡Hipólita! - itch.io",
+    "url": "https://hipolita.itch.io/",
+    "description": "Hi! I'm Hipólita, a trans lesbian TTRPG designer, writer, editor and translator from Argentina.",
+    "keywords": [
+      "hipolita",
+      "hipolita-itch-io",
+      "hipolita.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 81,
+    "launguage": "en",
+    "image": "https://hipolita.itch.io/favicon.ico"
+  }
+]

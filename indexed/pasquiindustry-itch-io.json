@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Pasquale \"Pasqui industry\" Pignataro - itch.io",
+    "url": "https://pasquiindustry.itch.io/",
+    "description": "Pasquale \"Pasqui industry\" Pignataro",
+    "keywords": [
+      "pasquiindustry",
+      "pasquiindustry-itch-io",
+      "pasquiindustry.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 54,
+    "launguage": "en",
+    "image": "https://pasquiindustry.itch.io/favicon.ico"
+  }
+]

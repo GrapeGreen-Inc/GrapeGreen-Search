@@ -1,0 +1,25 @@
+[
+  {
+    "title": "AP. - itch.io",
+    "url": "https://ap-cartography.itch.io/",
+    "description": "Greetings! I am AP (she/her), a chronically fatigued British digital cartographer and solo RPG maker! Imagining and creating new worlds, characters, and stories is something I am passionate about and I hope my little games will help others to do the same.",
+    "keywords": [
+      "ap-cartography",
+      "ap-cartography-itch-io",
+      "ap-cartography.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card"
+    ],
+    "popular": 80,
+    "launguage": "en",
+    "image": "https://ap-cartography.itch.io/favicon.ico"
+  }
+]

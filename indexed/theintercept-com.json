@@ -1,0 +1,27 @@
+[
+  {
+    "title": "The Intercept",
+    "url": "https://theintercept.com/",
+    "description": "Fearless, adversarial journalism that holds the powerful accountable.",
+    "keywords": [
+      "theintercept",
+      "theintercept-com",
+      "theintercept.com"
+    ],
+    "meta tags": [
+      "theme-color",
+      "robots",
+      "description",
+      "og:locale",
+      "og:type",
+      "og:title",
+      "og:description",
+      "og:url",
+      "og:site_name",
+      "article:modified_time"
+    ],
+    "popular": 56,
+    "launguage": "en",
+    "image": "https://theintercept.com/wp-content/themes/intercept/assets/icons/apple-touch-icon-57x57.png"
+  }
+]

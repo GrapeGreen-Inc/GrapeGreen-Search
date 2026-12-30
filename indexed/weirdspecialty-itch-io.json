@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Weird Specialty - itch.io",
+    "url": "https://weirdspecialty.itch.io/",
+    "description": "Hey there, I'm Ross! Through Weird Specialty Games, I make tabletop RPGs and other games - all with a signature quirky twist! Here are some of my favourite projects:",
+    "keywords": [
+      "weirdspecialty",
+      "weirdspecialty-itch-io",
+      "weirdspecialty.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 35,
+    "launguage": "en",
+    "image": "https://weirdspecialty.itch.io/favicon.ico"
+  }
+]

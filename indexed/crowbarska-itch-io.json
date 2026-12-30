@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Matt Glanville - itch.io",
+    "url": "https://crowbarska.itch.io/",
+    "description": "Hello! 👋 I'm a solo developer making small arcade action games.",
+    "keywords": [
+      "crowbarska",
+      "crowbarska-itch-io",
+      "crowbarska.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 72,
+    "launguage": "en",
+    "image": "https://crowbarska.itch.io/favicon.ico"
+  }
+]

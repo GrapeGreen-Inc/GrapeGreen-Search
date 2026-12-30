@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Explore - Journa.host",
+    "url": "https://journa.host/",
+    "description": "The server for working journalists and news outlets on Mastodon. Home to active & retired journalists, media scholars, and a variety of news and journalism adjacent professionals.  #Newstodon",
+    "keywords": [
+      "journa",
+      "journa-host",
+      "journa.host"
+    ],
+    "meta tags": [
+      "theme-color",
+      "mobile-web-app-capable",
+      "style-nonce",
+      "description",
+      "og:site_name",
+      "og:url",
+      "og:type",
+      "og:title",
+      "og:description",
+      "og:image"
+    ],
+    "popular": 46,
+    "launguage": "en",
+    "image": "https://assets.journa.host/site_uploads/files/000/000/003/@1x/b30cbebdcea526f2.png"
+  }
+]

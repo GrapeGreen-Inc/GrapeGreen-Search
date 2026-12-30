@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Lily - itch.io",
+    "url": "https://lilys-mascot.itch.io/",
+    "description": "I'm an indie game dev, pixel artist, and composer. I make a lot of things, but here are the things I've actually finished! All the music used in my games, and more, can be found on YouTube :>",
+    "keywords": [
+      "lilys-mascot",
+      "lilys-mascot-itch-io",
+      "lilys-mascot.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 44,
+    "launguage": "en",
+    "image": "https://lilys-mascot.itch.io/favicon.ico"
+  }
+]
