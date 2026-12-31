@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Epic Stock Media - itch.io",
+    "url": "https://epicstockmedia.itch.io/",
+    "description": "Epic Stock Media is a family owned and operated internet digital media company established in 2014.",
+    "keywords": [
+      "epicstockmedia",
+      "epicstockmedia-itch-io",
+      "epicstockmedia.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 72,
+    "launguage": "en",
+    "image": "https://epicstockmedia.itch.io/favicon.ico"
+  }
+]

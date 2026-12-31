@@ -1,0 +1,26 @@
+[
+  {
+    "title": "LucKey Productions - itch.io",
+    "url": "https://luckeyproductions.itch.io/",
+    "description": "LucKey Productions is a free and open source game development cult dedicated to the creation of enchanting libre games using only FOSS tools. All our source are belong to All through GitLab, pre-built binaries are provided below.",
+    "keywords": [
+      "luckeyproductions",
+      "luckeyproductions-itch-io",
+      "luckeyproductions.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 82,
+    "launguage": "en",
+    "image": "https://luckeyproductions.itch.io/favicon.ico"
+  }
+]

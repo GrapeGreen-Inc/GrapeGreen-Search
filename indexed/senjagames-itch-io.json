@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Senja Games - itch.io",
+    "url": "https://senjagames.itch.io/",
+    "description": "✸ Welcome to the itch.io page of Senja Games ✸",
+    "keywords": [
+      "senjagames",
+      "senjagames-itch-io",
+      "senjagames.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 75,
+    "launguage": "en",
+    "image": "https://senjagames.itch.io/favicon.ico"
+  }
+]

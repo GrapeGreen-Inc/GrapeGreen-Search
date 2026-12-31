@@ -1,25 +1,21 @@
 [
   {
-    "title": "Seedtag | Where Context Becomes Intelligence",
+    "title": "Press Room",
     "url": "https://www.seedtag.com/",
-    "description": "Where Context Becomes Intelligence",
+    "description": "For media and press inquiries, please use the contact form below.",
     "keywords": [
       "seedtag",
       "seedtag-com",
       "seedtag.com"
     ],
     "meta tags": [
-      "description",
       "og:title",
-      "og:description",
       "og:image",
       "twitter:title",
-      "twitter:description",
-      "og:type",
-      "twitter:card",
+      "twitter:image",
       "generator"
     ],
-    "popular": 80,
+    "popular": 21,
     "launguage": "en",
     "image": "https://cdn.prod.website-files.com/6952bdb253f199cf358fade0/6970f5cc9614cfeddc707591_OpenGraph%20(1200x630).png"
   }

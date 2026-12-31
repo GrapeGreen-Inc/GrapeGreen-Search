@@ -1,0 +1,27 @@
+[
+  {
+    "title": "The Pub Way",
+    "url": "https://www.thepubwaypodcast.com/",
+    "description": "In each episode, we tackle crucial topics such as consumer data privacy, revenue, audience diversity, and innovative advertising strategies employed by publishers to deliver more relevant ads to their readers. Deep dive into the supply side of the Adtech industry!",
+    "keywords": [
+      "thepubwaypodcast",
+      "thepubwaypodcast-com",
+      "thepubwaypodcast.com"
+    ],
+    "meta tags": [
+      "og:site_name",
+      "og:title",
+      "og:url",
+      "og:type",
+      "og:image",
+      "og:image:width",
+      "og:image:height",
+      "twitter:title",
+      "twitter:image",
+      "twitter:url"
+    ],
+    "popular": 70,
+    "launguage": "en",
+    "image": "http://static1.squarespace.com/static/649984090f0b782bd0515345/t/6979dcfb89dac93a0ae088b3/1769594107693/Podcast_TPW_Linkedin.png?format=1500w"
+  }
+]

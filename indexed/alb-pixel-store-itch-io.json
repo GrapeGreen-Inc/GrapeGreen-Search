@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Alb_pixel Store - itch.io",
+    "url": "https://alb-pixel-store.itch.io/",
+    "description": "Hello, I am an artist who likes to do pixel art for you. My games assets can be useful and interesting for your projects if you want.",
+    "keywords": [
+      "alb-pixel-store",
+      "alb-pixel-store-itch-io",
+      "alb-pixel-store.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 38,
+    "launguage": "en",
+    "image": "https://alb-pixel-store.itch.io/favicon.ico"
+  }
+]
