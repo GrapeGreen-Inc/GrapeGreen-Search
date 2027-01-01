@@ -1,26 +1,16 @@
 [
   {
-    "title": "Ubisoft | Welcome to the official Ubisoft website",
+    "title": "Terms of Use of the Ubisoft Services",
     "url": "https://www.ubisoft.com/",
-    "description": "Welcome to the official website for Ubisoft, creator of Assassin's Creed, Just Dance, Tom Clancy's video game series, Rayman, Far Cry, Watch Dogs and many others. Learn more about our breathtaking games here!",
+    "description": "Terms of Use of the Ubisoft Services",
     "keywords": [
       "ubisoft",
       "ubisoft-com",
       "ubisoft.com"
     ],
-    "meta tags": [
-      "description",
-      "og:title",
-      "og:description",
-      "og:image",
-      "twitter:card",
-      "twitter:title",
-      "twitter:description",
-      "twitter:image",
-      "next-size-adjust"
-    ],
-    "popular": 57,
+    "meta tags": [],
+    "popular": 39,
     "launguage": "en",
-    "image": "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/6v8ALR81SgkPhJu48ByOdo/7c2f1c8b10cff19155f929bb8cbd5843/ubi-share.jpg"
+    "image": "https://ubi-static-website-hosting-prod.ubisoft.com/legal-platform/prod/_next/static/public/favicon-128x128.png"
   }
 ]

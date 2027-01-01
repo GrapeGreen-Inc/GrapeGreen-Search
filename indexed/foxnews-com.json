@@ -1,8 +1,8 @@
 [
   {
-    "title": "Corporate Info | Fox News Media",
+    "title": "OutKick: Sports News, Culture & Analysis | Fox News",
     "url": "https://www.foxnews.com/",
-    "description": "Fox News Media corporate information, executive leadership, bureau locations, and brand portfolio.",
+    "description": "Get the latest sports news, culture coverage and bold analysis from OutKick. Explore NFL, college football and more, plus original shows and commentary.",
     "keywords": [
       "foxnews",
       "foxnews-com",
@@ -10,18 +10,18 @@
     ],
     "meta tags": [
       "description",
+      "pagetype",
       "robots",
+      "mobile-web-app-capable",
+      "format-detection",
       "theme-color",
-      "og:site_name",
-      "og:type",
-      "og:locale",
-      "og:url",
-      "og:image",
-      "og:image:width",
-      "og:image:height"
+      "msapplication-tilecolor",
+      "prism.channel",
+      "prism.section",
+      "prism.genre"
     ],
-    "popular": 71,
+    "popular": 85,
     "launguage": "en",
-    "image": "https://www.foxnews.com/press/img/og-fnm-press.jpg"
+    "image": "https://static.foxnews.com/static/orion/styles/img/fox-news/og/og-fox-news.png"
   }
 ]

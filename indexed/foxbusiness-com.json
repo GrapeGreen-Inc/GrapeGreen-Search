@@ -1,33 +1,27 @@
 [
   {
-    "title": "Fox Business | Business News & Stock Quotes - Saving & Investing",
+    "title": "Latest Breaking News Videos | Fox Business Video",
     "url": "https://www.foxbusiness.com/",
-    "description": "Business news, small business news, business financial news and investment news from FoxBusiness.com.",
+    "description": "Discover the latest business videos from the Fox Business Network. From finance to real estate Fox Business has the most up-to-date videos that you can watch now.",
     "keywords": [
       "foxbusiness",
       "foxbusiness-com",
-      "foxbusiness.com",
-      "foxbusiness news",
-      "foxbusiness breaking news",
-      "foxbusiness latest news",
-      "foxbusiness current news",
-      "foxbusiness world news",
-      "foxbusiness national news"
+      "foxbusiness.com"
     ],
     "meta tags": [
-      "pagetype",
-      "robots",
-      "description",
-      "keywords",
+      "format-detection",
       "msapplication-square70x70logo",
       "msapplication-square150x150logo",
-      "msapplication-square310x310logo",
       "msapplication-wide310x150logo",
+      "msapplication-square310x310logo",
       "msapplication-tilecolor",
-      "theme-color"
+      "theme-color",
+      "content-creator",
+      "pagetype",
+      "prism.aggregationtype"
     ],
-    "popular": 34,
+    "popular": 46,
     "launguage": "en",
-    "image": "https://static.foxnews.com/static/orion/styles/img/fox-business/og/og-fox-business.png"
+    "image": "https://a57.foxnews.com/static.foxnews.com/static/orion/styles/img/fox-business/og/1024/512/og-fox-business.png?ve=1&tl=1"
   }
 ]
