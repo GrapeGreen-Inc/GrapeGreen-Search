@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Pixel Blight - itch.io",
+    "url": "https://caresilabs.itch.io/",
+    "description": "Explore Pixel Blight - itch.io on caresilabs.itch.io.",
+    "keywords": [
+      "caresilabs",
+      "caresilabs-itch-io",
+      "caresilabs.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 60,
+    "launguage": "en",
+    "image": "https://caresilabs.itch.io/favicon.ico"
+  }
+]

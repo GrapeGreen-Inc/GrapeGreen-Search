@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Black Cats Gaming - itch.io",
+    "url": "https://black-cats-gaming.itch.io/",
+    "description": "Our mission is to create adventures and experiences for people to enjoy with a sense of wonder, excitement and joy. We give people the games, tools and abilities to share and build stories together. So follow the black cats to adventure...",
+    "keywords": [
+      "black-cats-gaming",
+      "black-cats-gaming-itch-io",
+      "black-cats-gaming.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 38,
+    "launguage": "en",
+    "image": "https://black-cats-gaming.itch.io/favicon.ico"
+  }
+]

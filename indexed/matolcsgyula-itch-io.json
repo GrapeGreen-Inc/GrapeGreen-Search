@@ -1,0 +1,25 @@
+[
+  {
+    "title": "MatolcsGyula - itch.io",
+    "url": "https://matolcsgyula.itch.io/",
+    "description": "Explore MatolcsGyula - itch.io on matolcsgyula.itch.io.",
+    "keywords": [
+      "matolcsgyula",
+      "matolcsgyula-itch-io",
+      "matolcsgyula.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card"
+    ],
+    "popular": 78,
+    "launguage": "en",
+    "image": "https://matolcsgyula.itch.io/favicon.ico"
+  }
+]

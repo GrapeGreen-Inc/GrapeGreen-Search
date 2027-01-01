@@ -1,0 +1,26 @@
+[
+  {
+    "title": "E2E9UIEL - itch.io",
+    "url": "https://franco-ezequiel.itch.io/",
+    "description": "Hi! I'm new in this world, i hope you enjoy my games <3",
+    "keywords": [
+      "franco-ezequiel",
+      "franco-ezequiel-itch-io",
+      "franco-ezequiel.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 38,
+    "launguage": "en",
+    "image": "https://franco-ezequiel.itch.io/favicon.ico"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Snapsro - itch.io",
+    "url": "https://snapsro.itch.io/",
+    "description": "Explore Snapsro - itch.io on snapsro.itch.io.",
+    "keywords": [
+      "snapsro",
+      "snapsro-itch-io",
+      "snapsro.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 58,
+    "launguage": "en",
+    "image": "https://snapsro.itch.io/favicon.ico"
+  }
+]

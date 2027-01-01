@@ -1,0 +1,26 @@
+[
+  {
+    "title": "🍕 Pizza Doggy - itch.io",
+    "url": "https://pizzadoggy.itch.io/",
+    "description": "Special thanks to my top supporters this week: Erdopfi | Maxomatic | Speepo",
+    "keywords": [
+      "pizzadoggy",
+      "pizzadoggy-itch-io",
+      "pizzadoggy.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 71,
+    "launguage": "en",
+    "image": "https://pizzadoggy.itch.io/favicon.ico"
+  }
+]

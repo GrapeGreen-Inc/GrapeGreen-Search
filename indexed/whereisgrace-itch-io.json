@@ -1,0 +1,26 @@
+[
+  {
+    "title": "whereisgrace - itch.io",
+    "url": "https://whereisgrace.itch.io/",
+    "description": "Explore whereisgrace - itch.io on whereisgrace.itch.io.",
+    "keywords": [
+      "whereisgrace",
+      "whereisgrace-itch-io",
+      "whereisgrace.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 68,
+    "launguage": "en",
+    "image": "https://whereisgrace.itch.io/favicon.ico"
+  }
+]

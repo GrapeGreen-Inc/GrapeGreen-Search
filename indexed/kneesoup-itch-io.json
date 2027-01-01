@@ -1,0 +1,26 @@
+[
+  {
+    "title": "KneeSoup - itch.io",
+    "url": "https://kneesoup.itch.io/",
+    "description": "Hi, I'm Murad. I am working as a 3D artist alongside my studies at Dongseo university in South Korea. You're welcome to join my Discord server for feedback and suggestions.",
+    "keywords": [
+      "kneesoup",
+      "kneesoup-itch-io",
+      "kneesoup.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 25,
+    "launguage": "en",
+    "image": "https://kneesoup.itch.io/favicon.ico"
+  }
+]

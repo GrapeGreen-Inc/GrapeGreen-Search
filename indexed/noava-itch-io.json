@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Noava - itch.io",
+    "url": "https://noava.itch.io/",
+    "description": "I love being creative! I've been creating games in Godot and Unity for a couple of years.",
+    "keywords": [
+      "noava",
+      "noava-itch-io",
+      "noava.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 33,
+    "launguage": "en",
+    "image": "https://noava.itch.io/favicon.ico"
+  }
+]

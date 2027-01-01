@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Crux Game Studios - itch.io",
+    "url": "https://cruxgamestudios.itch.io/",
+    "description": "We are an independent studio building terrifying narrative-driven horror experiences. Email us at hello@cruxgamestudios.com. Be sure to subscribe to our newsletter!",
+    "keywords": [
+      "cruxgamestudios",
+      "cruxgamestudios-itch-io",
+      "cruxgamestudios.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 48,
+    "launguage": "en",
+    "image": "https://cruxgamestudios.itch.io/favicon.ico"
+  }
+]

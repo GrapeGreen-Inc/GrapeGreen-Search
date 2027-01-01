@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Elastiskalinjen - itch.io",
+    "url": "https://elastiskalinjen.itch.io/",
+    "description": "I mostly makes games in PICO-8, a great tool for making small games. But I am also working on a bigger projects with Love2d, DOME and Unity. Attending game jams is my jam ;)",
+    "keywords": [
+      "elastiskalinjen",
+      "elastiskalinjen-itch-io",
+      "elastiskalinjen.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 67,
+    "launguage": "en",
+    "image": "https://elastiskalinjen.itch.io/favicon.ico"
+  }
+]

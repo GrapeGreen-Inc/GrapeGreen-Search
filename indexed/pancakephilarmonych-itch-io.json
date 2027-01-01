@@ -1,0 +1,26 @@
+[
+  {
+    "title": "PancakePhilarmonych - itch.io",
+    "url": "https://pancakephilarmonych.itch.io/",
+    "description": "Explore PancakePhilarmonych - itch.io on pancakephilarmonych.itch.io.",
+    "keywords": [
+      "pancakephilarmonych",
+      "pancakephilarmonych-itch-io",
+      "pancakephilarmonych.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 50,
+    "launguage": "en",
+    "image": "https://pancakephilarmonych.itch.io/favicon.ico"
+  }
+]

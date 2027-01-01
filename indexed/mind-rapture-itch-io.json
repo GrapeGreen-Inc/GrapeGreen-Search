@@ -1,0 +1,25 @@
+[
+  {
+    "title": "Mind Rapture - itch.io",
+    "url": "https://mind-rapture.itch.io/",
+    "description": "Explore Mind Rapture - itch.io on mind-rapture.itch.io.",
+    "keywords": [
+      "mind-rapture",
+      "mind-rapture-itch-io",
+      "mind-rapture.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card"
+    ],
+    "popular": 49,
+    "launguage": "en",
+    "image": "https://mind-rapture.itch.io/favicon.ico"
+  }
+]

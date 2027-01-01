@@ -20,8 +20,8 @@
       "twitter:site",
       "theme-color"
     ],
-    "popular": 40,
+    "popular": 20,
     "launguage": "en",
-    "image": "https://storage.googleapis.com/pe-portal-consumer-prod-wagtail-static/images/og_image.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=wagtail%40pe-portal-consumer-prod.iam.gserviceaccount.com%2F20261231%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20261231T143535Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=50dcf25535fcb91edfc1061147156e26f5d7d68d65fee353cffc6e7b685b8cf914b8e8cd605b84fdf0b0ee0d8d7b7f13d7e7d6c4e95a47884505ad714281a75a4faa2b474c5f4e623fe270630c53876c5c6c11643280f05dc35c5d9e0b6c2954549e3a4d580900df953aeebb146e9dfded95007c2302e7d7448386afc3eff9ae183ccefb2270377e0f35509f696cdd9a67a9eaab67b0181191b6e618403e4f552d3183b3e3dfabb0cc84bb044b8b1a8a5f87cf91c7d632a3cf106cdd9826730e466d1aeaa90e4fb2603bd5db4dd73983fabf85e7779bbd545561127c32565b246109e3486fab39e280889717165efcc8c17cfa3aff43d11ed95dec23f75d1abc"
+    "image": "https://storage.googleapis.com/pe-portal-consumer-prod-wagtail-static/images/og_image.png?X-Goog-Algorithm=GOOG4-RSA-SHA256&X-Goog-Credential=wagtail%40pe-portal-consumer-prod.iam.gserviceaccount.com%2F20270101%2Fauto%2Fstorage%2Fgoog4_request&X-Goog-Date=20270101T000118Z&X-Goog-Expires=86400&X-Goog-SignedHeaders=host&X-Goog-Signature=3cb7005dcb45be4666bee942f4e83c3e61b232cbe69079eacc85ecbc8d1379e5d6a01973fe2e6b7ad194d098c21bcae8488d1930c666c6ffffd124b5254f2bbb0b7433e5f1a22d4612c0a5f0a529bc79ed35b1a78a7ed197f55d1f864c2086412c80abd7cce7d992bcf4ee51ef4b4e64be253003b11a4651bff9e00c4ff490a367ea3fd9ea26838068bff5ccc3894245d20b31a99fda778d96b46631766c4832b965496880bfe364021b0140f119297b823755f6b993cd26b62a6830fb6a048b174109574c6aeba0ea5b0b7b950f73392b154b0977e299fc420707991031595cdd8078db8c11e2dbf9f5ffbe0f5cf8195a18b2df5c67c747c857fa2bc05ceeb4"
   }
 ]

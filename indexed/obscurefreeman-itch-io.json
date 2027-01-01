@@ -1,0 +1,26 @@
+[
+  {
+    "title": "晦涩弗里曼 - itch.io",
+    "url": "https://obscurefreeman.itch.io/",
+    "description": "Explore 晦涩弗里曼 - itch.io on obscurefreeman.itch.io.",
+    "keywords": [
+      "obscurefreeman",
+      "obscurefreeman-itch-io",
+      "obscurefreeman.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 33,
+    "launguage": "en",
+    "image": "https://obscurefreeman.itch.io/favicon.ico"
+  }
+]

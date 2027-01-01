@@ -1,0 +1,26 @@
+[
+  {
+    "title": "astonedf - itch.io",
+    "url": "https://astonedf.itch.io/",
+    "description": "Explore astonedf - itch.io on astonedf.itch.io.",
+    "keywords": [
+      "astonedf",
+      "astonedf-itch-io",
+      "astonedf.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 48,
+    "launguage": "en",
+    "image": "https://astonedf.itch.io/favicon.ico"
+  }
+]

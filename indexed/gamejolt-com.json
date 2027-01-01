@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Game Jolt - Share your creations",
+    "url": "https://gamejolt.com/",
+    "description": "Join a growing community of creators and gamers from around the world, sharing videos, art, memes and livestreaming together!",
+    "keywords": [
+      "gamejolt",
+      "gamejolt-com",
+      "gamejolt.com"
+    ],
+    "meta tags": [
+      "handheldfriendly",
+      "theme-color",
+      "apple-mobile-web-app-status-bar-style",
+      "mobile-web-app-capable",
+      "apple-mobile-web-app-capable",
+      "apple-mobile-web-app-title",
+      "msapplication-tileimage",
+      "msapplication-tilecolor",
+      "fb:app_id",
+      "og:site_name"
+    ],
+    "popular": 41,
+    "launguage": "en",
+    "image": "https://s.gjcdn.net/assets/DAJjCj04.png"
+  }
+]

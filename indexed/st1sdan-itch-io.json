@@ -1,0 +1,27 @@
+[
+  {
+    "title": "st1sdan - itch.io",
+    "url": "https://st1sdan.itch.io/",
+    "description": "Mail for contact - stisdan.com@gmail.com",
+    "keywords": [
+      "st1sdan",
+      "st1sdan-itch-io",
+      "st1sdan.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 73,
+    "launguage": "en",
+    "image": "https://st1sdan.itch.io/favicon.ico"
+  }
+]

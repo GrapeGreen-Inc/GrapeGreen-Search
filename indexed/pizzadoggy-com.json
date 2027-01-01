@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Free Game Assets | Pizza Doggy",
+    "url": "https://pizzadoggy.com/",
+    "description": "Discover free game assets inspired by PS1(PSX), PS2 and 2000s graphics. Explore 3D models, textures, skyboxes and more.",
+    "keywords": [
+      "pizzadoggy",
+      "pizzadoggy-com",
+      "pizzadoggy.com"
+    ],
+    "meta tags": [
+      "description",
+      "robots",
+      "title",
+      "og:title",
+      "og:description",
+      "og:image",
+      "og:image:secure_url",
+      "og:image:type",
+      "og:image:width",
+      "og:image:height"
+    ],
+    "popular": 27,
+    "launguage": "en",
+    "image": "https://pizzadoggy.com/data/ui/free-game-assets-pizza-doggy.png"
+  }
+]

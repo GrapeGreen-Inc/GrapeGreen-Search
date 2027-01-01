@@ -1,0 +1,27 @@
+[
+  {
+    "title": "47AG - itch.io",
+    "url": "https://47ag.itch.io/",
+    "description": "You must be 18+ to view this content",
+    "keywords": [
+      "47ag",
+      "47ag-itch-io",
+      "47ag.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 56,
+    "launguage": "en",
+    "image": "https://47ag.itch.io/favicon.ico"
+  }
+]

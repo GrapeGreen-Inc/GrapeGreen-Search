@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Stefan Vorster - itch.io",
+    "url": "https://stefanvorster.itch.io/",
+    "description": "Explore Stefan Vorster - itch.io on stefanvorster.itch.io.",
+    "keywords": [
+      "stefanvorster",
+      "stefanvorster-itch-io",
+      "stefanvorster.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 58,
+    "launguage": "en",
+    "image": "https://stefanvorster.itch.io/favicon.ico"
+  }
+]
