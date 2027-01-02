@@ -1,0 +1,27 @@
+[
+  {
+    "title": "WinLu - itch.io",
+    "url": "https://winlu.itch.io/",
+    "description": "Explore WinLu - itch.io on winlu.itch.io.",
+    "keywords": [
+      "winlu",
+      "winlu-itch-io",
+      "winlu.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 62,
+    "launguage": "en",
+    "image": "https://winlu.itch.io/favicon.ico"
+  }
+]

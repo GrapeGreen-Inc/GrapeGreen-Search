@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Skredjun - itch.io",
+    "url": "https://skredjun.itch.io/",
+    "description": "GAME DEV ~ MERCH ARTIST ~ COSPLAYER ılıılıılıılıılı",
+    "keywords": [
+      "skredjun",
+      "skredjun-itch-io",
+      "skredjun.itch.io"
+    ],
+    "meta tags": [
+      "csrf_token",
+      "og:site_name",
+      "twitter:account_id",
+      "itch:path",
+      "twitter:creator",
+      "twitter:title",
+      "twitter:description",
+      "twitter:site",
+      "twitter:card",
+      "twitter:image"
+    ],
+    "popular": 46,
+    "launguage": "en",
+    "image": "https://skredjun.itch.io/favicon.ico"
+  }
+]

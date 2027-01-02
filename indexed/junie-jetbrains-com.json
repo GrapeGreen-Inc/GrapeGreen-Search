@@ -16,11 +16,9 @@
       "og:url",
       "twitter:image:src",
       "twitter:card",
-      "description",
-      "sentry-trace",
-      "baggage"
+      "description"
     ],
-    "popular": 81,
+    "popular": 77,
     "launguage": "en",
     "image": "https://junie.jetbrains.com/preview-image.png"
   }
